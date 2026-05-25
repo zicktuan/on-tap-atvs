@@ -1,0 +1,2994 @@
+[
+  {
+    "id": 1,
+    "content": "Câu 1: Theo nguyên tắc chung, yêu cầu bắt buộc đối với mọi công việc trước khi tiến hành thực hiện là gì?",
+    "answers": [
+      "A. Phải chuẩn bị đầy đủ những công cụ, dụng cụ cần thiết để thực hiện công việc.",
+      "B. Phải được đánh giá rủi ro ATVSLĐ cho chính công việc đó và đề ra biện pháp phòng ngừa rủi ro.",
+      "C. Phải kiểm tra sự phù hợp về an toàn với những nội dung công việc chuẩn bị thực hiện",
+      "D. Phải có đầy đủ các biện pháp an toàn, phiếu công tác."
+    ],
+    "correctAnswer": "B. Phải được đánh giá rủi ro ATVSLĐ cho chính công việc đó và đề ra biện pháp phòng ngừa rủi ro."
+  },
+  {
+    "id": 2,
+    "content": "Câu 2: Những công việc nào phải thực hiện theo Phiếu công tác hoặc Lệnh công tác theo quy định của Quy trình này?",
+    "answers": [
+      "A. Những công việc liên quan đến máy móc, thiết bị, trong khu vực công ty Nhiệt điện Uông Bí.",
+      "B. Những công việc không thực hiện cắt được điện, và chỉ cắt được một phần, hay những đường dây điện có nguy cơ cảm ứng giáp với khu vực cắt điện.",
+      "C. Mọi công việc có thể xảy ra tai nạn (trừ công việc thường xuyên, hàng ngày ở nơi cố định như vận chuyển, bốc dỡ, gia công cơ khí).",
+      "D. Những công việc khi thực hiện với nguồn điện U > 1000 V trở lên."
+    ],
+    "correctAnswer": "C. Mọi công việc có thể xảy ra tai nạn (trừ công việc thường xuyên, hàng ngày ở nơi cố định như vận chuyển, bốc dỡ, gia công cơ khí)."
+  },
+  {
+    "id": 3,
+    "content": "Câu 3: Trước khi thực hiện công việc theo PCT/LCT, trách nhiệm của Người tham gia thực hiện công tác là gì?",
+    "answers": [
+      "A. Phải kiểm tra sự phù hợp về an toàn với những nội dung công việc chuẩn bị thực hiện.",
+      "B. Phải Nhắc nhở, lưu ý nhân viên thực hiện các biện pháp an toàn.",
+      "C. Phải chỉ dẫn những điều có liên quan đến công việc và các yếu tố nguy hiểm tại hiện trường.",
+      "D. Cả phương án A và B đều đúng."
+    ],
+    "correctAnswer": "D. Cả phương án A và B đều đúng."
+  },
+  {
+    "id": 4,
+    "content": "Câu 4: Hành vi nào sau đây bị nghiêm cấm trong việc giao việc và ra lệnh công tác?",
+    "answers": [
+      "A. Giao việc cho người đã được huấn luyện và cấp thẻ An toàn, nhưng để quên không mang đi.",
+      "B. Ra lệnh hoặc giao việc cho những người chưa được huấn luyện, kiểm tra đạt yêu cầu về an toàn và chưa được cấp thẻ an toàn phù hợp.",
+      "C. Giao việc cho người mới chuyển từ đơn vị này sang nhưng đã được huấn luyện đầy đủ.",
+      "D. Ra lệnh cho Học sinh, sinh viên… vào thực tập, thi công tại công ty, chưa nắm bắt được."
+    ],
+    "correctAnswer": "B. Ra lệnh hoặc giao việc cho những người chưa được huấn luyện, kiểm tra đạt yêu cầu về an toàn và chưa được cấp thẻ an toàn phù hợp."
+  },
+  {
+    "id": 5,
+    "content": "Câu 5: Theo mục 1, Điều 3. Nguyên tắc chung về An toàn, tại sao quy định yêu cầu phải đánh giá rủi ro ATVSLĐ cho chính công việc đó ?",
+    "answers": [
+      "A. Để Phòng ngừa những nguy cơ rủi ro, mất an toàn về an toàn và lao động từ đó lường trước được những nguy cơ mất an toàn trong lao động.",
+      "B. Vì mỗi công việc tại mỗi thời điểm và vị trí khác nhau đều có những mối nguy đặc thù về không gian, thời tiết, tình trạng thiết bị..., việc đánh giá riêng biệt giúp không bỏ sót rủi ro.",
+      "C. Để chuẩn bị tốt nhất cho công tác sửa chữa, từ chuẩn bị dụng cụ, phương tiện, trang thiết bị đến con người vào thực hiện nhiệm vụ.",
+      "D. Để Người chỉ huy trực tiếp lắm bắt công việc, phổ biến cho các nhân viên nhóm công tác, thực hiện công việc đảm bảo an toàn."
+    ],
+    "correctAnswer": "B. Vì mỗi công việc tại mỗi thời điểm và vị trí khác nhau đều có những mối nguy đặc thù về không gian, thời tiết, tình trạng thiết bị..., việc đánh giá riêng biệt giúp không bỏ sót rủi ro."
+  },
+  {
+    "id": 6,
+    "content": "Câu 6: Người tham gia thực hiện công tác có quyền từ chối thực hiện công việc trong trường hợp nào?",
+    "answers": [
+      "A. Khi thấy nhưng nguy cơ rủi ro mất an toàn tại khu vực làm việc.",
+      "B. Khi không có Phiếu công tác/Lệnh công tác.",
+      "C. Khi chưa đủ điều kiện an toàn cho người hoặc thiết bị.",
+      "D. Cả phương án B và C đều đúng."
+    ],
+    "correctAnswer": "D. Cả phương án B và C đều đúng."
+  },
+  {
+    "id": 7,
+    "content": "Câu 7: Khi từ chối thực hiện công việc do không đảm bảo an toàn, người công nhân phải thực hiện quy trình báo cáo như thế nào?",
+    "answers": [
+      "A. Rời bỏ khu vực nguy hiểm về tổ chờ đến khi nào khắc phục xong rồi tiếp tục thực hiện công việc.",
+      "B. Báo cáo ngay Quản đốc đơn vị, nếu không chấp thuận thì báo cáo lên Cấp có thẩm quyền qua đường dây nóng/số điện thoại đã công bố..",
+      "C. Đặt dây cảnh giới, cảnh báo khu vực nguy hiểm, báo cáo Quản đốc đơn vị",
+      "D. Báo cáo ngay với cấp trên trực tiếp, nếu cấp trên không chấp thuận thì báo cáo lên Cấp có thẩm quyền qua đường dây nóng/số điện thoại đã công bố."
+    ],
+    "correctAnswer": "D. Báo cáo ngay với cấp trên trực tiếp, nếu cấp trên không chấp thuận thì báo cáo lên Cấp có thẩm quyền qua đường dây nóng/số điện thoại đã công bố."
+  },
+  {
+    "id": 8,
+    "content": "Câu 8: Trách nhiệm của người phát hiện hành vi vi phạm quy trình an toàn hoặc nguy cơ gây mất an toàn là gì?",
+    "answers": [
+      "A. Trao đổi với người Chỉ huy trực tiếp, nhắc nhở nhóm công tác để đảm bảo an toàn.",
+      "B. Chỉ dẫn cho đơn vị công tác các thiết bị đã được cắt điện, những phần thiết bị nguy hiểm và các biện pháp đặc biệt phải chú ý.",
+      "C. Lập tức ngăn chặn hành vi vi phạm và báo cáo ngay với cấp trên trực tiếp hoặc Cấp có thẩm quyền qua đường dây nóng.",
+      "D. Gọi điện báo với Phòng Kỹ thuật và An toàn của Công ty."
+    ],
+    "correctAnswer": "C. Lập tức ngăn chặn hành vi vi phạm và báo cáo ngay với cấp trên trực tiếp hoặc Cấp có thẩm quyền qua đường dây nóng."
+  },
+  {
+    "id": 9,
+    "content": "Câu 9: Yêu cầu về đào tạo đối với người mới tuyển dụng hoặc người thay đổi công việc/đơn vị được quy định như thế nào?",
+    "answers": [
+      "A. Phải được đào tạo về an toàn bước 1 của công ty và bước hai của Công ty.",
+      "B. Phải được đào tạo, huấn luyện, kèm cặp để có trình độ kỹ thuật và an toàn phù hợp; được kiểm tra đạt yêu cầu cả lý thuyết và thực hành mới được giao nhiệm vụ.",
+      "C. Phải được đào tạo theo nhóm 3 về công tác An toàn vệ sinh lao động theo Nghị định 44/2016 mới được giao nhiệm vụ.",
+      "D. Đào tạo an toàn tại Công ty, kiểm tra an toàn bước 2 tại đơn vị, kiểm tra đạt yêu cầu cả lý thuyết và thực hành mới được giao nhiệm vụ"
+    ],
+    "correctAnswer": "B. Phải được đào tạo, huấn luyện, kèm cặp để có trình độ kỹ thuật và an toàn phù hợp; được kiểm tra đạt yêu cầu cả lý thuyết và thực hành mới được giao nhiệm vụ."
+  },
+  {
+    "id": 10,
+    "content": "Câu 10: Tại sao quy định yêu cầu người phát hiện vi phạm phải lập tức ngăn chặn?",
+    "answers": [
+      "A. Để ngăn ngừa kịp thời phòng ngừa những tai nạn lao động và hư hỏng máy móc thiết bị do con người gây ra.",
+      "B. Để kịp thời dừng các hành vi nguy hiểm trước khi dẫn đến tai nạn đáng tiếc cho con người hoặc làm hư hỏng thiết bị của Công ty.",
+      "C. Để ngăn ngừa những nguy cơ tai nạn cho con người và thiết bị.",
+      "D. Để giảm thiểu những nguy cơ thiệt hại về vật chất, do con người và thiết bị gây ra."
+    ],
+    "correctAnswer": "B. Để kịp thời dừng các hành vi nguy hiểm trước khi dẫn đến tai nạn đáng tiếc cho con người hoặc làm hư hỏng thiết bị của Công ty."
+  },
+  {
+    "id": 11,
+    "content": "Câu 11: Theo mục 8, Điều 3 Nguyên tắc chung về an toàn quy định, người tham gia thực hiện công tác phải được huấn luyện và kiểm tra nội dung phù hợp với công việc ít nhất bao nhiêu lần?",
+    "answers": [
+      "A. 02 năm một lần.",
+      "B. Ít nhất 01 lần trong 01 năm.",
+      "C. 5 năm huấn luyện làm 2 lần.",
+      "D. 03 năm một lần."
+    ],
+    "correctAnswer": "B. Ít nhất 01 lần trong 01 năm."
+  },
+  {
+    "id": 12,
+    "content": "Câu 12: Các chức danh trong Phiếu công tác/Lệnh công tác cần những điều kiện gì để được thực hiện nhiệm vụ hàng năm?",
+    "answers": [
+      "A. Phải được cấp có thẩm quyền ra quyết định công nhận hoặc giao nhiệm vụ.",
+      "B. Phải được huấn luyện về những nội dung có liên quan.",
+      "C. Phải kiểm tra đạt yêu cầu về an toàn.",
+      "D. Tất cả các điều kiện nêu trên."
+    ],
+    "correctAnswer": "D. Tất cả các điều kiện nêu trên."
+  },
+  {
+    "id": 13,
+    "content": "Câu 13: Khi đơn vị ngoài EVNGENCO1 đến làm việc ở công trình, thiết bị của đơn vị trực thuộc EVNGENCO1, họ phải tuân thủ những quy định nào dưới đây?",
+    "answers": [
+      "A. Phải trang bị đầy đủ phương tiện bảo vệ cá nhân theo đúng quy định của Luật ATVSLĐ.",
+      "B. Phải tuân thủ hướng dẫn về an toàn của Đơn vị quản lý vận hành.",
+      "C. Phải tuân thủ những quy định mà Phòng Kỹ thuật và An toàn Công ty ban hành.",
+      "D. Cả phương án A và B đều đúng."
+    ],
+    "correctAnswer": "D. Cả phương án A và B đều đúng."
+  },
+  {
+    "id": 14,
+    "content": "Câu 14: Theo Anh (Chị) người nào dưới đây chịu trách nhiệm chính trong việc đề ra các biện pháp an toàn, tổ chức kiểm tra và giám sát thực hiện tại các phân xưởng, hiện trường?",
+    "answers": [
+      "A. An toàn vệ sinh viên và Phòng Kỹ thuật An toàn Công ty.",
+      "B. Giám đốc, Phó giám đốc đơn vị sử dụng lao động hoặc Người quản lý, điều hành trực tiếp phân xưởng, bộ phận tương đương.",
+      "C. Người cho phép thực hiện việc cho phép làm việc ở tại hiện trường",
+      "D. Người chỉ huy trực tiếp tại hiện trường."
+    ],
+    "correctAnswer": "B. Giám đốc, Phó giám đốc đơn vị sử dụng lao động hoặc Người quản lý, điều hành trực tiếp phân xưởng, bộ phận tương đương."
+  },
+  {
+    "id": 15,
+    "content": "Câu 15: Theo Anh (Chị) vì sao lại quy định bắt buộc phải huấn luyện và kiểm tra an toàn ít nhất 01 lần trong 01 năm?",
+    "answers": [
+      "A. Để cập nhật các kiến thức mới, ôn lại các quy trình cũ nhằm loại bỏ sự chủ quan và đảm bảo nhân viên luôn duy trì được phản xạ cũng như kiến thức an toàn cần thiết trong môi trường làm việc nguy hiểm.",
+      "B. Để hoàn giúp mọi người nâng cao nhận thức về công tác An toàn vệ sinh lao động, giúp bản thân làm tốt, đảm bảo an toàn..",
+      "C. Để ngăn ngừa những rủi ro mất an toàn, nâng cao nhận thức cho mọi người sử dụng đúng và đầy đủ các PTBVCN, và dụng cụ an toàn phù hợp với công việc được giao .",
+      "D. Để đánh giá và phân cấp bậc an toàn."
+    ],
+    "correctAnswer": "A. Để cập nhật các kiến thức mới, ôn lại các quy trình cũ nhằm loại bỏ sự chủ quan và đảm bảo nhân viên luôn duy trì được phản xạ cũng như kiến thức an toàn cần thiết trong môi trường làm việc nguy hiểm."
+  },
+  {
+    "id": 17,
+    "content": "Câu 17: Khi phát hiện những vi phạm có nguy cơ dẫn đến tai nạn hoặc hư hỏng thiết bị, thì người làm công tác an toàn có quyền gì?",
+    "answers": [
+      "A. Lập biên bản vi phạm và đình chỉ công việc để thực hiện đủ, đúng các biện pháp an toàn.",
+      "B. Nhắc nhở, hướng dẫn, yêu cầu thực hiện đúng các biện pháp An toàn vệ sinh lao động.",
+      "C. Báo cáo lãnh đạo, chờ xin ý kiến chỉ đạo của lãnh đạo phân xưởng trước khi đình chỉ.",
+      "D. Báo cáo vượt cấp đến lãnh đạo để biết, khắc phục rồi tiếp tục thực hiện công việc"
+    ],
+    "correctAnswer": "A. Lập biên bản vi phạm và đình chỉ công việc để thực hiện đủ, đúng các biện pháp an toàn."
+  },
+  {
+    "id": 18,
+    "content": "Câu 18: Quy định về việc ban hành quy trình vận hành thiết bị của đơn vị là gì?",
+    "answers": [
+      "A. Xây dựng quy định vận hành các thiết bị đầy đủ, thực hiện nó theo sự kiểm tra tiếng mà kế hoạch công ty lập duyệt, và báo cáo thường xuyên.",
+      "B. Đơn vị phải ban hành quy trình vận hành thiết bị, trong đó có nội dung quy định về an toàn trong vận hành, sửa chữa, thí nghiệm.",
+      "C. Ban hành quy trình, hướng dẫn sử dụng, lắp đặt các thiết bị mới đưa vào sử dụng.",
+      "D. Quy trình vận hành nhất thiết phải có đầy đủ các nội dung quy định, hướng dẫn, vận hành, an toàn cho con người, thiết bị."
+    ],
+    "correctAnswer": "B. Đơn vị phải ban hành quy trình vận hành thiết bị, trong đó có nội dung quy định về an toàn trong vận hành, sửa chữa, thí nghiệm."
+  },
+  {
+    "id": 19,
+    "content": "Câu 19: Theo quy định việc ứng dụng công nghệ và trí tuệ nhân tạo vào quy trình an toàn được nhìn nhận như thế nào?",
+    "answers": [
+      "A. Cho phép ứng dụng, chú ý sai sót có thể làm sai do máy móc trí tuệ làm ra.",
+      "B. Phải chờ phê duyệt của cấp Tổng công ty cấp phần mềm mới được ứng dụng vào công tác",
+      "C. Chỉ được ứng dụng trong công tác kế toán, đào tạo, kiểm tra, huấn luyên An toàn, không chó phép ứng dụng trong tăng năng suất vì vẫn còn nhiều rủi ro.",
+      "D. Cho phép ứng dụng để tăng năng suất lao động nhưng vẫn phải bảo đảm an toàn theo quy định."
+    ],
+    "correctAnswer": "D. Cho phép ứng dụng để tăng năng suất lao động nhưng vẫn phải bảo đảm an toàn theo quy định."
+  },
+  {
+    "id": 20,
+    "content": "Câu 20: Khi quyết định đình chỉ công việc do mất an toàn có thể dẫn đến tai nạn hoặc hư hỏng thiết bị, người làm công tác an toàn phải chịu trách nhiệm như thế nào?",
+    "answers": [
+      "A. Phải coi trọng tính mạng con người là trên hết, phải chịu hoàn toàn trách nhiệm.",
+      "B. Phải chịu hoàn toàn trách nhiệm về quyết định của mình.",
+      "C. Phải chị trách nhiệm về quyết định đình chỉ của mình với lãnh đạo công ty và lãnh đạo phòng",
+      "D. Người vi phạm phải chịu trách nhiệm về quyết định đó trước lãnh đạo đơn vị và lãnh đạo Công ty"
+    ],
+    "correctAnswer": "B. Phải chịu hoàn toàn trách nhiệm về quyết định của mình."
+  },
+  {
+    "id": 21,
+    "content": "Câu 21: Theo Điều 4 Trang bị bảo hộ lao động, PTBVCN, dụng cụ an toàn quy định, trang thiết bị an toàn và phương tiện bảo vệ cá nhân phải tuân thủ các căn cứ pháp lý nào?",
+    "answers": [
+      "A. Thông tư quy định về chế độ trang cấp PTBVCN trong lao động.",
+      "B. QCVN về an toàn điện.",
+      "C. Các QCVN khác có liên quan.",
+      "D. Tất cả các phương án trên."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên."
+  },
+  {
+    "id": 23,
+    "content": "Câu 23: Đối với các phương tiện, dụng cụ an toàn chuyên dùng, quy định về kiểm định chất lượng trước khi cấp phát như thế nào?",
+    "answers": [
+      "A. Phải bảo đảm chất lượng, quy cách theo quy chuẩn, tiêu chuẩn và các quy định khác của nhà nước",
+      "B. Phải được kiểm định để đảm bảo chất lượng, quy cách theo quy định của pháp luật.",
+      "C. Phải bảo đảm hiệu quả ngăn ngừa tai nạn, dễ dàng trong sử dụng, bảo quản và không gây tác hại khác.",
+      "D. Phải đảm bảo các quy định về chất lượng, dễ sử dụng."
+    ],
+    "correctAnswer": "B. Phải được kiểm định để đảm bảo chất lượng, quy cách theo quy định của pháp luật."
+  },
+  {
+    "id": 24,
+    "content": "Câu 24: Trường hợp không có quy định pháp luật cụ thể về kiểm định một loại dụng cụ an toàn đặc thù, đơn vị phải thực hiện như thế nào?",
+    "answers": [
+      "A. Xây dựng hướng dẫn, ban hành quy trình kiểm định riêng của đơn vị để thực hiện.",
+      "B. Thực hiện kiểm định theo hướng dẫn của nhà chế tạo và phải được ghi nhận hoặc dán tem kiểm định.",
+      "C. Sử dụng các thiết bị đến khi Nhà nước ban hành, rồi mới đưa vào xây dựng kế hoạch kiểm định các loại dụng cụ.",
+      "D. Kỹ thuật viên đơn vị yêu cầu các tổ sản xuất kiểm tra theo định kỳ, ghi sổtheo dõi, phòng ngừa rủi ro."
+    ],
+    "correctAnswer": "B. Thực hiện kiểm định theo hướng dẫn của nhà chế tạo và phải được ghi nhận hoặc dán tem kiểm định."
+  },
+  {
+    "id": 27,
+    "content": "Câu 27: Quy định về việc thực hiện công việc khi các trang bị kỹ thuật an toàn bị hư hỏng là gì?",
+    "answers": [
+      "A. Chỉ thực hiện công việc khi có yêu cầu của Kỹ thuật viên, có sự giám sát của lãnh đạo Phân xưởng, phòng ban.",
+      "B. Cấm thực hiện công việc khi các trang bị này bị hư hỏng và không bảo đảm điều kiện an toàn.",
+      "C. Cho phép làm việc, nhưng phải có người cảnh giới, giám sát.",
+      "D. Cấm thực hiện, để gọn vào các tủ theo quy định mà Công ty ban hành."
+    ],
+    "correctAnswer": "B. Cấm thực hiện công việc khi các trang bị này bị hư hỏng và không bảo đảm điều kiện an toàn."
+  },
+  {
+    "id": 28,
+    "content": "Câu 28: Trách nhiệm của người lao động đối với phương tiện bảo vệ cá nhân và dụng cụ an toàn là gì?",
+    "answers": [
+      "A. Phải thường xuyên theo dõi, kiểm tra, sử dụng phù hợp với những công việc được giao.",
+      "B. Phải bảo quản, kiểm tra, sử dụng đúng và đầy đủ các PTBVCN, dụng cụ an toàn phù hợp với công việc.",
+      "C. Phải bảo quản, kiểm tra, sử dụng theo đúng đặc thù từng ngành nghề, công việc được giao, và thay thế định kỳ khi công ty trang cấp dù còn mới.",
+      "D. Báo cáo với thống kê đơn vị,trưởng đơn vị, làm tờ trình thay thế nếu bị hỏng trước thời hạn."
+    ],
+    "correctAnswer": "B. Phải bảo quản, kiểm tra, sử dụng đúng và đầy đủ các PTBVCN, dụng cụ an toàn phù hợp với công việc."
+  },
+  {
+    "id": 29,
+    "content": "Câu 29: Tại sao các trang bị kỹ thuật an toàn phải được \"bảo dưỡng định kỳ theo quy định của nhà chế tạo\"?",
+    "answers": [
+      "A. Để đảm bảo các tính năng bảo vệ luôn ở trạng thái tốt nhất, giúp tăng năng xuất sản lượng.",
+      "B. Để ngăn ngừa ngừa những sự cố, hỏng hóc không mong muốn do khách quan, và do con người.",
+      "C. Để đảm bảo các tính năng bảo vệ luôn ở trạng thái tốt nhất, phòng ngừa nguy cơ tai nạn lao động trong sản xuất.",
+      "D. Để đảm bảo các tính năng bảo vệ luôn ở trạng thái tốt nhất, ngăn ngừa rủi ro hỏng hóc đột xuất dẫn đến tai nạn khi đang làm việc."
+    ],
+    "correctAnswer": "D. Để đảm bảo các tính năng bảo vệ luôn ở trạng thái tốt nhất, ngăn ngừa rủi ro hỏng hóc đột xuất dẫn đến tai nạn khi đang làm việc."
+  },
+  {
+    "id": 31,
+    "content": "Câu 31: Trước khi tiến hành công việc, Đơn vị công tác có trách nhiệm gì trong việc phối hợp với Đơn vị quản lý vận hành?",
+    "answers": [
+      "A. Xây dựng kế hoạch và thời gian vào làm việc báo cáo cho phòng Kỹ thuật và An toàn công ty, giám sát nếu thời gian tiến độ gấp..",
+      "B. Thống nhất với các đơn vị QLVH có liên quan, phối hợp với các đơn vị thực hiện sửa chữa khi phát sinh các sự cố ngoài mong muốn xảy ra.",
+      "C. Thống nhất nội dung thực hiện theo kế hoạch và bối trí nhóm công tác theo đúng nội dung đơn vị thống nhất, được duyệt.",
+      "D. Thống nhất với các Đơn vị QLVH có liên quan về tiến độ và tổ chức các Đơn vị công tác phù hợp với công việc và điều kiện thực tế hiện trường."
+    ],
+    "correctAnswer": "D. Thống nhất với các Đơn vị QLVH có liên quan về tiến độ và tổ chức các Đơn vị công tác phù hợp với công việc và điều kiện thực tế hiện trường."
+  },
+  {
+    "id": 32,
+    "content": "Câu 32: Việc tổ chức Đơn vị công tác làm việc theo một PCT hoặc LCTphải đảm bảo nguyên tắc vàng nào sau đây?",
+    "answers": [
+      "A. Bối trí người chỉ dẫn những cụ thể những yếu tố nguy hiểm để thực hiện công việc đảm bảo an toàn..",
+      "B. Người CHTT và Người GSATĐ (nếu có) phải giám sát được tất cả nhân viên đơn vị công tác trong thời gian làm việc.",
+      "C. Người CHTT và Người Cho phép phối hợp giám sát được tất cả nhân viên đơn vị công tác trong thời gian làm việc.",
+      "D. Người CHTT phải phân, chỉ dẫn những nguy cơ rủi ro để công nhân thực hiện đúng sự chỉ dẫn, phòng ngừa nguy cơ cháy nổ tại vị trí đơn vị quản lý."
+    ],
+    "correctAnswer": "B. Người CHTT và Người GSATĐ (nếu có) phải giám sát được tất cả nhân viên đơn vị công tác trong thời gian làm việc."
+  },
+  {
+    "id": 34,
+    "content": "Câu 34: Cấp có thẩm quyền của Đơn vị công tác phải chịu trách nhiệm gì trước pháp luật theo quy định này?",
+    "answers": [
+      "A. Chịu trách nhiệm về việc trang bị đầy đủ quần áo bảo hộ, bậc ATĐ, đối với từng loại công việc và chức danh rong PCT, LCT được ghi trong Đăng ký công tác.",
+      "B. Chịu trách nhiệm về việc phân giao, sử dụng người có bậc ATĐ tương ứng với từng công việc, chức danh, nhiệm vụ được phân giao trong PCT.",
+      "C. Chịu trách nhiệm nếu xảy ra những tai nạn làm tổn thương hay chết người phải chịu trách nhiệm trước pháp luật",
+      "D. Chịu hoàn toàn trách nhiệm về việc đáp ứng yêu cầu bậc ATĐ đối với từng loại công việc và các chức danh trong PCT/LCT được ghi trong Đăng ký công tác."
+    ],
+    "correctAnswer": "D. Chịu hoàn toàn trách nhiệm về việc đáp ứng yêu cầu bậc ATĐ đối với từng loại công việc và các chức danh trong PCT/LCT được ghi trong Đăng ký công tác."
+  },
+  {
+    "id": 36,
+    "content": "Câu 36: Đơn vị quản lý vận hành có trách nhiệm phối hợp với những bên nào để triển khai công việc theo đúng kế hoạch và đảm bảo an toàn?",
+    "answers": [
+      "A. Phối hợp với Đơn vị công tác và người chỉ Huy trực tiếp tại hiện trường.",
+      "B. Phối hợp với Phòng Kỹ thuật và An toàn.",
+      "C. Chủ động phối hợp với Đơn vị công tác và Đơn vị điều độ.",
+      "D. Chủ động phối hợp với Người chỉ huy trực tiếp và nhóm công tác."
+    ],
+    "correctAnswer": "C. Chủ động phối hợp với Đơn vị công tác và Đơn vị điều độ."
+  },
+  {
+    "id": 37,
+    "content": "Câu 37: Khi phạm vi công việc liên quan đến thiết bị không thuộc quyền quản lý của mình, Đơn vị QLVH phải thực hiện trách nhiệm gì?",
+    "answers": [
+      "A. Yêu cầu đơn vị vào công tác liên hệ Phòng Kỹ thuật và An toàn, và các bên liên quan để làm biện pháp an toàn thi công.",
+      "B. Phải cử người thực hiện giám sát các thiết bị, nhân viên công tác để đảm bảo an toàn",
+      "C. Chủ động phối hợp với Đơn vị QLVH khác để thực hiện các biện pháp an toàn cho Đơn vị công tác.",
+      "D. Chủ động phối hợp với Đơn vị Công tác và Đơn vị QLVH khác để thực hiện các biện pháp an toàn cho đơn vị công tác."
+    ],
+    "correctAnswer": "C. Chủ động phối hợp với Đơn vị QLVH khác để thực hiện các biện pháp an toàn cho Đơn vị công tác."
+  },
+  {
+    "id": 38,
+    "content": "Câu 38: Ai là người chịu trách nhiệm thực hiện các biện pháp kỹ thuật chuẩn bị nơi làm việc tại hiện trường?",
+    "answers": [
+      "A. Nhân viên đơn vị công tác và nhân viên Vận hành.",
+      "B. Nhân viên vận hành do Đơn vị quản lý vận hành cử.",
+      "C. Nhân viên trực vận hành tại khu vực đó.",
+      "D. Kỹ thuật viên của đơn vị."
+    ],
+    "correctAnswer": "B. Nhân viên vận hành do Đơn vị quản lý vận hành cử."
+  },
+  {
+    "id": 39,
+    "content": "Câu 39: Quy định về trách nhiệm cấp PCT hoặc LCT được xác định như thế nào?",
+    "answers": [
+      "A. Do đơn vị công tác, khảo sát, xây dựng, Đơn vị vận hành cấp phiếu để đảm bảo thời gian và tiến độ thi công.",
+      "B. Đường dây, thiết bị điện do đơn vị nào quản lý vận hành thì đơn vị đó chịu trách nhiệm cấp PCT/LCT.",
+      "C. ĐD, TBĐ do đơn vị đơn vị quản lý vận hành phối hợp với đơn vị Công tác cấp, thực hiện theo đúng kế hoạch.",
+      "D. Phải do Đơn vị giao nhiệm vụ, ký lãnh đạo Công ty đồng ý, và chịu trách nhiệu cấp PCT/CLT."
+    ],
+    "correctAnswer": "B. Đường dây, thiết bị điện do đơn vị nào quản lý vận hành thì đơn vị đó chịu trách nhiệm cấp PCT/LCT."
+  },
+  {
+    "id": 40,
+    "content": "Câu 40: Khi công tác liên quan đến nhiều Đơn vị QLVH, Phiếu công tác phải thể hiện nội dung gì để đảm bảo an toàn tuyệt đối?",
+    "answers": [
+      "A. Ghi tên những đơn vị tham gia công tác, sửa chữa vào sổ theo dõi, để thuận tiện cho công tác phối hợp khi liên quan.",
+      "B. Phải ghi đầy đủ các biện pháp an toàn do Đơn vị QLVH khác thực hiện (có xác nhận của người thực hiện các biện pháp đó).",
+      "C. Phải ghi đầy đủ các nội dung theo mẫu quy định và ký/xác nhận.",
+      "D. Phải ghi đầy đủ các biện pháp an toàn của Đơn vị QLVH khác trước khi thực hiện."
+    ],
+    "correctAnswer": "B. Phải ghi đầy đủ các biện pháp an toàn do Đơn vị QLVH khác thực hiện (có xác nhận của người thực hiện các biện pháp đó)."
+  },
+  {
+    "id": 41,
+    "content": "Câu 41: Đơn vị quản lý vận hành có trách nhiệm cử các chức danh nào để phối hợp với Đơn vị công tác tại hiện trường?",
+    "answers": [
+      "A. Cử Người cho phép và người cánh giới nếu công việc có thể gây nguy hiểm.",
+      "B. Cử Người cho phép thực hiện việc cho phép làm việc tại hiện trường.",
+      "C. Cử Người giám sát an toàn điện theo đề nghị của Đơn vị công tác.",
+      "D. Cả phương án B và C đều đúng."
+    ],
+    "correctAnswer": "D. Cả phương án B và C đều đúng."
+  },
+  {
+    "id": 42,
+    "content": "Câu 42: Để giám sát và quản lý các Đơn vị công tác đang làm việc, bộ phận trực tiếp vận hành phải thực hiện biện pháp gì trên sơ đồ vận hành hoặc phần mềm quản lý?",
+    "answers": [
+      "A. Treo thẻ các đơn vị công tác, ghi sổ theo dõi.",
+      "B. Treo thẻ, gán nhãn hoặc hình thức khác để đánh dấu từng Đơn vị công tác tại nơi tiến hành công việc.",
+      "C. Gắn nhãn trên các khu vực sơ đồ mà đơ vị công tác đang thực hiện, ghi sổ nhật ký theo dõi công tác.",
+      "D. Đánh dấu vào sơ đồ, treo thẻ khu vực thi công nơi đơn vị công tác."
+    ],
+    "correctAnswer": "B. Treo thẻ, gán nhãn hoặc hình thức khác để đánh dấu từng Đơn vị công tác tại nơi tiến hành công việc."
+  },
+  {
+    "id": 43,
+    "content": "Câu 43: Trong trường hợp Đơn vị QLVH là Đơn vị công tác, yêu cầu bắt buộc khi triển khai kế hoạch công việc là gì?",
+    "answers": [
+      "A. Thực hiện theo LCT, ghi đầy đủ các biện pháp an toàn",
+      "B. Phải lập phương án cụ thể, chi tiết khi triển khai kế hoạch công việc.",
+      "C. Phải lập Biện pháp an toàn thi công, mới được triển khai công việc.",
+      "D. Phải cử Người cho phép và không cần người GSAT."
+    ],
+    "correctAnswer": "B. Phải lập phương án cụ thể, chi tiết khi triển khai kế hoạch công việc."
+  },
+  {
+    "id": 44,
+    "content": "Câu 44: Khi Đơn vị QLVH tự thực hiện công việc vừa là đơn vị quản lý và vừa đơn vị thi công, việc phân định trách nhiệm được quy định như thế nào?",
+    "answers": [
+      "A. Phân định rõ trách nhiệm thực hiện của từng chức danh trong Phiếu công tác và các bộ phận liên quan để thực hiện đúng quy trình.",
+      "B. Phân định rõ trách nhiệm thực hiện của từng chức danh trong Phiếu công tác và Nhóm công tác để thực hiện đúng quy định.",
+      "C. Người chỉ huy trực tiếp do đơn vị cử sẽ chịu toàn bộ trách nhiệm thay cho các chức danh khác nếu để xảy ra.",
+      "D. Người lãnh đạo đơn vị và người chỉ huy trực tiếp do đơn vị cử sẽ chịu toàn bộ trách nhiệm."
+    ],
+    "correctAnswer": "A. Phân định rõ trách nhiệm thực hiện của từng chức danh trong Phiếu công tác và các bộ phận liên quan để thực hiện đúng quy trình."
+  },
+  {
+    "id": 46,
+    "content": "Câu 46: Theo quy định, Người cấp phiếu phải đáp ứng những yêu cầu cơ bản nào về chuyên môn?",
+    "answers": [
+      "A. Phải nắm vững về vận hành nhà máy điện/trạm điện do đơn vị mình trực tiếp quản lý.",
+      "B. Biết được nội dung công việc và điều kiện đảm bảo ATĐ.",
+      "C. Có khả năng đề ra đủ, đúng các biện pháp an toàn cho Đơn vị công tác.",
+      "D. Tất cả các phương án trên."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên."
+  },
+  {
+    "id": 48,
+    "content": "Câu 48: Đối với các công tác có kế hoạch, những chức danh nào dưới đây có thẩm quyền làm Người cấp phiếu?",
+    "answers": [
+      "A. Người cấp phiếu là Giám đốc/Phó giám đốc, Trưởng/Phó đơn vị/đội/tổ, Quản đốc/PQĐ Phân xưởng, Kỹ thuật viên hoặc người được giao nhiệm vụ, Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính.",
+      "B. Giám đốc hoặc Phó giám đốc đơn vị/ Trưởng/Phó đơn vị, đội, tổ. Quản đốc hoặc Phó quản đốc phân xưởng vận hành hoặc người được giao nhiệm vụ.",
+      "C. Người cấp phiếu là Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính hoặc người được giao nhiệm vụ.",
+      "D. Trưởng/Phó đơn vị, đội, tổ. Quản đốc hoặc Phó quản đốc phân xưởng vận hành hoặc người được giao nhiệm vụ."
+    ],
+    "correctAnswer": "B. Giám đốc hoặc Phó giám đốc đơn vị/ Trưởng/Phó đơn vị, đội, tổ. Quản đốc hoặc Phó quản đốc phân xưởng vận hành hoặc người được giao nhiệm vụ."
+  },
+  {
+    "id": 49,
+    "content": "Câu 49: Đối với các công tác ngoài kế hoạch, những chức danh nào dưới đây có thẩm quyền làm Người cấp phiếu?",
+    "answers": [
+      "A. Giám đốc hoặc Phó giám đốc đơn vị/ Trưởng/Phó đơn vị, đội, tổ. Quản đốc hoặc Phó quản đốc phân xưởng vận hành hoặc người được giao nhiệm vụ.",
+      "B. Người cấp phiếu là Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính hoặc người được giao nhiệm vụ.",
+      "C. Người cấp phiếu là Giám đốc, Trưởng/Phó đơn vị/đội/tổ, Phó quản đốc phân xưởng vận hành, Kỹ thuật viên hoặc người được giao nhiệm vụ, Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính.",
+      "D. Người cấp phiếu là Giám đốc/Phó giám đốc, Trưởng/Phó đơn vị/đội/tổ, Quản đốc/Phó quản đốc phân xưởng vận hành, Kỹ thuật viên hoặc người được giao nhiệm vụ, Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính."
+    ],
+    "correctAnswer": "D. Người cấp phiếu là Giám đốc/Phó giám đốc, Trưởng/Phó đơn vị/đội/tổ, Quản đốc/Phó quản đốc phân xưởng vận hành, Kỹ thuật viên hoặc người được giao nhiệm vụ, Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính."
+  },
+  {
+    "id": 50,
+    "content": "Câu 50: Đối với các công tác xử lý sự cố, những chức danh nào dưới đây có thẩm quyền làm Người cấp phiếu?",
+    "answers": [
+      "A. Người cấp phiếu là Giám đốc/Phó giám đốc, Trưởng/Phó đơn vị/đội/tổ, Quản đốc/Phó quản đốc phân xưởng vận hành, Kỹ thuật viên hoặc người được giao nhiệm vụ, Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính.",
+      "B. Người cấp phiếu là Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính hoặc người được giao nhiệm vụ.",
+      "C. Người cấp phiếu là Giám đốc, Trưởng/Phó đơn vị/đội/tổ, Phó quản đốc phân xưởng vận hành, Kỹ thuật viên hoặc người được giao nhiệm vụ, Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính.",
+      "D. Giám đốc hoặc Phó giám đốc đơn vị/ Trưởng/Phó đơn vị, đội, tổ. Quản đốc hoặc Phó quản đốc phân xưởng vận hành hoặc người được giao nhiệm vụ."
+    ],
+    "correctAnswer": "B. Người cấp phiếu là Nhân viên vận hành ca trực có chức danh Trưởng ca/Trưởng kíp/Trực chính hoặc người được giao nhiệm vụ."
+  },
+  {
+    "id": 51,
+    "content": "Câu 51: Theo quy định, khi thực hiện cấp phiếu cho công tác ngoài kế hoạch hoặc xử lý sự cố, Người cấp phiếu phải đảm bảo yêu cầu gì?",
+    "answers": [
+      "A. Phải nắm vững về vận hành nhà máy điện/trạm điện, biết nội dung công việc và điều kiện đảm bảo an toàn điện.",
+      "B. Phải có bậc 4 ATĐ trở lên.",
+      "C. Đề ra đủ và đúng các biện pháp an toàn cho Đơn vị công tác.",
+      "D. Tất cả các yêu cầu trên"
+    ],
+    "correctAnswer": "D. Tất cả các yêu cầu trên"
+  },
+  {
+    "id": 53,
+    "content": "Câu 53: Khi lập Phiếu công tác hoặc Lệnh công tác, trách nhiệm đầu tiên của Người cấp phiếu là gì?",
+    "answers": [
+      "A. Phải ghi đầy đủ các nội dung theo mẫu quy định và ký/xác nhận điện tử cấp phiếu.",
+      "B. Phải ghi đầy đủ các biện pháp an toàn, ký vào phần cuối của phiếu sau khi kết thúc công việc.",
+      "C. Giao Phiếu cho người chỉ huy tiếp, nhân viên công tác.",
+      "D. Phải luôn có mặt tại nơi làm việc để giám sát an toàn cho nhân viên đơn vị công tác"
+    ],
+    "correctAnswer": "A. Phải ghi đầy đủ các nội dung theo mẫu quy định và ký/xác nhận điện tử cấp phiếu."
+  },
+  {
+    "id": 54,
+    "content": "Câu 54: Ngoài việc giao Phiếu công tác/Lệnh công tác, Người cấp phiếu còn phải thực hiện trách nhiệm chỉ dẫn nào sau đây?",
+    "answers": [
+      "A. Chỉ dẫn khu vực phạm vi làm việc cho Đơn vị công tác, sửa chữa, nhắc nhở mọi người thực hiện đầy đủ BHLĐ.",
+      "B. Chỉ dẫn những yêu cầu cụ thể và những yếu tố nguy hiểm để thực hiện công việc.",
+      "C. Chỉ dẫn những những yếu tố nguy hiểm, cách sử dụng các trang bị phương tiện mà đơn vị Phân xưởng Vận hành đang sử dụng.",
+      "D. Chỉ dẫn cách sử dụng các công cụ, thiết bị dụng, cụ cầm tay thông thường để đơn vị công tác sử dụng an toàn."
+    ],
+    "correctAnswer": "B. Chỉ dẫn những yêu cầu cụ thể và những yếu tố nguy hiểm để thực hiện công việc."
+  },
+  {
+    "id": 55,
+    "content": "Câu 55: Sau khi công việc hoàn thành và nhận lại phiếu, Người cấp phiếu có trách nhiệm gì cuối cùng?",
+    "answers": [
+      "A. Ký/xác nhận điện tử cho phép vào làm việc và bàn giao nơi làm việc cho đơn vị công tác.",
+      "B. Kiểm tra và ký/xác nhận trên phần mềm điện tử kết thúc công việc.",
+      "C. Kiểm tra và ký/xác nhận điện tử hoàn thành phiếu công tác/lệnh công tác.",
+      "D. Kiểm tra lại các biện pháp an toàn cần thiết."
+    ],
+    "correctAnswer": "C. Kiểm tra và ký/xác nhận điện tử hoàn thành phiếu công tác/lệnh công tác."
+  },
+  {
+    "id": 56,
+    "content": "Câu 56: Theo quy định, Người cho phép là người thuộc đơn vị nào và thực hiện nhiệm vụ gì?",
+    "answers": [
+      "A. Thuộc Đơn vị quản lý vận hành, được lãnh đạo công ty giao nhiệm vụ.",
+      "B. Thuộc Đơn vị quản lý vận hành, thực hiện nhiệm vụ giao nhận hiện trường với Đơn vị công tác.",
+      "C. Thuộc Đơn vị quản lý vận hành, thực hiện nhiệm vụ bàn giao nơi làm việc cho đơn vị công tác",
+      "D. Thuộc Đơn vị quản lý vận hành, chịu trách nhiệm kiểm tra việc thực hiện đầy đủ các biện pháp kỹ thuật an toàn điện thuộc trách nhiệm của mình."
+    ],
+    "correctAnswer": "B. Thuộc Đơn vị quản lý vận hành, thực hiện nhiệm vụ giao nhận hiện trường với Đơn vị công tác."
+  },
+  {
+    "id": 58,
+    "content": "Câu 58: Những chức danh nào dưới đây trong ca trực vận hành thường được giao nhiệm vụ làm Người cho phép?",
+    "answers": [
+      "A. Trưởng kíp nhiên liệu, trực chính, lái máy đánh phá đống, vận hành băng tải",
+      "B. Trưởng kíp lò máy, trực trạm nhà dầu, trực trạm nhà dầu.",
+      "C. Trưởng ca, Trưởng kíp hoặc Trực chính.",
+      "D. Trưởng kíp hóa, xử lý nướ lò, xử lý nước thải"
+    ],
+    "correctAnswer": "C. Trưởng ca, Trưởng kíp hoặc Trực chính."
+  },
+  {
+    "id": 59,
+    "content": "Câu 59: Người cho phép chịu trách nhiệm chính về nội dung nào dưới đây khi chuẩn bị chỗ làm việc cho đơn vị công tác?",
+    "answers": [
+      "A. Cùng với Người chỉ huy trực tiếp tiếp nhận và phải luôn có mặt tại vị trí cần cảnh giới để bảo đảm an toàn.",
+      "B. Chịu trách nhiệm kiểm tra việc thực hiện đầy đủ các biện pháp kỹ thuật an toàn điện thuộc trách nhiệm của mình (như cắt điện, tiếp địa, rào chắn...).",
+      "C. Chịu trách nhiệm kiểm tra lại và thực hiện đầy đủ các biện pháp an toàn cần thiết.",
+      "D. chịu trách nhiệm phối hợp hoạt động của các đơn vị công tác trong quá trình thực hiện công việc."
+    ],
+    "correctAnswer": "B. Chịu trách nhiệm kiểm tra việc thực hiện đầy đủ các biện pháp kỹ thuật an toàn điện thuộc trách nhiệm của mình (như cắt điện, tiếp địa, rào chắn...)."
+  },
+  {
+    "id": 61,
+    "content": "Câu 61: Thủ tục pháp lý bắt buộc để Người cho phép xác nhận cho đơn vị công tác vào làm việc tại hiện trường là gì?",
+    "answers": [
+      "A. Ký và xác nhận cho phép đơn vị công tác vào làm việc, giao nơi làm việc cho đơn vị thi công, theo dõi nhóm công tác.",
+      "B. Ký và xác nhận cho phép đơn vị công tác vào làm việc, trực tiếp bàn giao các phương tiện dụng cụ, thiết bị cho đơn vị công tác.",
+      "C. Ký hoặc xác nhận điện tử cho phép vào làm việc và bàn giao nơi làm việc cho đơn vị công tác trên Phiếu công tác.",
+      "D. Cùng với người Người chỉ huy trực tiếp kiểm tra sơ bộ sức khỏe nhân viên đơn vị công tác, phương tiện sơ cứu thiết yếu."
+    ],
+    "correctAnswer": "C. Ký hoặc xác nhận điện tử cho phép vào làm việc và bàn giao nơi làm việc cho đơn vị công tác trên Phiếu công tác."
+  },
+  {
+    "id": 63,
+    "content": "Câu 63: Trong trường hợp nào đơn vị công tác bắt buộc phải cử Người giám sát an toàn điện riêng?",
+    "answers": [
+      "A. Khi thực hiện các công việc không có chuyên môn về điện (nề, mộc, cơ khí...) nhưng có yếu tố nguy hiểm có thể dẫn đến tai nạn điện mà Người CHTT không thể kiêm nhiệm giám sát.",
+      "B. Khi làm việc ở những nơi đặc biệt nguy hiểm về điện (mức độ rủi ro từ cấp 4 trở lên theo quy định của EVNGENCO1).",
+      "C. Khi có yếu tố nguy hiểm dễ dẫn đến tai nạn điện mà Người CHTT không thể vừa chỉ huy GSATĐ được.",
+      "D. Tất cả các phương án trên."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên."
+  },
+  {
+    "id": 64,
+    "content": "Câu 64: Theo Quy định công tác an toàn trong Tổng công ty Phát điện 1, công việc có mức độ rủi ro từ cấp mấy trở lên thì cần cử Người GSATĐ riêng?",
+    "answers": [
+      "A. Cấp 2 trở lên.",
+      "B. Cấp 3 trở lên.",
+      "C. Cấp 4 trở lên.",
+      "D. Cấp 5."
+    ],
+    "correctAnswer": "C. Cấp 4 trở lên."
+  },
+  {
+    "id": 65,
+    "content": "Câu 65: Ai là người có trách nhiệm chính trong việc quyết định cử Người GSATĐ khi Người chỉ huy trực tiếp không thể kiêm nhiệm được vai trò giám sát?",
+    "answers": [
+      "A. Nhân viên đơn vị công tác tự cử.",
+      "B. Đơn vị công tác phối hợp với Đơn vị quản lý vận hành để thực hiện cử người phù hợp.",
+      "C. Đơn vị công tác phối hợp với Người cho phép cử người được lãnh đạo Công ty phê duyệt.",
+      "D. Đơn vị Phân xưởng vân hành ."
+    ],
+    "correctAnswer": "B. Đơn vị công tác phối hợp với Đơn vị quản lý vận hành để thực hiện cử người phù hợp."
+  },
+  {
+    "id": 66,
+    "content": "Câu 66: Yêu cầu về bậc an toàn điện đối với Người giám sát an toàn điện được quy định như thế nào?",
+    "answers": [
+      "A. Có bậc 5 ATĐ trở lên (cho phép bậc 4 ATĐ khi làm việc ở đường dây, thiết bị điện hạ áp).",
+      "B. Có bậc 4 ATĐ trở lên (cho phép bậc 3 ATĐ khi làm việc ở đường dây, thiết bị điện hạ áp).",
+      "C. Có bậc 3ATĐ trở lên (cho phép bậc 2 ATĐ khi làm việc ở đường dây, thiết bị điện hạ áp).",
+      "D. Có Bậc 5 ATĐ"
+    ],
+    "correctAnswer": "B. Có bậc 4 ATĐ trở lên (cho phép bậc 3 ATĐ khi làm việc ở đường dây, thiết bị điện hạ áp)."
+  },
+  {
+    "id": 67,
+    "content": "Câu 67: Trong quy trình bắt đầu công việc, Người giám sát an toàn điện có trách nhiệm phối hợp với ai để tiếp nhận nơi làm việc?",
+    "answers": [
+      "A. Phối hợp với Người lãnh đạo công việc.",
+      "B. Cùng với Người cho phép để tiếp nhận nơi làm viêc.",
+      "C. Cùng với người Cho phép và người chỉ huy trực tiếp tiếp nhận nơi làm việc.",
+      "D. Cùng với Người chỉ huy trực tiếp tiếp nhận nơi làm việc."
+    ],
+    "correctAnswer": "D. Cùng với Người chỉ huy trực tiếp tiếp nhận nơi làm việc."
+  },
+  {
+    "id": 69,
+    "content": "Câu 69: Theo quy định, trường hợp nào sau đây bắt buộc phải cử Người lãnh đạo công việc?",
+    "answers": [
+      "A. Khi có nhiều đơn vị công tác cùng thực hiện trên một ĐD, TBĐ, và cóphối hợp biện pháp ATĐ, đơn vị công tác cần phối hợp với nhau về thời gian làm việc. Thí nghiệm ĐD, TBĐ khi có đơn vị công tác khác thực hiện công việc trên ĐD, TBĐ đó.",
+      "B. Khi cần sự phối hợp biện pháp ATĐ, đơn vị công tác cần phối hợp với nhau về thời gian làm việc. Thí nghiệm ĐD, TBĐ khi có đơn vị công tác khác thực hiện công việc trên ĐD, TBĐ đó.",
+      "C. Khi có nhiều đơn vị công tác cùng thực hiện trên một ĐD, TBĐ, và có phối hợp biện pháp ATĐ, đơn vị công tác cần phối hợp với nhau về thời gian làm việc.",
+      "D. Khi có nhiều đơn vị công tác cùng thực hiện trên một ĐD, TBĐ, và có phối hợp biện pháp ATĐ, Thí nghiệm ĐD, TBĐ khi có đơn vị công tác khác thực hiện công việc trên ĐD, TBĐ đó."
+    ],
+    "correctAnswer": "A. Khi có nhiều đơn vị công tác cùng thực hiện trên một ĐD, TBĐ, và cóphối hợp biện pháp ATĐ, đơn vị công tác cần phối hợp với nhau về thời gian làm việc. Thí nghiệm ĐD, TBĐ khi có đơn vị công tác khác thực hiện công việc trên ĐD, TBĐ đó."
+  },
+  {
+    "id": 70,
+    "content": "Câu 70: Yêu cầu về bậc an toàn điện đối với Người lãnh đạo công việc là bậc mấy?",
+    "answers": [
+      "A. Bậc 3 ATĐ.",
+      "B. Bậc 4 ATĐ.",
+      "C. Bậc 5 ATĐ.",
+      "D. Không quy định bậc cụ thể, tùy vào thâm niên công tác."
+    ],
+    "correctAnswer": "C. Bậc 5 ATĐ."
+  },
+  {
+    "id": 71,
+    "content": "Câu 71: Trong trường hợp các Đơn vị công tác không cùng một tổ chức hoạt động điện lực, đơn vị nào có trách nhiệm cử Người lãnh đạo công việc?",
+    "answers": [
+      "A. Mỗi đơn vị công tác tự cử Người LĐCV.",
+      "B. Đơn vị quản lý vận hành phải cử Người LĐCV.",
+      "C. Do hai đơn vị thống nhất và báo cáo về đơn vị Quản lý Vận hành.",
+      "D. Do Người chỉ huy trực tiếp của từng nhóm cử ra Người LĐCV."
+    ],
+    "correctAnswer": "B. Đơn vị quản lý vận hành phải cử Người LĐCV."
+  },
+  {
+    "id": 72,
+    "content": "Câu 72: Trách nhiệm chính của Người lãnh đạo công việc trong quá trình thực hiện công việc là gì?",
+    "answers": [
+      "A. Chịu trách nhiệm kiểm tra việc thực hiện đầy đủ các biện pháp kỹ thuật an toàn điện thuộc trách nhiệm của mình để chuẩn bị chỗ làm việc cho đơn vị công tác.",
+      "B. Chịu trách nhiệm phối hợp hoạt động của các đơn vị công tác trong suốt quá trình thực hiện công việc.",
+      "C. Ghi đầy đủ các nội dung theo mẫu quy định và ký/xác nhận điện tử cấp phiếu công tác/lệnh công tác.",
+      "D. Ký/xác nhận điện tử cho phép vào làm việc và bàn giao nơi làm việc cho đơn vị công tác."
+    ],
+    "correctAnswer": "B. Chịu trách nhiệm phối hợp hoạt động của các đơn vị công tác trong suốt quá trình thực hiện công việc."
+  },
+  {
+    "id": 73,
+    "content": "Câu 73: Trong quy trình nhận và trả hiện trường, Người lãnh đạo công việc có trách nhiệm gì?",
+    "answers": [
+      "A. Kiểm tra và ký/xác nhận điện tử hoàn thành phiếu công tác/ lệnh công tác sau khi nhận lại.",
+      "B. Phải luôn có mặt tại nơi làm việc để giám sát an toàn về điện cho nhânviên đơn vị công tác và không được làm thêm nhiệm vụ khác",
+      "C. Tiếp nhận thông tin từ Người chỉ huy trực tiếp khi các tổ đội này nhận hoặc trả hiện trường công tác.",
+      "D. Phối hợp với Người chỉ huy trực tiếp để thực hiện công việc bảo đảm an toàn cho cộng đồng."
+    ],
+    "correctAnswer": "C. Tiếp nhận thông tin từ Người chỉ huy trực tiếp khi các tổ đội này nhận hoặc trả hiện trường công tác."
+  },
+  {
+    "id": 74,
+    "content": "Câu 74: Theo quy định, những trường hợp nào sau đây bắt buộc phải có Người cảnh giới khi thực hiện công việc?",
+    "answers": [
+      "A. Khi công việc có thể gây nguy hiểm cho cộng đồng.",
+      "B. Khi các biện pháp như biển báo, rào chắn chưa đủ đảm bảo an toàn cho cộng đồng.",
+      "C. Khi Người chỉ huy trực tiếp không đủ khả năng kiêm nhiệm vai trò Người CG.",
+      "D. Tất cả các phương án trên."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên."
+  },
+  {
+    "id": 75,
+    "content": "Câu 75: Việc cử Người cảnh giới tại hiện trường được quyết định như thế nào?",
+    "answers": [
+      "A. Do Đơn vị quản lý vận hành quyết định nếu xuất hiện trường hợp cần thiết.",
+      "B. Do Người Chỉ huy trực tiếp và người cho phép thống nhất nếu xuất hiện trường hợp cần thiết.",
+      "C. Đơn vị công tác xây dựng phương án, thống nhất cử Người CG nếu xuất hiện trường hợp nguy hiểm.",
+      "D. Đơn vị công tác và Đơn vị quản lý vận hành phải thống nhất cử Người CG nếu xuất hiện trường hợp cần thiết."
+    ],
+    "correctAnswer": "D. Đơn vị công tác và Đơn vị quản lý vận hành phải thống nhất cử Người CG nếu xuất hiện trường hợp cần thiết."
+  },
+  {
+    "id": 76,
+    "content": "Câu 76: Theo Anh (Chị) dưới đây đâu là trách nhiệm của người cảnh giới",
+    "answers": [
+      "A. Phải có mặt lúc bắt đầu đặt rào chắn và sau khi nghiệm thu kết thúc công việc.",
+      "B. Cùng với Người chỉ huy trực tiếp tiếp nhận và phải luôn có mặt tại vị trí cần cảnh giới để bảo đảm an toàn cho cộng đồng.",
+      "C. Trực tiếp hoặc phân công nhân viên đơn vị công tác đặt, di chuyển, tháo dỡ các biển báo an toàn điện, rào chắn, nối đất di động trong khi làm việc và phổ biến cho tất cá nhân viên đơn vị công tác biết",
+      "D. Phải cùng người cho phép thực hiện việc cho phép làm việc ở tại hiện trường."
+    ],
+    "correctAnswer": "B. Cùng với Người chỉ huy trực tiếp tiếp nhận và phải luôn có mặt tại vị trí cần cảnh giới để bảo đảm an toàn cho cộng đồng."
+  },
+  {
+    "id": 77,
+    "content": "Câu 77: Theo quy định, Người ra lệnh phải đáp ứng những yêu cầu cơ bản nào về trình độ chuyên môn và năng lực?",
+    "answers": [
+      "A. Phải có trình độ Cao đẳng trở lên và có thâm niên công tác 3 năm tại nhà máy, phải nắm vững về vận hành trậm điện hoặc nhà máy điện do đơn vị mình trục tiếp quản lý.",
+      "B. Phải nắm vững về vận hành trạm điện hoặc nhà máy điện do đơn vị mình trực tiếp quản lý.",
+      "C. Biết được nội dung công việc và các điều kiện đảm bảo an toàn điện khi tiến hành công việc.",
+      "D. Cả phương án B và C đều đúng."
+    ],
+    "correctAnswer": "D. Cả phương án B và C đều đúng."
+  },
+  {
+    "id": 78,
+    "content": "Câu 78: Yêu cầu về bậc an toàn điện tối thiểu đối với Người ra lệnh là bậc mấy?",
+    "answers": [
+      "A. Bậc 2 ATĐ trở lên.",
+      "B. Bậc 3 ATĐ trở lên.",
+      "C. Bậc 4 ATĐ trở lên.",
+      "D. Bậc 5 ATĐ."
+    ],
+    "correctAnswer": "B. Bậc 3 ATĐ trở lên."
+  },
+  {
+    "id": 81,
+    "content": "Câu 81: Khi ra Lệnh công tác, Người ra lệnh có trách nhiệm thực hiện các thủ tục giấy tờ/điện tử như thế nào?",
+    "answers": [
+      "A. Phải ghi đầy đủ các nội dung theo mẫu quy định và ký/xác nhận điện tử cấp phiếu công tác/lệnh công tác.",
+      "B. Giao phiếu công tác/lệnh công tác, chỉ dẫn những yêu cầu cụ thể và những yếu tố nguy hiểm để thực hiện công việc.",
+      "C. Phải ghi đầy đủ nội dung LCT, trực tiếp ký/xác nhận điện tử và giao LCT cho Người CHTT hoặc Người thi hành lệnh.",
+      "D. Chủ động phối hợp với Đơn vị QLVH khác thực hiện các biện pháp an toàn cho Đơn vị công tác."
+    ],
+    "correctAnswer": "C. Phải ghi đầy đủ nội dung LCT, trực tiếp ký/xác nhận điện tử và giao LCT cho Người CHTT hoặc Người thi hành lệnh."
+  },
+  {
+    "id": 84,
+    "content": "Câu 84: Ngoài việc ra lệnh, Người ra lệnh có trách nhiệm gì trong việc đảm bảo an toàn tại hiện trường?",
+    "answers": [
+      "A. Phải lãnh đạo công việc chịu trách nhiệm phối hợp hoạt động của các đơn vị công tác trong quá trình thực hiện công việc.",
+      "B. Phải chỉ dẫn những điều liên quan đến công việc và các yếu tố nguy hiểm tại hiện trường cho Người CHTT, Người thi hành lệnh hoặc Người GSATĐ.",
+      "C. Chịu trách nhiệm kiểm tra việc thực hiện đầy đủ các biện pháp kỹ thuật an toàn điện thuộc trách nhiệm của mình để chuẩn bị chỗ làm việc cho đơn vị công tác.",
+      "D. Thống nhất với các Đơn vị QLVH có liên quan về tiến độ và tổ chức các Đơn vị công tác phù hợp với công việc, điều kiện thực tế của hiện trường công tác."
+    ],
+    "correctAnswer": "B. Phải chỉ dẫn những điều liên quan đến công việc và các yếu tố nguy hiểm tại hiện trường cho Người CHTT, Người thi hành lệnh hoặc Người GSATĐ."
+  },
+  {
+    "id": 85,
+    "content": "Câu 85: Theo quy định, Người chỉ huy trực tiếp khi thực hiện công việc theo Phiếu công tác về điện phải có bậc an toàn điện tối thiểu là bao nhiêu?",
+    "answers": [
+      "A. Bậc 3 ATĐ trở lên.",
+      "B. Bậc 4 ATĐ trở lên.",
+      "C. Bậc 5 ATĐ.",
+      "D. Không quy định bậc ATĐ."
+    ],
+    "correctAnswer": "B. Bậc 4 ATĐ trở lên."
+  },
+  {
+    "id": 86,
+    "content": "Câu 86: Đối với công việc về điện thực hiện theo Lệnh công tác, yêu cầu về bậc an toàn điện của Người chỉ huy trực tiếp là gì?",
+    "answers": [
+      "A. Phải có bậc 4 ATĐ trở lên.",
+      "B. Phải có bậc 5 ATĐ.",
+      "C. Có bậc 3 ATĐ trở lên.",
+      "D. Phải có tối thiểu bậc 2 ATĐ trở lên."
+    ],
+    "correctAnswer": "C. Có bậc 3 ATĐ trở lên."
+  },
+  {
+    "id": 87,
+    "content": "Câu 87: Trong trường hợp thực hiện các công việc không có chuyên môn về điện, yêu cầu về bậc an toàn điện đối với Người chỉ huy trực tiếp được quy định như thế nào?",
+    "answers": [
+      "A. Có bậc 3 ATĐ trở lên.",
+      "B. Có bậc 4 ATĐ trở lên.",
+      "C. Không yêu cầu bậc ATĐ.",
+      "D. Có bậc 5 ATĐ."
+    ],
+    "correctAnswer": "C. Không yêu cầu bậc ATĐ."
+  },
+  {
+    "id": 89,
+    "content": "Câu 89: Đơn vị nào có thẩm quyền cử Người chỉ huy trực tiếp để thực hiện công tác tại hiện trường?",
+    "answers": [
+      "A. Đơn vị quản lý vận hành.",
+      "B. Trưởng ca/Trưởng kíp/Trực chính",
+      "C. Đơn vị công tác.",
+      "D. Phòng Kỹ thuật và An toàn."
+    ],
+    "correctAnswer": "C. Đơn vị công tác."
+  },
+  {
+    "id": 90,
+    "content": "Câu 90: Trong công tác phối hợp, Người chỉ huy trực tiếp có trách nhiệm gì để đảm bảo an toàn chung?",
+    "answers": [
+      "A. Cùng với Người cho phép tiếp tiếp nhận và phải luôn có mặt tại vị trí cần cảnh giới để bảo đảm an toàn cho cộng đồng.",
+      "B. Phải luôn có mặt tại nơi làm việc để giám sát an toàn về điện cho nhânviên đơn vị công tác và không được làm thêm nhiệm vụ khác.",
+      "C. Giao phiếu công tác/lệnh công tác, chỉ dẫn những yêu cầu cụ thể và những yếu tố nguy hiểm để thực hiện công việc.",
+      "D. Phối hợp chặt chẽ với các tổ chức liên quan, kiểm tra và chỉ huy thực hiện công việc đảm bảo an toàn cho nhân viên đơn vị công tác và cộng đồng"
+    ],
+    "correctAnswer": "D. Phối hợp chặt chẽ với các tổ chức liên quan, kiểm tra và chỉ huy thực hiện công việc đảm bảo an toàn cho nhân viên đơn vị công tác và cộng đồng"
+  },
+  {
+    "id": 91,
+    "content": "Câu 91: Trước khi bắt đầu công việc, Người chỉ huy trực tiếp phải thực hiện việc kiểm tra nào sau đây đối với nhân sự?",
+    "answers": [
+      "A. Kiểm tra việc thực hiện đầy đủ các biện pháp kỹ thuật an toàn điện thuộc trách nhiệm của mình để chuẩn bị chỗ làm việc cho đơn vị công tác.",
+      "B. Kiểm tra sơ bộ sức khỏe nhân viên đơn vị công tác và phương tiện sơ cứu thiết yếu.",
+      "C. Kiểm tra, Thống nhất với các Đơn vị QLVH có liên quan về tiến độ và tổ chức các Đơn vị công tác phù hợp với công việc.",
+      "D. Các trang bị về công nghệ, thiết bị, kỹ thuật an toàn, vệ sinh lao động để loại trừ hoặc hạn chế tối đa tai nạn."
+    ],
+    "correctAnswer": "B. Kiểm tra sơ bộ sức khỏe nhân viên đơn vị công tác và phương tiện sơ cứu thiết yếu."
+  },
+  {
+    "id": 92,
+    "content": "Câu 92: Đối với các dụng cụ và trang bị an toàn sử dụng trong khi làm việc, Người chỉ huy trực tiếp có trách nhiệm gì?",
+    "answers": [
+      "A. Kiểm tra chất lượng và số lượng các dụng cụ, trang bị an toàn trước khi sử dụng.",
+      "B. Giao toàn bộ việc kiểm tra cho nhân viên tự thực hiện",
+      "C. Chỉ kiểm tra khi có đoàn thanh tra đến hiện trường.",
+      "D. Không cần kiểm tra nếu dụng cụ còn mới."
+    ],
+    "correctAnswer": "A. Kiểm tra chất lượng và số lượng các dụng cụ, trang bị an toàn trước khi sử dụng."
+  },
+  {
+    "id": 93,
+    "content": "Câu 93: Trách nhiệm nào dưới đây là trách nhiệm phối hợp của Người Chỉ huy trực tiếp?",
+    "answers": [
+      "A. Ghi đầy đủ các nội dung theo mẫu quy định và ký/xác nhận điện tử cấp phiếu công tác/lệnh công tác.",
+      "B. Phối hợp với Người cho phép và nhân viên công tác để thực hiện công việc bảo đảm an toàn cho cộng đồng",
+      "C. Kiểm tra lại và thực hiện đầy đủ các biện pháp an toàn cần thiết, việc chấp hành các quy định về an toàn của nhân viên đơn vị công tác.",
+      "D. Phân định rõ trách nhiệm thực hiện của từng chức danh trong PCT và các bộ phận trong đơn vị có liên quan đến công việc để thực hiện đúng theo quy định"
+    ],
+    "correctAnswer": "C. Kiểm tra lại và thực hiện đầy đủ các biện pháp an toàn cần thiết, việc chấp hành các quy định về an toàn của nhân viên đơn vị công tác."
+  },
+  {
+    "id": 94,
+    "content": "Câu 94: Quy định về việc đặt, di chuyển, tháo dỡ các biển báo an toànđiện, rào chắn và nối đất di động trong khi làm việc được thực hiện như thế nào?",
+    "answers": [
+      "A. Sau khi thực hiện xong công việc từ Người cho phép.",
+      "B. Kiểm tra và ký/xác nhận điện tử hoàn thành phiếu công tác/ lệnh công tác sau khi nhận lại.",
+      "C. Người chỉ huy trực tiếp thực hiện hoặc phân công nhân viên thực hiện và phổ biến cho tất cả nhân viên đơn vị công tác biết.",
+      "D. Sau khi Ký/ xác nhận điện từ tiếp nhận nơi làm việc khi đơn vị công tác kết thúc công việc và ký khóa PCT."
+    ],
+    "correctAnswer": "C. Người chỉ huy trực tiếp thực hiện hoặc phân công nhân viên thực hiện và phổ biến cho tất cả nhân viên đơn vị công tác biết."
+  },
+  {
+    "id": 95,
+    "content": "Câu 95: Theo quy định, Người chỉ huy trực tiếp chỉ được phân công nhân viên đơn vị công tác vào làm việc khi nào?",
+    "answers": [
+      "A. Sau khi thực hiện đầy đủ các biện pháp kỹ thuật an toàn điện thuộc trách nhiệm của mình để chuẩn bị chỗ làm việc.",
+      "B. Sau khi đã nhận được sự cho phép của Người cho phép và đã kiểm tra, thực hiện đầy đủ các biện pháp an toàn cần thiết.",
+      "C. Giao phiếu công tác/lệnh công tác, chỉ dẫn những yêu cầu cụ thể và những yếu tố nguy hiểm để thực hiện công việc.",
+      "D. Sau khi nhóm công tác biết được nội dung công việc, điều kiện đảm bảo ATĐ để đề ra đủ, đúng các biện pháp an toàn."
+    ],
+    "correctAnswer": "B. Sau khi đã nhận được sự cho phép của Người cho phép và đã kiểm tra, thực hiện đầy đủ các biện pháp an toàn cần thiết."
+  },
+  {
+    "id": 96,
+    "content": "Câu 96: Trước khi cho đơn vị công tác bắt đầu làm việc, Người chỉ huy trực tiếp phải giải thích cho nhân viên những nội dung gì?",
+    "answers": [
+      "A. Nội dung công việc và trình tự thực hiện công việc.",
+      "B. Các biện pháp an toàn trong quá trình làm việc.",
+      "C. Mức lương và thưởng của đợt sửa chữa lần này.",
+      "D. Cả phương án A và B đều đúng."
+    ],
+    "correctAnswer": "D. Cả phương án A và B đều đúng."
+  },
+  {
+    "id": 97,
+    "content": "Câu 97: Trách nhiệm nào dưới đây là trách nhiệm giám sát của Người Chỉ huy trực tiếp tại nơi làm việc?",
+    "answers": [
+      "A. Phân định rõ trách nhiệm thực hiện của từng chức danh trong PCT và các bộ phận trong đơn vị có liên quan đến công việc để thực hiện đúng theo quy định. Có mặt lúc bắt đầu và lúc kết thúc công việc để ký phiếu.",
+      "B. Cùng với Nhóm công tác trực tiếp tiếp nhận nơi làm việc. Phải luôn có mặt tại nơi làm việc để giám sát an toàn về điện cho nhân viên đơn vị công tác và không được làm thêm nhiệm vụ khác.",
+      "C. Trước khi cho đơn vị công tác vào làm việc Người chỉ huy trực tiếp phải giải thích cho nhân viên đơn vị công tác về nội dung, trình tự để thực hiện công việc và các biện pháp an toàn.",
+      "D. Người chỉ huy trực tiếp phải có mặt liên tục tại nơi làm việc, giám sát và có biện pháp để nhân viên đơn vị công tác không thực hiện những hành vi có thể gây tai nạn trong quá trình làm việc."
+    ],
+    "correctAnswer": "D. Người chỉ huy trực tiếp phải có mặt liên tục tại nơi làm việc, giám sát và có biện pháp để nhân viên đơn vị công tác không thực hiện những hành vi có thể gây tai nạn trong quá trình làm việc."
+  },
+  {
+    "id": 98,
+    "content": "Câu 98: Trong trách nhiệm nhận và trả hiện trường, Người chỉ huy trực tiếp phải thực hiện thủ tục gì với Người cho phép?",
+    "answers": [
+      "A. Ký hoặc xác nhận điện tử khi nhận và trả hiện trường công tác.",
+      "B. Ký/xác nhận điện tử sau khi hoàn thành công việc.",
+      "C. Ký/ xác nhận điện từ tiếp nhận nơi làm việc khi đơn vị công tác kết thúc công việc và ký khóa Phiếu công tác.",
+      "D. Kiểm tra và ký/xác nhận điện tử hoàn thành phiếu công tác/ lệnh công tác sau khi nhận lại."
+    ],
+    "correctAnswer": "A. Ký hoặc xác nhận điện tử khi nhận và trả hiện trường công tác."
+  },
+  {
+    "id": 99,
+    "content": "Câu 99: Khi thực hiện nhận hoặc trả hiện trường công tác, Người chỉ huy trực tiếp còn có trách nhiệm thông tin cho ai (nếu có)?",
+    "answers": [
+      "A. Trưởng ca Công ty.",
+      "B. Người lãnh đạo công việc.",
+      "C. Người cho phép.",
+      "D. Trưởng kíp"
+    ],
+    "correctAnswer": "B. Người lãnh đạo công việc."
+  },
+  {
+    "id": 100,
+    "content": "Câu 100: Theo quy định, Người thi hành lệnh phải có bậc an toàn điện tối thiểu là bậc mấy?",
+    "answers": [
+      "A. Bậc 2 ATĐ trở lên.",
+      "B. Bậc 4 ATĐ trở lên.",
+      "C. Bậc 3 ATĐ trở lên.",
+      "D. Bậc 5 ATĐ."
+    ],
+    "correctAnswer": "C. Bậc 3 ATĐ trở lên."
+  },
+  {
+    "id": 101,
+    "content": "Câu 101: Một trong những yêu cầu bắt buộc đối với Người thi hành lệnh trước khi thực hiện công việc là gì?",
+    "answers": [
+      "A. Phải có bậc 3 ATĐ trở lên và có chứng chỉ Huấn luyện về An toàn vệ sinh lao động nhóm 3, có chứng chỉ hàn.",
+      "B. Phải nắm vững thời gian, kiểm tra sơ bộ sức khỏe, phương tiện sơ cứu thiết yếu, số lượng các dụng cụ, trang bị an toàn sử dụng trong làm việc.",
+      "C. Phải trực tiếp đặt, di chuyển, tháo dỡ các biển báo an toàn điện, rào chắn, nối đất di động, kiểm soát chất lượng, số lượng các dụng cụ, trang bị an toàn trong sử dụng",
+      "D. Phải nắm vững thời gian, địa điểm, nội dung công việc và các biện pháp an toàn phù hợp với yêu cầu của công việc."
+    ],
+    "correctAnswer": "D. Phải nắm vững thời gian, địa điểm, nội dung công việc và các biện pháp an toàn phù hợp với yêu cầu của công việc."
+  },
+  {
+    "id": 102,
+    "content": "Câu 102: Trách nhiệm nào dưới đây là trách nhiệm của Người thi hành lệnh tại nơi làm việc?",
+    "answers": [
+      "A. Cùng với Người chỉ huy trực tiếp tiếp nhận và phải luôn có mặt tại vị trí cần cảnh giới để bảo đảm an toàn.",
+      "B. Kiểm tra lại và thực hiện đầy đủ các biện pháp an toàn cần thiết. Chất lượng, số lượng các dụng cụ, trang bị an toàn sử dụng trong khi làm việc",
+      "C. Phải đọc kỹ nội dung lệnh công tác, nếu thấy bất thường hoặc chưa rõ thì phải hỏi lại ngay người ra lệnh.",
+      "D. Chịu trách nhiệm phối hợp hoạt động của các đơn vị công tác trong quá trình thực hiện công việc."
+    ],
+    "correctAnswer": "C. Phải đọc kỹ nội dung lệnh công tác, nếu thấy bất thường hoặc chưa rõ thì phải hỏi lại ngay người ra lệnh."
+  },
+  {
+    "id": 103,
+    "content": "Câu 103: Trách nhiệm của Người thi hành lệnh đối với các dụng cụ, trang bị an toàn được quy định như thế nào?",
+    "answers": [
+      "A. Chuẩn bị các Biển báo, rào chắn, căng dây, kiểm tra chất lượng các dung cụ, phương tiện bảo vệ cá nhân.",
+      "B. Ký/ xác nhận điện từ tiếp nhận nơi làm việc khi đơn vị công tác kết thúc công việc và ký khóa Phiếu công tác",
+      "C. Chuẩn bị và kiểm tra chất lượng của các dụng cụ, trang bị an toàn sử dụng trong khi làm việc.",
+      "D. Kiểm tra chất lượng và số lượng các dụng cụ, trang bị an toàn sử dụng trước  khi làm việc"
+    ],
+    "correctAnswer": "C. Chuẩn bị và kiểm tra chất lượng của các dụng cụ, trang bị an toàn sử dụng trong khi làm việc."
+  },
+  {
+    "id": 104,
+    "content": "Câu 104: Trước khi tiến hành công việc theo lệnh, Người thi hành lệnh có trách nhiệm thực hiện hành động nào dưới đây?",
+    "answers": [
+      "A. Kiểm tra và thực hiện các biện pháp an toàn để tiến hành công việc.",
+      "B. Tháo dỡ các biển báo an toàn điện, rào chắn, nối đất di động, kiểm soát chất lượng, số lượng các dụng cụ, trang bị an toàn.",
+      "C. Kiểm tra chất lượng, số lượng các dụng cụ, trang bị an toàn sử dụng trong khi làm việc.",
+      "D. Kiểm tra sơ bộ sức khỏe nhân viên đơn vị công tác, phương tiện sơ cứu thiết yếu.."
+    ],
+    "correctAnswer": "A. Kiểm tra và thực hiện các biện pháp an toàn để tiến hành công việc."
+  },
+  {
+    "id": 105,
+    "content": "Câu 105: Theo quy định, Nhân viên đơn vị công tác phải đáp ứng yêu cầu cơ bản nào trước khi được giao việc?",
+    "answers": [
+      "A. Phải là người được Công ty, hay đơn vị thuê, có kinh nghiệm làm việc.",
+      "B. Phải được huấn luyện về an toàn phù hợp với công việc được giao.",
+      "C. Phải có sức khỏe tốt, và được trang bị đầy đủ PTBV Cá nhân.",
+      "D. Phải có chứng nhận sức khỏe, được huấn luyện an toàn theo quy định của Công ty."
+    ],
+    "correctAnswer": "B. Phải được huấn luyện về an toàn phù hợp với công việc được giao."
+  },
+  {
+    "id": 106,
+    "content": "Câu 106: Một trong những trách nhiệm quan trọng của Nhân viên đơn vị công tác về kỹ năng sơ cứu là gì?",
+    "answers": [
+      "A. Phải biết cách sơ cứu người điện giật và hà hơi thổi ngạt.",
+      "B. Phải nắm vững và thành thạo phương pháp sơ cứu người bị tai nạn.",
+      "C. Phải biết cách sơ cứu người bị nạn khi bị bỏng, bị điện giật.",
+      "D. Phải biết được các khu vực đơn vị tại hiện trường để các tủ thuốc, để khi xảy ra sơ cứu kịp thời."
+    ],
+    "correctAnswer": "B. Phải nắm vững và thành thạo phương pháp sơ cứu người bị tai nạn."
+  },
+  {
+    "id": 107,
+    "content": "Câu 107: Trong quá trình làm việc, Nhân viên đơn vị công tác được phép ngừng ngay công việc và báo cáo người có trách nhiệm trong trường hợp nào?",
+    "answers": [
+      "A. Khi cảm thấy người mệt mỏi",
+      "B. Khi nhận thấy nguy hiểm, thiếu an toàn",
+      "C. Khi phát hiện những nguy cơ có thể xảy ra tai nạn.",
+      "D. Khi được phân công công việc không theo ý."
+    ],
+    "correctAnswer": "B. Khi nhận thấy nguy hiểm, thiếu an toàn"
+  },
+  {
+    "id": 108,
+    "content": "Câu 108: Về phạm vi làm việc, Nhân viên đơn vị công tác phải tuân thủ nguyên tắc nào sau đây?",
+    "answers": [
+      "A. Không được rời bỏ vị trí làm việc, trừ trường hợp nhóm công tác đồng ý.",
+      "B. Chỉ được làm việc trong phạm vi cho phép.",
+      "C. Phối hợp với Người chỉ huy trực tiếp để thực hiện công việc",
+      "D. Phải nắm vững thời gian, địa điểm, nội dung công việc được giao"
+    ],
+    "correctAnswer": "B. Chỉ được làm việc trong phạm vi cho phép."
+  },
+  {
+    "id": 109,
+    "content": "Câu 109: Khi có sự thay đổi về nhân sự được bổ sung vào hoặc rút khỏi nơi làm việc, Nhân viên đơn vị công tác phải thực hiện thủ tục gì?",
+    "answers": [
+      "A. Thông báo cho Người chỉ huy trực tiếp Phó Quản đốc yêu cầu sang làm vị trí khác.",
+      "B. Nhờ nhóm công tác báo cáo lại yêu cầu của Phó quản đốc đơn vị.",
+      "C. Ký hoặc xác nhận điện tử vào Phiếu công tác.",
+      "D. Phải báo cáo trực tiếp Người chỉ huy trực biết và cử người khác thay thế"
+    ],
+    "correctAnswer": "C. Ký hoặc xác nhận điện tử vào Phiếu công tác."
+  },
+  {
+    "id": 110,
+    "content": "Câu 110: Theo quy trình, các biện pháp tổ chức để đảm bảo an toàn khi làm việc ở đường dây, thiết bị điện bao gồm những bước nào dưới đây?",
+    "answers": [
+      "A. Khảo sát hiện trường, đăng ký công tác và làm việc theo PCT/LCT.",
+      "B. Cho phép làm việc tại hiện trường và giám sát an toàn trong thời gian làm việc.",
+      "C. Kết thúc công việc, trao trả nơi làm việc và khóa phiếu.",
+      "D. Tất cả các nội dung trên."
+    ],
+    "correctAnswer": "D. Tất cả các nội dung trên."
+  },
+  {
+    "id": 111,
+    "content": "Câu 111: Bước nào dưới đây là thuộc giai đoạn chuẩn bị trước khi thực hiện công việc tại hiện trường?",
+    "answers": [
+      "A. Khảo sát hiện trường, lập phương án thi công.",
+      "B. Khảo sát khu vực thi công và lập phương án thi công ký nhận các đơn vị phòng ban.",
+      "C. Khảo sát hiện trường, lập biện pháp an toàn thi công.",
+      "D. Khảo sát, lập biên bản hiện trường, lập phương án thi công và biện pháp an toàn."
+    ],
+    "correctAnswer": "D. Khảo sát, lập biên bản hiện trường, lập phương án thi công và biện pháp an toàn."
+  },
+  {
+    "id": 113,
+    "content": "Câu 113: Để đảm bảo an toàn tuyệt đối khi làm việc tại các đường dây và thiết bị điện, Theo Anh (chị), có tổng cộng bao nhiêu bước trong quy trình Biện pháp tổ chức chung?",
+    "answers": [
+      "A. 4 bước",
+      "B. 5 bước",
+      "C. 6 bước",
+      "D. 7 bước"
+    ],
+    "correctAnswer": "C. 6 bước"
+  },
+  {
+    "id": 114,
+    "content": "Câu 114: Bước cuối cùng trong trình tự các biện pháp tổ chức để đảm bảo an toàn điện là gì?",
+    "answers": [
+      "A. Thu dọn biển báo, dụng cụ, vệ sinh khu vực, .",
+      "B. Thu dọn công cụ dụng cụ, vệ sinh khu vực làm việc.",
+      "C. Kết thúc công việc, trao trả nơi làm việc và khóa phiếu PCT.",
+      "D. Báo cáo với lãnh đạo đơn vị, và Trưởng ca Công ty."
+    ],
+    "correctAnswer": "C. Kết thúc công việc, trao trả nơi làm việc và khóa phiếu PCT."
+  },
+  {
+    "id": 116,
+    "content": "Câu 116: Trong quy trình khảo sát hiện trường, đơn vị nào có trách nhiệm chủ trì tổ chức và phối hợp thực hiện?",
+    "answers": [
+      "A. Đơn vị quản lý vận hành chủ trì.",
+      "B. Phòng Kỹ thuật và An toàn.",
+      "C. Đơn vị công tác chủ trì và phối hợp với Đơn vị quản lý vận hành.",
+      "D. Trưởng ca/trưởng kíp, trực chính."
+    ],
+    "correctAnswer": "C. Đơn vị công tác chủ trì và phối hợp với Đơn vị quản lý vận hành."
+  },
+  {
+    "id": 117,
+    "content": "Câu 117: Biên bản sau khi khảo sát tại hiện trường có sự tham gia của những ai?",
+    "answers": [
+      "A. Người chỉ huy trực tiếp của đơn vị công tác.",
+      "B. Phải có sự tham gia đầy đủ của các Đơn vị có liên quan (Đơn vị công tác, Đơn vị quản lý vận hành...).",
+      "C. Chỉ cần nhân viên vận hành kíp trực khu vực.",
+      "D. Trưởng ca trực và Đơn vị quản lý vận hành."
+    ],
+    "correctAnswer": "B. Phải có sự tham gia đầy đủ của các Đơn vị có liên quan (Đơn vị công tác, Đơn vị quản lý vận hành...)."
+  },
+  {
+    "id": 118,
+    "content": "Câu 118: Theo quy định, những ai là người nên trực tiếp đi khảo sát hiện trường công tác?",
+    "answers": [
+      "A. Đơn vị Công tác, Phòng Kỹ thuật và An toàn.",
+      "B. Những người sẽ được cử làm Người chỉ huy trực tiếp hoặc Người giám sát an toàn điện.",
+      "C. Những người sẽ được cử làm Người chỉ huy trực tiếp hoặc Người ra lệnh",
+      "D. Quản đốc/Phó quản đốc phân xưởng vận hành, Nhân viên vận hành ca trực"
+    ],
+    "correctAnswer": "B. Những người sẽ được cử làm Người chỉ huy trực tiếp hoặc Người giám sát an toàn điện."
+  },
+  {
+    "id": 119,
+    "content": "Câu 119: Trong trường hợp Người CHTT hoặc Người GSATĐ không trực tiếp tham gia khảo sát hiện trường, yêu cầu bắt buộc đối với họ là gì?",
+    "answers": [
+      "A. Phải được Người cho phép phổ biến để nhận biết rõ các yếu tố nguy hiểm và vị trí khu vực làm việc",
+      "B. Phải ngừng ngay công việc và báo cáo người có trách nhiệm về lý do ngừng khi chưa đủ điều kiện an toàn khi tiến hành công việc.",
+      "C. Phải được phổ biến để nhận biết rõ các yếu tố nguy hiểm và điều kiện an toàn khi tiến hành công việc.",
+      "D. Phải được phổ biến để nhận biết rõ các yếu tố nguy hiểm và ký vào sổ."
+    ],
+    "correctAnswer": "C. Phải được phổ biến để nhận biết rõ các yếu tố nguy hiểm và điều kiện an toàn khi tiến hành công việc."
+  },
+  {
+    "id": 120,
+    "content": "Câu 120: Khi nào các bên có thể không cần khảo sát hiện trường mà vẫn sử dụng kết quả đánh giá rủi ro từ trước?",
+    "answers": [
+      "A. Khi người chỉ huy trực tiếp phải có mặt liên tục tại nơi làm việc, giám sát và có biện pháp để nhân viên đơn vị công tác không thực hiện những hành vi có thể gây tai nạn trong quá trình làm việc",
+      "B. Khi đã nắm vững và thực hiện đầy đủ các quy định về an toàn liên quan đến công việc, phải nhận biết được các yếu tố nguy hiểm và phải thành thạo phương pháp sơ cứu người bị tai nạn.",
+      "C. Khi nắm vững thời gian, địa điểm, nội dung công việc được giao và các biện pháp an toàn",
+      "D. Khi công việc đã được khảo sát trước đó, hiện trường không thay đổi và các yếu tố nguy hiểm đã được cả Đơn vị công tác và Đơn vị QLVH biết rõ."
+    ],
+    "correctAnswer": "D. Khi công việc đã được khảo sát trước đó, hiện trường không thay đổi và các yếu tố nguy hiểm đã được cả Đơn vị công tác và Đơn vị QLVH biết rõ."
+  },
+  {
+    "id": 121,
+    "content": "Câu 121: Khi thực hiện công việc liên quan đến đường dây, thiết bị điện của từ 02 Đơn vị quản lý vận hành trở lên, việc khảo sát hiện trường cần lưu ý điều gì?",
+    "answers": [
+      "A. Đơn vị công tác và các Đơn vị QLVH phải thống nhất đảm bảo đủ điều kiện an toàn và nhận biết mối nguy hiểm",
+      "B. Hai đơn vị thống nhất một biên bản khảo sát, và thống nhất các yếu tố nguy hiể, điều kiện tiến hành công việc.",
+      "C. Đơn vị công tác và các Đơn vị QLVH phải thống nhất và làm rõ trách nhiệm của từng bên.",
+      "D. Phải thống nhất và  thông tin cho Người lãnh đạo công việc khi nhận."
+    ],
+    "correctAnswer": "C. Đơn vị công tác và các Đơn vị QLVH phải thống nhất và làm rõ trách nhiệm của từng bên."
+  },
+  {
+    "id": 122,
+    "content": "Câu 122: Việc nhận biết mối nguy hiểm và các biện pháp an toàn sau khi khảo sát hoặc sử dụng kết quả đánh giá rủi ro cũ phải được thể hiện ở đâu?",
+    "answers": [
+      "A. Đưa cho Người chỉ huy trực tiếp để phổ biến cho nhóm công tác.",
+      "B. Phải được đưa vào nội dung của Phiếu công tác hoặc Lệnh công tác.",
+      "C. Đưa vào hồ sơ biên pháp An toàn thi công.",
+      "D. Đưa vào cảnh báo nhóm công tác"
+    ],
+    "correctAnswer": "B. Phải được đưa vào nội dung của Phiếu công tác hoặc Lệnh công tác."
+  },
+  {
+    "id": 123,
+    "content": "Câu 123: Khi lập biện pháp an toàn phương án thi công, đơn vị phải căn cứ và tuân thủ theo quy định nào dưới đây?",
+    "answers": [
+      "A. Quy chuẩn kỹ thuật Quốc gia về an toàn điện do Sở Công Thương ban hành.",
+      "B. Quy chuẩn kỹ thuật Quốc gia về an toàn điện do Bộ Công Thương ban hành.",
+      "A. Quy chuẩn kỹ thuật Quốc gia về an toàn điện do Sở Nội vụ ban hành.",
+      "D. Quy chuẩn kỹ thuật Quốc gia về an toàn điện do Bộ Nội vụ ban hành."
+    ],
+    "correctAnswer": "B. Quy chuẩn kỹ thuật Quốc gia về an toàn điện do Bộ Công Thương ban hành."
+  },
+  {
+    "id": 124,
+    "content": "Câu 124: Mẫu Phương án thi công được sử dụng để tham khảo phải tuân theo các văn bản quy phạm pháp luật thuộc lĩnh vực nào?",
+    "answers": [
+      "A. Lĩnh vực An toàn lao động.",
+      "B. Lĩnh vực Lao động - Thương binh và Xã hội.",
+      "C. Lĩnh vực Xây dựng.",
+      "D. Lĩnh vực Văn hóa An toàn."
+    ],
+    "correctAnswer": "C. Lĩnh vực Xây dựng."
+  },
+  {
+    "id": 125,
+    "content": "Câu 125: Đơn vị công tác phải thực hiện đăng ký công tác gửi đến Đơn vị quản lý vận hành nhằm mục đích gì?",
+    "answers": [
+      "A. Để Đơn vị QLVH lập kế hoạch đăng ký cắt điện, bố trí người giám sát, chấm công.",
+      "B. Để Đơn vị QLVH lập kế hoạch đăng ký cắt điện, cấp Phiếu công tác hoặc Lệnh công tác .",
+      "C. Để Đơn vị QLVH trang bị kíp thời các trang bị BHLĐ, PTBVCN cho đơn vị công tác.",
+      "D. Để cấp phiếu công tác hoặc lệnh công tác kịp thời."
+    ],
+    "correctAnswer": "B. Để Đơn vị QLVH lập kế hoạch đăng ký cắt điện, cấp Phiếu công tác hoặc Lệnh công tác ."
+  },
+  {
+    "id": 126,
+    "content": "Câu 126: Trường hợp Đơn vị công tác là đơn vị trực thuộc Đơn vị QLVH, thủ tục đăng ký công tác được quy định như thế nào?",
+    "answers": [
+      "A. Thực hiện theo đúng Mẫu 2, Phụ lục 7 như các đơn vị bên ngoài.",
+      "B. Phải xin ý kiến của Phòng Kỹ thuật và An toàn.",
+      "C. Cho phép thực hiện theo quy định nội bộ của đơn vị (cho phép không cần thực hiện thủ tục đăng ký).",
+      "D. Cho phép thực hiện ghi sổ."
+    ],
+    "correctAnswer": "C. Cho phép thực hiện theo quy định nội bộ của đơn vị (cho phép không cần thực hiện thủ tục đăng ký)."
+  },
+  {
+    "id": 127,
+    "content": "Câu 127: Sau khi tiếp nhận đăng ký công tác, Đơn vị QLVH có trách nhiệm thực hiện những công việc gì?",
+    "answers": [
+      "A. Lập kế hoạch kết hợp công tác và đăng ký cắt điện với Cấp điều độ có quyền điều khiển, thông báo và gửi lịch cắt điện cho Đơn vị công tác để triển khai công việc khi đăng ký cắt điện đã được phê duyệt.",
+      "B. Lập thành 02 bản: Người cấp phiếu ký 02 bản, chuyển đến Người cho phép, Người CHTT mỗi người 01 bản, triển khai các biện pháp an toàn kỹ thuật ban đầu tại hiện trường.",
+      "C. Phải thông báo những việc đã làm để Người cho phép biết. Người cho phép phải ghi, ký vào PCT giấy do mình giữ đồng thời ghi sổ nhật ký vận hành",
+      "D. Cả A,B,C đều sai."
+    ],
+    "correctAnswer": "A. Lập kế hoạch kết hợp công tác và đăng ký cắt điện với Cấp điều độ có quyền điều khiển, thông báo và gửi lịch cắt điện cho Đơn vị công tác để triển khai công việc khi đăng ký cắt điện đã được phê duyệt."
+  },
+  {
+    "id": 128,
+    "content": "Câu 128: Theo quy định, đơn vị nào có thẩm quyền phê duyệt việc đăng ký cắt điện để phục vụ công tác?",
+    "answers": [
+      "A. Người lãnh đạo đơn vị công tác.",
+      "B. Cấp điều độ có quyền điều khiển theo quy định.",
+      "C. Người chỉ huy trực tiếp của đơn vị công tác.",
+      "D. Phòng Kỹ thuật và An toàn Công ty."
+    ],
+    "correctAnswer": "B. Cấp điều độ có quyền điều khiển theo quy định."
+  },
+  {
+    "id": 129,
+    "content": "Câu 129: Theo quy định, Người đăng ký công tác phải đáp ứng những yêu cầu cơ bản nào về năng lực?",
+    "answers": [
+      "A. Là người phải nắm vững về vận hành trạm điện hoặc nhà máy điện do đơn vị mình trực tiếp quản lý, biết được nội dung công việc, điều kiện đảm bảo ATĐ khi tiến hành công việc.",
+      "B. Là người thuộc Đơn vị công tác, nắm vững công việc chuẩn bị thực hiện và điều kiện đảm bảo an toàn cho nhân viên.",
+      "C. Là người có bậc 4 ATĐ trở lên cho phép có bậc 3 ATĐ khi làm việc ở đường dây điện, thiết bị điện hạ áp.",
+      "D. Là người phải có bậc 5 ATĐ, do Cấp có thẩm quyền của Đơn vị công táccử."
+    ],
+    "correctAnswer": "B. Là người thuộc Đơn vị công tác, nắm vững công việc chuẩn bị thực hiện và điều kiện đảm bảo an toàn cho nhân viên."
+  },
+  {
+    "id": 130,
+    "content": "Câu 130: Đối với công tác có kế hoạch, những chức danh nào sau đây được quyền thực hiện đăng ký công tác?",
+    "answers": [
+      "A. Giám đốc/Phó giám đốc, Trưởng/Phó đơn vị/tổ/đội, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ.",
+      "B. Trưởng/Phó đơn vị/tổ/đội, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ",
+      "C. Quản đốc/Phó quản đốc phân xưởng sửa chữa, Trưởng/Phó tổ/đội sửa chữa hoặc người được giao nhiệm vụ.",
+      "D. Giám đốc/Phó giám đốc, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ."
+    ],
+    "correctAnswer": "A. Giám đốc/Phó giám đốc, Trưởng/Phó đơn vị/tổ/đội, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ."
+  },
+  {
+    "id": 131,
+    "content": "Câu 131: Đối với công tác ngoài kế hoạch, những chức danh nào sau đây được quyền thực hiện đăng ký công tác?",
+    "answers": [
+      "A. Giám đốc/Phó giám đốc, Trưởng/Phó đơn vị/tổ/đội, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ.",
+      "B. Trưởng/Phó đơn vị/tổ/đội, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ",
+      "C. Quản đốc/Phó quản đốc phân xưởng sửa chữa, Trưởng/Phó tổ/đội sửa chữa hoặc người được giao nhiệm vụ.",
+      "D. Giám đốc/Phó giám đốc, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ."
+    ],
+    "correctAnswer": "B. Trưởng/Phó đơn vị/tổ/đội, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ"
+  },
+  {
+    "id": 132,
+    "content": "Câu 132: Đối với công tác xử lý sự cố, những chức danh nào sau đây được quyền thực hiện đăng ký công tác?",
+    "answers": [
+      "A. Giám đốc/Phó giám đốc, Trưởng/Phó đơn vị/tổ/đội, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ.",
+      "B. Trưởng/Phó đơn vị/tổ/đội, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ",
+      "C. Quản đốc/Phó quản đốc phân xưởng sửa chữa, Trưởng/Phó tổ/đội sửa chữa hoặc người được giao nhiệm vụ.",
+      "D. Giám đốc/Phó giám đốc, Quản đốc/Phó quản đốc phân xưởng sửa chữa hoặc người được giao nhiệm vụ."
+    ],
+    "correctAnswer": "C. Quản đốc/Phó quản đốc phân xưởng sửa chữa, Trưởng/Phó tổ/đội sửa chữa hoặc người được giao nhiệm vụ."
+  },
+  {
+    "id": 133,
+    "content": "Câu 133: Đối với công tác có kế hoạch, đơn vị công tác phải gửi đăng ký công tác muộn nhất là bao lâu trước khi bắt đầu thực hiện?",
+    "answers": [
+      "A. Muộn nhất 03 ngày.",
+      "B. Muộn nhất 05 ngày.",
+      "C. Muộn nhất 07 ngày.",
+      "D. Muộn nhất 9 ngày."
+    ],
+    "correctAnswer": "C. Muộn nhất 07 ngày."
+  },
+  {
+    "id": 134,
+    "content": "Câu 134: Thời gian yêu cầu để gửi đăng ký công tác đối với các công việc ngoài kế hoạch được quy định như thế nào?",
+    "answers": [
+      "A. Muộn nhất 12 giờ trước khi thực hiện.",
+      "B. Muộn nhất 24 giờ trước thời điểm bắt đầu thực hiện công tác.",
+      "C. Muộn nhất 8 giờ trước thời điểm bắt đầu thực hiện công tác.",
+      "D. Muộn nhất 4 giờ trước thời điểm bắt đầu thực hiện công tác."
+    ],
+    "correctAnswer": "B. Muộn nhất 24 giờ trước thời điểm bắt đầu thực hiện công tác."
+  },
+  {
+    "id": 135,
+    "content": "Câu 135: Trong trường hợp xử lý sự cố, thời điểm đơn vị công tác thực hiện đăng ký là khi nào?",
+    "answers": [
+      "A. Sau khi nhận được thông báo từ phòng Kỹ thuật và An toàn.",
+      "B. Muộn nhất sau 1 giờ kể từ khi xảy ra sự cố.",
+      "C. Ngay sau khi nhận được thông báo từ Đơn vị Quản lý vận hành.",
+      "D. Ngay sau khi nhận được thông báo từ nhân viên kíp trực."
+    ],
+    "correctAnswer": "C. Ngay sau khi nhận được thông báo từ Đơn vị Quản lý vận hành."
+  },
+  {
+    "id": 136,
+    "content": "Câu 136: Chỉ cho phép đăng ký công tác bằng lời nói (trực tiếp hoặc qua điện thoại, bộ đàm) cho trường hợp nào?",
+    "answers": [
+      "A. Áp dụng đối với trường hợp xử lý sự cố.",
+      "B. Chỉ áp dụng cho công tác có kế hoạch dài ngày.",
+      "C. Áp dụng cho công tác ngoài kế hoạch và xử lý sự cố.",
+      "D. Áp dụng đối với công tác có kế hoạch."
+    ],
+    "correctAnswer": "C. Áp dụng cho công tác ngoài kế hoạch và xử lý sự cố."
+  },
+  {
+    "id": 137,
+    "content": "Câu 137: Địa chỉ nhận đăng ký công tác được quy định như thế nào để đảm bảo tính thống nhất?",
+    "answers": [
+      "A. Gửi đến nhân viên nào kíp đang trực tại phòng điều khiển.",
+      "B. Gửi theo địa chỉ do Đơn vị Quản lý vận hành cung cấp.",
+      "C. Gửi đến bảo vệ cổng chính Công ty.",
+      "D. Gửi trực tiếp cho Giám đốc công ty Nhiệt điện Uông Bí."
+    ],
+    "correctAnswer": "B. Gửi theo địa chỉ do Đơn vị Quản lý vận hành cung cấp."
+  },
+  {
+    "id": 138,
+    "content": "Câu 138: Đối với công việc có kế hoạch, Đơn vị quản lý vận hành phải giải quyết đăng ký công tác (cấp phiếu hoặc thông báo hủy, hoãn hoặc thay đổi thời gian công tác) trong thời hạn bao lâu?",
+    "answers": [
+      "A. Chậm nhất 24 giờ sau khi nhận được đăng ký.",
+      "B. Chậm nhất 02 ngày sau khi nhận được đăng ký.",
+      "C. Chậm nhất 03 ngày sau thời điểm nhận được đăng ký công tác.",
+      "D. Chậm nhất 1/2 ngày sau thời điểm nhận được đăng ký công tác.."
+    ],
+    "correctAnswer": "C. Chậm nhất 03 ngày sau thời điểm nhận được đăng ký công tác."
+  },
+  {
+    "id": 139,
+    "content": "Câu 139: Thời gian giải quyết đăng ký công tác đối với các công việcngoài kế hoạch được quy định như thế nào?",
+    "answers": [
+      "A. Chậm nhất 06 giờ sau khi nhận được đăng ký.",
+      "B. Chậm nhất 12 giờ sau thời điểm nhận được đăng ký công tác.",
+      "C. Chậm nhất 24 giờ sau khi nhận được đăng ký.",
+      "D. Chậm nhất 1/2 ngày sau thời điểm nhận được đăng ký công tác."
+    ],
+    "correctAnswer": "B. Chậm nhất 12 giờ sau thời điểm nhận được đăng ký công tác."
+  },
+  {
+    "id": 140,
+    "content": "Câu 140: Trong trường hợp cần xử lý sự cố, thời gian để Đơn vị QLVH giải quyết đăng ký công tác được quy định nghiêm ngặt như thế nào?",
+    "answers": [
+      "A. Thực hiện ngay và không quá 01 giờ sau khi nhận được đăng ký từ Đơn vị công tác.",
+      "B. Thực hiện trong vòng 02 giờ để chuẩn bị hiện trường.",
+      "C. Chậm nhất 12 giờ sau thời điểm nhận được đăng ký công tác.",
+      "D. Muộn nhất 8 giờ trước thời điểm bắt đầu thực hiện công tác."
+    ],
+    "correctAnswer": "A. Thực hiện ngay và không quá 01 giờ sau khi nhận được đăng ký từ Đơn vị công tác."
+  },
+  {
+    "id": 141,
+    "content": "Câu 141: Nội dung \"giải quyết đăng ký công tác\" của Đơn vị QLVH bao gồm những hình thức nào sau đây?",
+    "answers": [
+      "A. Cấp Phiếu công tác hoặc Lệnh công tác.",
+      "B. Thông báo hủy hoặc hoãn công tác.",
+      "C. Thay đổi thời gian công tác.",
+      "D. Tất cả các phương án trên."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên."
+  },
+  {
+    "id": 142,
+    "content": "Câu 142: Đơn vị Quản lý vận hành có thể thực hiện việc cấp Phiếu công tác dưới những hình thức nào?",
+    "answers": [
+      "A. Cấp bằng hình thức giấy.",
+      "B. Cấp bằng hình thức giấy hoặc điện tử.",
+      "C. Cấp bằng hình thức điện tử.",
+      "D. Cấp bằng sử dụng tin nhắn gửi bên vận hành đăng ký qua phần mềm."
+    ],
+    "correctAnswer": "B. Cấp bằng hình thức giấy hoặc điện tử."
+  },
+  {
+    "id": 143,
+    "content": "Câu 143: Khác với Phiếu công tác, Lệnh công tác được phép cấp dưới hình thức bổ sung nào sau đây?",
+    "answers": [
+      "A. Hình thức giấy hoặc điện tử.",
+      "B. Hình thức lời nói (trực tiếp hoặc qua điện thoại, bộ đàm).",
+      "C. Hình thức giấy, ghi chép tay trên sổ nhật.",
+      "D. Cả phương án A và B đều đúng."
+    ],
+    "correctAnswer": "D. Cả phương án A và B đều đúng."
+  },
+  {
+    "id": 144,
+    "content": "Câu 144: Khi có sự thay đổi về kế hoạch như hủy, hoãn hoặc thay đổi thời gian công tác, Đơn vị QLVH phải thông báo bằng hình thức nào?",
+    "answers": [
+      "A. Gọi điện thông báo cho Người chỉ huy trực tiếp biết.",
+      "B. Thông báo bằng hình thức giấy hoặc điện tử.",
+      "C. Trực tiếp qua điện thoại, bộ đàm",
+      "D. Thông qua các trưởng đơn vị."
+    ],
+    "correctAnswer": "B. Thông báo bằng hình thức giấy hoặc điện tử."
+  },
+  {
+    "id": 145,
+    "content": "Câu 145: Quy định về địa chỉ gửi kết quả giải quyết công tác như PCT/LCT đã duyệt được thực hiện như thế nào?",
+    "answers": [
+      "A. Gửi về địa chỉ do Đơn vị công tác cung cấp.",
+      "B. Gửi cho Người cấp phiếu.",
+      "C. Phải niêm yết tại Công ty Nhiệt điện Uông Bí.",
+      "D. Gửi đến người giám sát An toàn điện."
+    ],
+    "correctAnswer": "A. Gửi về địa chỉ do Đơn vị công tác cung cấp."
+  },
+  {
+    "id": 146,
+    "content": "Câu 146: Theo quy định, thời gian công tác ghi trên Phiếu công tác do Người cấp phiếu quyết định nhưng không được vượt quá bao nhiêu ngày?",
+    "answers": [
+      "A. Không quá 15 ngày.",
+      "B. Không quá 30 ngày.",
+      "C. Không quá 90 ngày.",
+      "D. Không quá 60 ngày."
+    ],
+    "correctAnswer": "D. Không quá 60 ngày."
+  },
+  {
+    "id": 147,
+    "content": "Câu 147: Trường hợp thời gian công tác thực tế kéo dài ngoài khoảng thời gian đã ghi trên Phiếu công tác, đơn vị công tác phải xử lý như thế nào?",
+    "answers": [
+      "A. Người CHTT viết lại thời gian mới và ký xác nhận bên cạnh.",
+      "B. Báo cáo với người có thẩm quyền, tiếp tục làm việc",
+      "C. Phải thực hiện thủ tục cấp Phiếu công tác mới.",
+      "D. Phải báo Người cho phép và phải được người cho phép đồng ý."
+    ],
+    "correctAnswer": "C. Phải thực hiện thủ tục cấp Phiếu công tác mới."
+  },
+  {
+    "id": 148,
+    "content": "Câu 148: Quy định về việc cấp Phiếu công tác theo đơn vị công tác và công việc được thực hiện như thế nào?",
+    "answers": [
+      "A. Một PCT có thể cấp cho nhiều đơn vị công tác làm nhiều việc khác nhau.",
+      "B. Mỗi đơn vị công tác phải được cấp một PCT cho một công việc.",
+      "C. Một đơn vị công tác phải được cấp một PCT cho hai công việc.",
+      "D. Một công việc phức tạp có thể dùng một PCT cho nhiều công việc."
+    ],
+    "correctAnswer": "B. Mỗi đơn vị công tác phải được cấp một PCT cho một công việc."
+  },
+  {
+    "id": 149,
+    "content": "Câu 149: Khi cấp 01 PCT cho 01 Đơn vị công tác làm việc ở nhiều vị trí, yêu cầu nào sau đây là bắt buộc trước khi bắt đầu công việc?",
+    "answers": [
+      "A. Đơn vị lập kế hoạch để kết hợp công tác và đăng ký cắt điện với Cấp điều độ có quyền điều khiển theo quy định",
+      "B. Tất cả các vị trí phải được thực hiện biện pháp kỹ thuật chuẩn bị nơi làm việc và được Người cho phép chỉ dẫn cho Người CHTT trước khi bắt đầu.",
+      "C. Phải nắm vững về công việc chuẩn bị thực hiện, điều kiện đảm bảo an toàn cho Nhân viên công tác thực hiện công việc",
+      "D. Đơn vị công tác và các Đơn vị QLVH phải thống nhất, làm rõ trách nhiệm của từng bên."
+    ],
+    "correctAnswer": "B. Tất cả các vị trí phải được thực hiện biện pháp kỹ thuật chuẩn bị nơi làm việc và được Người cho phép chỉ dẫn cho Người CHTT trước khi bắt đầu."
+  },
+  {
+    "id": 150,
+    "content": "Câu 150: Theo quy định, việc lập và trình bày Phiếu công tác giấy phải đảm bảo những yêu cầu nào sau đây?",
+    "answers": [
+      "A. Theo đúng mẫu, viết băng tay hoặc đánh máy, trình bày rõ ràng, đủ và đúng yêu cầu công việc.",
+      "B. Theo đúng mẫu, trình bày rõ ràng, đủ và đúng yêu cầu công việc; không rách nát, nhòe chữ và tuyệt đối cấm tẩy xóa.",
+      "C. Theo đúng mẫu, rõ ràng, đủ và đúng, có thể viết bút chì, sau khi đúng có thể viết lại, không để nhòe chữ.",
+      "D. Theo mẫu, rõ ràng, đủ nội dung, cảnh báo những nguy cơ rủi ro, tai nạn có thể xảy ra."
+    ],
+    "correctAnswer": "B. Theo đúng mẫu, trình bày rõ ràng, đủ và đúng yêu cầu công việc; không rách nát, nhòe chữ và tuyệt đối cấm tẩy xóa."
+  },
+  {
+    "id": 151,
+    "content": "Câu 151: Quy định về việc ký và lưu giữ Phiếu công tác giấy đối với đơn vị công tác được thực hiện như thế nào?",
+    "answers": [
+      "A. Lập thành 03 bản, mỗi bên giữ một bản để đối chiếu khi cần thiết.",
+      "B. Lập thành 02 bản; Người tham gia thực hiện công tác phải ký vào cả 02 bản, mỗi đơn vị lưu giữ 01 bản theo quy định.",
+      "C. Lập thành 02 bản để mọi người cùng theo dõi, giám sát.",
+      "D. Lập thành 02 bản; trường hợp khó khăn, thì có thể cho phép lập một bản gửi người chỉ huy trực tiếp giữ."
+    ],
+    "correctAnswer": "B. Lập thành 02 bản; Người tham gia thực hiện công tác phải ký vào cả 02 bản, mỗi đơn vị lưu giữ 01 bản theo quy định."
+  },
+  {
+    "id": 153,
+    "content": "Câu 153: Thời gian lưu giữ tối thiểu đối với PCT điện tử (kể cả những phiếu đã cấp nhưng không thực hiện) sau khi hoàn thành công việc là bao lâu?",
+    "answers": [
+      "A. 01 tháng.",
+      "B. 03 tháng.",
+      "C. 06 tháng.",
+      "D. 12 tháng."
+    ],
+    "correctAnswer": "B. 03 tháng."
+  },
+  {
+    "id": 155,
+    "content": "Câu 155: Việc sử dụng Lệnh công tác mẫu trong đơn vị được quy định như thế nào?",
+    "answers": [
+      "A. Theo Điểm b khoản 2 Điều 19 Quy trình này.",
+      "B. Theo quy định tại Mẫu 3, Phụ lục 7 của Quy trình này.",
+      "C. Cho phép lập LCT mẫu cho công việc đã được đánh giá rủi ro qua khảo sát hiện trường, nhưng phải kiểm tra sự phù hợp với thực tế trước khi thực hiện.",
+      "D. Theo Mẫu 2, Phụ lục 7 của Quy trình này."
+    ],
+    "correctAnswer": "C. Cho phép lập LCT mẫu cho công việc đã được đánh giá rủi ro qua khảo sát hiện trường, nhưng phải kiểm tra sự phù hợp với thực tế trước khi thực hiện."
+  },
+  {
+    "id": 156,
+    "content": "Câu 156: Theo quy định về số lượng đơn vị công tác, mỗi Lệnh công tác được cấp cho bao nhiêu đơn vị?",
+    "answers": [
+      "A. Có thể cấp cho nhiều đơn vị cùng làm một lúc.",
+      "B. Mỗi LCT chỉ được cấp cho 01 Đơn vị công tác.",
+      "C. Lập thành 02 bản để mọi người cùng theo dõi, giám sát.",
+      "D. Lập thành 02 bản; trường hợp khó khăn, thì có thể cho phép lập một bản gửi người chỉ huy trực tiếp giữ."
+    ],
+    "correctAnswer": "B. Mỗi LCT chỉ được cấp cho 01 Đơn vị công tác."
+  },
+  {
+    "id": 157,
+    "content": "Câu 157: Yêu cầu đối với Lệnh công tác bằng giấy được quy định như thế nào?",
+    "answers": [
+      "A. Dùng bút chi ghi nháp, phải đúng mẫu, rõ ràng, đủ nội dung; không rách nát, nhòe chữ và cấm tẩy xóa.",
+      "B. Theo đúng mẫu, rõ ràng, đủ và đúng theo yêu cầu công việc; không được để rách nát, nhòe chữ; cấm tẩy xóa",
+      "C. Theo đúng mẫu, rõ ràng, đủ và đúng theo yêu cầu công việc; không được để rách nát, nhòe chữ; dùng bút chì viết nháp, sau khi thống nhất, ghi bằng bút mực.",
+      "D. Phải đúng mẫu, rõ ràng, đủ nội dung; không rách nát, nhòe chữ và cấm tẩy xóa."
+    ],
+    "correctAnswer": "D. Phải đúng mẫu, rõ ràng, đủ nội dung; không rách nát, nhòe chữ và cấm tẩy xóa."
+  },
+  {
+    "id": 159,
+    "content": "Câu 159: Thời gian lưu giữ Lệnh công tác sau khi đã hoàn thành công việc (bao gồm cả những lệnh đã ban hành nhưng không thực hiện) được quy định là bao lâu?",
+    "answers": [
+      "A. Lưu giữ ít nhất 01 tháng.",
+      "B. Lưu giữ ít nhất 03 tháng.",
+      "C. Lưu giữ ít nhất 06 tháng.",
+      "D. Chỉ cần lưu giữ đến khi hết năm quyết toán."
+    ],
+    "correctAnswer": "B. Lưu giữ ít nhất 03 tháng."
+  },
+  {
+    "id": 160,
+    "content": "Câu 160: Theo quy định, công việc nào sau đây bắt buộc phải thực hiện theo Phiếu công tác khi làm việc với đường dây hoặc thiết bị điện?",
+    "answers": [
+      "A. Chỉ làm việc khi đã cắt điện hoàn toàn.",
+      "B. Làm việc với ĐD/TBĐ trên 01 kV trong các trạng thái: cắt điện, có điện hoặc gần phần có điện (có thể vi phạm khoảng cách an toàn).",
+      "C. Làm việc với ĐD/TBĐ trên 01 kV trong các trạng thái: chưa cắt điện, có điện hoặc gần phần có điện (có thể vi phạm khoảng cách an toàn).",
+      "D. Làm việc với ĐD/TBĐ, Động cơ, Máy biến áp, hệ thống chiếu sáng, tủ điện, với các điểm nối trung gian, hệ thống chữa cháy các tòa nhà Công ty."
+    ],
+    "correctAnswer": "B. Làm việc với ĐD/TBĐ trên 01 kV trong các trạng thái: cắt điện, có điện hoặc gần phần có điện (có thể vi phạm khoảng cách an toàn)."
+  },
+  {
+    "id": 161,
+    "content": "Câu 161: Đối với lưới điện hạ áp, những công việc cụ thể nào bắt buộc phải lập Phiếu công tác?",
+    "answers": [
+      "A. Thay bóng đèn chiếu sáng tại hành lang.",
+      "B. Kiểm tra định kỳ hằng tháng mà không trèo cao.",
+      "C. Đại tu, sửa chữa lớn; thay, kéo dây đường trục; thay, chuyển cột điện hoặc chuyển điểm đấu nối.",
+      "D. Vệ sinh vỏ tủ điện bằng giẻ lau khô."
+    ],
+    "correctAnswer": "C. Đại tu, sửa chữa lớn; thay, kéo dây đường trục; thay, chuyển cột điện hoặc chuyển điểm đấu nối."
+  },
+  {
+    "id": 162,
+    "content": "Câu 162: Làm việc với hệ thống nào sau đây cũng được quy định phải thực hiện theo Phiếu công tác?",
+    "answers": [
+      "A. Hệ thống điều hòa không khí.",
+      "B. Mạch nhị thứ.",
+      "C. Hệ thống cấp thoát nước sinh hoạt.",
+      "D. Các thiết bị vi tính văn phòng."
+    ],
+    "correctAnswer": "B. Mạch nhị thứ."
+  },
+  {
+    "id": 163,
+    "content": "Câu 163: Theo Anh (Chị), một Phiếu công tác đầy đủ có thể bao gồm tối đa bao nhiêu loại chức danh tham gia dưới đây?",
+    "answers": [
+      "A. 04 chức danh.",
+      "B. 05 chức danh.",
+      "C. 07 chức danh.",
+      "D. 03 chức danh."
+    ],
+    "correctAnswer": "C. 07 chức danh."
+  },
+  {
+    "id": 164,
+    "content": "Câu 164: Trong các chức danh của Phiếu công tác, chức danh nào sau đây là chức danh bắt buộc phải có không có ghi chú nếu có?",
+    "answers": [
+      "A. Người cấp phiếu, Người lãnh đạo công việc, Nhân viên đơn vị công tác.",
+      "B. Người cấp phiếu, Người cho phép, Người chỉ huy trực tiếp và Nhân viên đơn vị công tác.",
+      "C. Người giám sát an toàn điện, Người chỉ huy trực tiếp và Nhân viên đơn vị công tác.",
+      "D. Người cảnh giới, Người chỉ huy trực tiếp và Nhân viên đơn vị công tác."
+    ],
+    "correctAnswer": "B. Người cấp phiếu, Người cho phép, Người chỉ huy trực tiếp và Nhân viên đơn vị công tác."
+  },
+  {
+    "id": 165,
+    "content": "Câu 165: Theo quy định về kiêm nhiệm trong Phiếu công tác, Người cấp phiếu được phép kiêm nhiệm chức danh nào sau đây?",
+    "answers": [
+      "A. Người cấp phiếu kiêm Người lãnh đạo công việc.",
+      "B. Người cấp phiếu kiêm Người cho phép.",
+      "C. Người cấp phiếu kiêm Người giám sát an toàn điện.",
+      "D. Tất cả các phương án trên đều đúng."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên đều đúng."
+  },
+  {
+    "id": 166,
+    "content": "Câu 166: Trong trường hợp nào thì Người cấp phiếu được phép kiêm nhiệm chức danh Người chỉ huy trực tiếp?",
+    "answers": [
+      "A. Khi có sự đồng ý của đơn vị quản lý vận hành.",
+      "B. Khi hai chức danh này cùng thuộc một đơn vị.",
+      "C. Khi công việc có tính chất khẩn cấp cần xử lý ngay.",
+      "D. Khi đơn vị công tác thiếu người."
+    ],
+    "correctAnswer": "B. Khi hai chức danh này cùng thuộc một đơn vị."
+  },
+  {
+    "id": 167,
+    "content": "Câu 167: Đối với nhân viên vận hành, chức danh Người cho phép được quyền kiêm nhiệm chức danh nào trong?",
+    "answers": [
+      "A. Người cho phép kiêm Người chỉ huy trực tiếp.",
+      "B. Người cho phép kiêm Người lãnh đạo công việc.",
+      "C. Người cho phép kiêm Người giám sát an toàn điện.",
+      "D. Người cho phép kiêm Người cấp phiếu và Người CHTT."
+    ],
+    "correctAnswer": "C. Người cho phép kiêm Người giám sát an toàn điện."
+  },
+  {
+    "id": 168,
+    "content": "Câu 168: Theo quy định, Lệnh công tác bao gồm những chức danh nào sau đây?",
+    "answers": [
+      "A. Người ra lệnh, Người CHTT, hoặc Người thi hành lệnh, Nhân viên đơn vị công tác.",
+      "B. Người ra lệnh, Người GSATĐ (nếu có), Người CHTT hoặc Người thi hành lệnh, Nhân viên đơn vị công tác.",
+      "C. Người cho phép, Người lãnh đạo công việc, Người giám sát an toàn, Nhân viên đơn vị công tác.",
+      "D. Chỉ bao gồm Người ra lệnh và Người thi hành lệnh, Nhân viên đơn vị công tác."
+    ],
+    "correctAnswer": "B. Người ra lệnh, Người GSATĐ (nếu có), Người CHTT hoặc Người thi hành lệnh, Nhân viên đơn vị công tác."
+  },
+  {
+    "id": 169,
+    "content": "Câu 169: Theo quy định về kiêm nhiệm chức danh khi thực hiện LCT, Người ra lệnh được phép kiêm nhiệm chức danh Người chỉ huy trực tiếp với điều kiện nào?",
+    "answers": [
+      "A. Khi có sự đồng ý của Giám đốc Công ty.",
+      "B. Khi hai chức danh này cùng thuộc một đơn vị.",
+      "C. Khi công việc diễn ra trong thời gian ngắn dưới 01 giờ.",
+      "D. Khi không có nhân viên nào khác đủ điều kiện mà công việc gấp."
+    ],
+    "correctAnswer": "B. Khi hai chức danh này cùng thuộc một đơn vị."
+  },
+  {
+    "id": 170,
+    "content": "Câu 170: Trước khi cho phép làm việc tại hiện trường, những chức danh nào có trách nhiệm phải kiểm tra các biện pháp an toàn thuộc phạm vi trách nhiệm của mình?",
+    "answers": [
+      "A. Chỉ có Người cho phép, Người CHTT, Nhân viên đơn vị công tác.",
+      "B. Người cho phép, Người CHTT và Người GSATĐ (nếu có).",
+      "C. Người lãnh đạo công việc và Chỉ hủy trực tiếp và Nhân viên đơn vị công tác.",
+      "D. Người chỉ huy trực tiếp."
+    ],
+    "correctAnswer": "B. Người cho phép, Người CHTT và Người GSATĐ (nếu có)."
+  },
+  {
+    "id": 171,
+    "content": "Câu 171: Trong bước hướng dẫn an toàn tại hiện trường, Người cho phép phải thực hiện những nội dung nào cho Đơn vị công tác?",
+    "answers": [
+      "A. Hướng dẫn phạm vi được phép làm việc.",
+      "B. Chỉ dẫn các cảnh báo và các yếu tố nguy hiểm để đảm bảo an toàn.",
+      "C. Nếu làm việc có cắt điện, phải chứng minh là không còn điện ở các phần đã cắt điện.",
+      "D. Tất cả các nội dung trên."
+    ],
+    "correctAnswer": "D. Tất cả các nội dung trên."
+  },
+  {
+    "id": 172,
+    "content": "Câu 172: Người CHTT và Người GSATĐ (nếu có) thực hiện tiếp nhận hiện trường công tác như thế nào cho đúng quy định?",
+    "answers": [
+      "A. Nhận phiếu công tác và bắt đầu cho anh em vào làm việc ngay.",
+      "B. Kiểm tra, xác nhận Người cho phép đã thực hiện đủ yêu cầu theo PCT, ký/xác nhận điện tử và ghi họ tên vào PCT.",
+      "C. Chuẩn bị và kiểm tra chất lượng của các dụng cụ, trang bị an toàn sử dụng trong  khi làm việc.",
+      "D. Kiểm tra, xác nhận xem Nhân viên công tác đã có mặt đầy đủ theo PCT mình đăng ký và ghi họ và tên vào PCT."
+    ],
+    "correctAnswer": "B. Kiểm tra, xác nhận Người cho phép đã thực hiện đủ yêu cầu theo PCT, ký/xác nhận điện tử và ghi họ tên vào PCT."
+  },
+  {
+    "id": 173,
+    "content": "Câu 173: Trong quá trình làm việc, trách nhiệm giám sát an toàn điện và an toàn lao động cho tất cả Nhân viên đơn vị công tác trước hết thuộc về chức danh nào?",
+    "answers": [
+      "A. Người lãnh đạo công việc.",
+      "B. Người chỉ huy trực tiếp.",
+      "C. Người cho phép",
+      "D. Giám sát An toàn điện."
+    ],
+    "correctAnswer": "B. Người chỉ huy trực tiếp."
+  },
+  {
+    "id": 174,
+    "content": "Câu 174: Trong trường hợp công việc đặc thù bắt buộc phải cử Người giám sát an toàn điện, trách nhiệm giám sát trực tiếp cho nhân viên thuộc về ai?",
+    "answers": [
+      "A. Người chỉ huy trực tiếp.",
+      "B. Thuộc về trách nhiệm của Người GSATĐ.",
+      "C. Thuộc về Người lãnh đạo công việc.",
+      "D. Thuộc về trách nhiệm của người Cho phép."
+    ],
+    "correctAnswer": "B. Thuộc về trách nhiệm của Người GSATĐ."
+  },
+  {
+    "id": 175,
+    "content": "Câu 175: Đơn vị công tác có trách nhiệm gì trong việc kiểm tra công tác giám sát an toàn tại hiện trường?",
+    "answers": [
+      "A. Cấp có thẩm quyền và người làm công tác an toàn của đơn vị phải kiểm tra việc thực hiện giám sát đảm bảo an toàn trong khi làm việc.",
+      "B. Cấp có thẩm quyền và người làm công tác an toàn của đơn vị phối hợp với người chỉ huy trực tiếp thường xuyên kiểm tra theo quy định của quy trình 2 tiếng/lần đảm bảo an toàn trong khi làm việc.",
+      "C. Cấp có thẩm quyền và người làm công tác an toàn của đơn vị phối hợp với người chỉ huy trực, người cho phép tiếp thường xuyên kiểm tra theo quy định đảm bảo an toàn trong khi làm việc.",
+      "D. Cấp có thẩm quyền và người làm công tác an toàn của đơn vị phối hợp với người chỉ huy trực, Lãnh đạo công việc tiếp thường xuyên kiểm tra theo quy định đảm bảo an toàn trong khi làm việc."
+    ],
+    "correctAnswer": "A. Cấp có thẩm quyền và người làm công tác an toàn của đơn vị phải kiểm tra việc thực hiện giám sát đảm bảo an toàn trong khi làm việc."
+  },
+  {
+    "id": 176,
+    "content": "Câu 176: Nếu xảy ra mất an toàn do lỗi không thực hiện giám sát nhân viên trong khi làm việc, những chức danh nào phải chịu hoàn toàn trách nhiệm trước pháp luật?",
+    "answers": [
+      "A. Người chỉ huy trực tiếp và Người cho phép.",
+      "B. Người ra lệnh công tác và Người cho phép.",
+      "C. Người chỉ huy trực tiếp và Người GSATĐ (nếu có).",
+      "D. Người GSATĐ Người cho phép."
+    ],
+    "correctAnswer": "C. Người chỉ huy trực tiếp và Người GSATĐ (nếu có)."
+  },
+  {
+    "id": 177,
+    "content": "Câu 177: Trong thời gian nghỉ giải lao, yêu cầu đối với các biện pháp an toàn tại hiện trường (như tiếp địa, rào chắn, biển báo) được quy định như thế nào?",
+    "answers": [
+      "A. Phải được giữ nguyên, lập rào chắn tạm thời hoặc cố định không cho người đi lại.",
+      "B. Phải được giữ nguyên trạng thái như khi đang làm việc.",
+      "C. Phải được giữ nguyên, lập rào chắn tạm thời",
+      "D. Giữ nguyên các rào chắn, tháo các tiếp địa để gọn, giao người quản lý ."
+    ],
+    "correctAnswer": "B. Phải được giữ nguyên trạng thái như khi đang làm việc."
+  },
+  {
+    "id": 178,
+    "content": "Câu 178: Khi đơn vị công tác nghỉ giải lao ngay tại hiện trường, Nhân viên đơn vị công tác phải chịu sự giám sát của chức danh nào?",
+    "answers": [
+      "A. Người cho phép.",
+      "B. Trưởng kíp/Trực ca nhà máy.",
+      "C. Người chỉ huy trực tiếp.",
+      "D. Người Giám sát ATĐ."
+    ],
+    "correctAnswer": "C. Người chỉ huy trực tiếp."
+  },
+  {
+    "id": 179,
+    "content": "Câu 179: Nhân viên đơn vị công tác có được phép tự ý trở lại làm việc sau khi nghỉ giải lao không?",
+    "answers": [
+      "A. Được phép quay lại làm việc nếu thấy đã hết giờ giải lao.",
+      "B. Được phép quay lại làm việc nếu thấy Người CHTT đang có mặt tại hiện trường.",
+      "C. Không được tự ý trở lại làm việc khi chưa ký/xác nhận điện tử theo yêu cầu của Người CHTT.",
+      "D. Chỉ được quay lại làm việc khi có sự đồng ý của Người cho phép."
+    ],
+    "correctAnswer": "C. Không được tự ý trở lại làm việc khi chưa ký/xác nhận điện tử theo yêu cầu của Người CHTT."
+  },
+  {
+    "id": 180,
+    "content": "Câu 180: Trước khi cho Nhân viên đơn vị công tác trở lại làm việc sau giờ nghỉ, Người CHTT và NGSATĐ (nếu có) phải thực hiện nhiệm vụ gì?",
+    "answers": [
+      "A. Kiểm tra điểm danh lại số người có ai vắng mặt không.",
+      "B. Kiểm tra các biện pháp an toàn bảo đảm đủ và đúng theo quy định.",
+      "C. Phải làm lại thủ tục bàn giao với nhân viên vận hành.",
+      "D. Yêu cầu nhân viên chuẩn bị các đồ dùng dụng cụ cần thiết."
+    ],
+    "correctAnswer": "B. Kiểm tra các biện pháp an toàn bảo đảm đủ và đúng theo quy định."
+  },
+  {
+    "id": 181,
+    "content": "Câu 181: Trường hợp công việc phải kéo dài nhiều ngày, sau mỗi ngày làm việc, Đơn vị công tác phải thực hiện những yêu cầu nào?",
+    "answers": [
+      "A. Phải tháo dỡ toàn bộ các biện pháp an toàn để hôm sau lắp lại.",
+      "B. Phải thu dọn nơi làm việc, rút khỏi hiện trường và giữ nguyên các biện pháp an toàn.",
+      "C. Phải thu dọn nơi làm việc, rút khỏi hiện trường chỉ để lại công cụ dụng cụ tại vị trí làm việc không cần thiết",
+      "D. Phải thu rút khỏi hiện trường và giữ nguyên các biện pháp an toàn, rào chắn khu vực làm việc theo quy định của quy trình."
+    ],
+    "correctAnswer": "B. Phải thu dọn nơi làm việc, rút khỏi hiện trường và giữ nguyên các biện pháp an toàn."
+  },
+  {
+    "id": 183,
+    "content": "Câu 183: Sau khi công việc kết thúc, trình tự bàn giao trao trả nơi làm việc và khóa Phiếu công tác được thực hiện như thế nào?",
+    "answers": [
+      "A. Người CHTT ký xác nhận kết thúc, kiểm tra lại các thiết bị, biển báo, dụng cụ đồ nghề, mới báo kết thúc công việc.",
+      "B. Người CHTT ký xác nhận kết thúc, sau đó Người cho phép kiểm tra thực tế đảm bảo an toàn mới được ký khóa PCT.",
+      "C. Người CHTT ký xác nhận kết thúc, sau đó Người cho phép ký khóa PCT, báo Người cấp phiếu.",
+      "D. Chỉ cần Người lãnh đạo công việc ký xác nhận vào nhật ký vận hành."
+    ],
+    "correctAnswer": "B. Người CHTT ký xác nhận kết thúc, sau đó Người cho phép kiểm tra thực tế đảm bảo an toàn mới được ký khóa PCT."
+  },
+  {
+    "id": 184,
+    "content": "Câu 184: Theo quy định, đơn vị công tác phải thực hiện biện pháp nào để ngăn chặn người không có nhiệm vụ đi vào vùng làm việc?",
+    "answers": [
+      "A. Đặt rào chắn, cử người giám sát 24/24.",
+      "B. Thực hiện các biện pháp thích hợp như đặt rào chắn xung quanh vùng làm việc.",
+      "C. Rào chắn các khu vực nguy hiểm, khu vực giao thông phải đặt đèn nháy cảnh báo an toàn.",
+      "D. Đặt rào chắn, đặt biển cảnh báo."
+    ],
+    "correctAnswer": "B. Thực hiện các biện pháp thích hợp như đặt rào chắn xung quanh vùng làm việc."
+  },
+  {
+    "id": 185,
+    "content": "Câu 185: Mục đích chính của việc đặt rào chắn quanh vùng làm việc là gì?",
+    "answers": [
+      "A. Để đảm bảo an toàn và không cho người không có nhiệm vụ không đi vào",
+      "B. Để đảm bảo người không có nhiệm vụ không đi vào gây tai nạn cho đơn vị công tác hoặc tự gây thương tích.",
+      "C. Để đảm bảo an toàn và bảo vệ các công cụ, dụng cụ của đơn vị công tác.",
+      "D. Để người nhân viên công tác và người trong công ty không xảy ra tai nạn."
+    ],
+    "correctAnswer": "B. Để đảm bảo người không có nhiệm vụ không đi vào gây tai nạn cho đơn vị công tác hoặc tự gây thương tích."
+  },
+  {
+    "id": 186,
+    "content": "Câu 186: Khi không có rào chắn tạm thời, khoảng cách an toàn điện nhỏ nhất từ người (kể cả thiết bị, dụng cụ mang theo) đến phần có điện từ trên 01 kV đến 15 kV quy định là bao nhiêu?",
+    "answers": [
+      "A. 0,35 m.",
+      "B. 0,60 m.",
+      "C. 0,70 m.",
+      "D. 1,00 m."
+    ],
+    "correctAnswer": "C. 0,70 m."
+  },
+  {
+    "id": 187,
+    "content": "Câu 187: Đối với lưới điện từ trên 35 kV đến 110 kV, trong trường hợp không có rào chắn tạm thời, khoảng cách an toàn về điện tối thiểu là:",
+    "answers": [
+      "A. 1,00 m.",
+      "B. 1,50 m.",
+      "C. 2,00 m.",
+      "D. 2,50 m."
+    ],
+    "correctAnswer": "B. 1,50 m."
+  },
+  {
+    "id": 188,
+    "content": "Câu 188: Đối với lưới điện 220 kV, trong trường hợp không có rào chắn tạm thời, khoảng cách an toàn về điện tối thiểu là:",
+    "answers": [
+      "A. 1,00 m.",
+      "B. 1,50 m.",
+      "C. 2,50 m.",
+      "D. 4,50 m."
+    ],
+    "correctAnswer": "C. 2,50 m."
+  },
+  {
+    "id": 189,
+    "content": "Câu 189: Đối với lưới điện 500 kV, trong trường hợp không có rào chắn tạm thời, khoảng cách an toàn về điện tối thiểu là:",
+    "answers": [
+      "A. 1,50 m.",
+      "B. 2,50 m.",
+      "C. 5,00 m.",
+      "D. 4,50 m."
+    ],
+    "correctAnswer": "D. 4,50 m."
+  },
+  {
+    "id": 190,
+    "content": "Câu 190: Theo quy định, khoảng cách an toàn điện đối với lưới điện hạ áp (dây trần) xoay chiều là bao nhiêu?",
+    "answers": [
+      "A. 0,1 m.",
+      "B. 0,2 m.",
+      "C. 0,3 m.",
+      "D. 0,5 m."
+    ],
+    "correctAnswer": "C. 0,3 m."
+  },
+  {
+    "id": 191,
+    "content": "Câu 191: Theo quy định, khi thiết lập rào chắn tạm thời cho cấp điện áp từ trên 01 kV đến 15 kV, khoảng cách an toàn từ rào chắn đến phần có điện không được nhỏ hơn bao nhiêu?",
+    "answers": [
+      "A. 0,20 m.",
+      "B. 0,35 m.",
+      "C. 0,60 m.",
+      "D. 1,00 m."
+    ],
+    "correctAnswer": "B. 0,35 m."
+  },
+  {
+    "id": 192,
+    "content": "Câu 192: Đối với lưới điện có cấp điện áp từ trên 15 kV đến 35 kV, khoảng cách an toàn từ rào chắn tạm thời đến phần mang điện được quy định tối thiểu là:",
+    "answers": [
+      "A. 0,35 m.",
+      "B. 0,50 m.",
+      "C. 0,60 m.",
+      "D. 0,70 m."
+    ],
+    "correctAnswer": "C. 0,60 m."
+  },
+  {
+    "id": 193,
+    "content": "Câu 193: Khi thực hiện công tác tại trạm biến áp 110 kV, nếu có đặt rào chắn tạm thời thì khoảng cách từ rào chắn đó đến phần đang có điện phải đảm bảo tối thiểu là bao nhiêu mét?",
+    "answers": [
+      "A. 1,00 m.",
+      "B. 1,50 m.",
+      "C. 2,00 m.",
+      "D. 2,50 m."
+    ],
+    "correctAnswer": "B. 1,50 m."
+  },
+  {
+    "id": 194,
+    "content": "Câu 194: Khi thực hiện công tác tại trạm biến áp 220 kV, nếu có đặt rào chắn tạm thời thì khoảng cách từ rào chắn đó đến phần đang có điện phải đảm bảo tối thiểu là bao nhiêu mét?",
+    "answers": [
+      "A. 0,35 m.",
+      "B. 1,50 m.",
+      "C. 2,50 m.",
+      "D. 4,50 m."
+    ],
+    "correctAnswer": "C. 2,50 m."
+  },
+  {
+    "id": 195,
+    "content": "Câu 195: Khi thực hiện công tác tại trạm biến áp 500 kV, nếu có đặt rào chắn tạm thời thì khoảng cách từ rào chắn đó đến phần đang có điện phải đảm bảo tối thiểu là bao nhiêu mét?",
+    "answers": [
+      "A. 0,35 m.",
+      "B. 1,50 m.",
+      "C. 2,50 m.",
+      "D. 4,50 m."
+    ],
+    "correctAnswer": "D. 4,50 m."
+  },
+  {
+    "id": 196,
+    "content": "Câu 196: Khi làm việc với đường dây dẫn điện trên không từ trên 01 kV đến 35 kV, khoảng cách cho phép nhỏ nhất từ người và dụng cụ cầm tay đến phần mang điện là bao nhiêu?",
+    "answers": [
+      "A. 0,3 m.",
+      "B. 0,6 m.",
+      "C. 1,0 m.",
+      "D. 2,0 m."
+    ],
+    "correctAnswer": "B. 0,6 m."
+  },
+  {
+    "id": 197,
+    "content": "Câu 197: Đối với cấp điện áp từ trên 35 kV đến 110 kV, khoảng cách cho phép nhỏ nhất để đảm bảo an toàn cho người và thiết bị mang theo khi làm việc là:",
+    "answers": [
+      "A. 0,6 m.",
+      "B. 1,0 m.",
+      "C. 1,5 m.",
+      "D. 2,0 m."
+    ],
+    "correctAnswer": "B. 1,0 m."
+  },
+  {
+    "id": 198,
+    "content": "Câu 198: Khoảng cách cho phép nhỏ nhất từ người công tác đến phần có điện xoay chiều của lưới điện 220 kV được quy định là bao nhiêu mét?",
+    "answers": [
+      "A. 1,0 m.",
+      "B. 1,5 m.",
+      "C. 2,0 m.",
+      "D. 3,0 m."
+    ],
+    "correctAnswer": "C. 2,0 m."
+  },
+  {
+    "id": 199,
+    "content": "Câu 199: Khi làm việc gần lưới điện 500 kV, khoảng cách cho phép nhỏ nhất từ người (kể cả dụng cụ cầm để làm việc) đến phần có điện phải đảm bảo tối thiểu là:",
+    "answers": [
+      "A. 3,0 m.",
+      "B. 4,0 m.",
+      "C. 5,0 m.",
+      "D. 6,0 m."
+    ],
+    "correctAnswer": "B. 4,0 m."
+  },
+  {
+    "id": 200,
+    "content": "Câu 200: Khi làm việc trong hành lang bảo vệ an toàn lưới điện, khoảng cách an toàn phóng điện đối với thiết bị, dụng cụ và phương tiện ở cấp điện áp từ trên 01 kV đến 35 kV quy định nhỏ nhất là bao nhiêu?",
+    "answers": [
+      "A. 1,0 m.",
+      "B. 1,5 m.",
+      "C. 2,0 m.",
+      "D. 2,5 m."
+    ],
+    "correctAnswer": "C. 2,0 m."
+  },
+  {
+    "id": 201,
+    "content": "Câu 201: Đối với cấp điện áp 110 kV, khoảng cách an toàn phóng điện nhỏ nhất đối với các phương tiện (không phục vụ hotline) là bao nhiêu mét?",
+    "answers": [
+      "A. 2,0 m.",
+      "B. 3,0 m.",
+      "C. 4,0 m.",
+      "D. 5,0 m."
+    ],
+    "correctAnswer": "B. 3,0 m."
+  },
+  {
+    "id": 202,
+    "content": "Câu 202: Khoảng cách an toàn phóng điện nhỏ nhất đối với thiết bị, dụng cụ khi làm việc trong hành lang lưới điện 220 kV được quy định là:",
+    "answers": [
+      "A. 3,0 m.",
+      "B. 4,0 m.",
+      "C. 5,0 m.",
+      "D. 6,0 m."
+    ],
+    "correctAnswer": "B. 4,0 m."
+  },
+  {
+    "id": 203,
+    "content": "Câu 203: Khi làm việc trong hành lang bảo vệ an toàn lưới điện 500 kV, khoảng cách nhỏ nhất để đảm bảo an toàn phóng điện là bao nhiêu mét?",
+    "answers": [
+      "A. 4,0 m.",
+      "B. 5,0 m.",
+      "C. 6,0 m.",
+      "D. 8,0 m."
+    ],
+    "correctAnswer": "C. 6,0 m."
+  },
+  {
+    "id": 204,
+    "content": "Câu 204: Theo quy định, dây nối đất phải đảm bảo các yêu cầu kỹ thuật nào về vật liệu và cấu tạo?",
+    "answers": [
+      "A. Là dây sắt đơn sợi, có vỏ bọc nhựa dày.",
+      "B. Là dây đồng hoặc hợp kim mềm, nhiều sợi, tiết diện phải chịu được tác dụng lực điện động và nhiệt.",
+      "C. Có thể dùng dây nhôm cứng để giảm trọng lượng khi làm việc trên cao.",
+      "D. Là dây cáp bọc cao su chuyên dụng cho máy hàn."
+    ],
+    "correctAnswer": "B. Là dây đồng hoặc hợp kim mềm, nhiều sợi, tiết diện phải chịu được tác dụng lực điện động và nhiệt."
+  },
+  {
+    "id": 205,
+    "content": "Câu 205: Đối với lưới điện cấp điện áp đến 35 kV, tiết diện của dây nối đất ngắn mạch quy định tối thiểu là bao nhiêu?",
+    "answers": [
+      "A. Không nhỏ hơn 10 mm2",
+      "B. Không nhỏ hơn 16 mm2",
+      "C. Không nhỏ hơn 25 mm2",
+      "D. Không nhỏ hơn 35 mm2"
+    ],
+    "correctAnswer": "B. Không nhỏ hơn 16 mm2"
+  },
+  {
+    "id": 206,
+    "content": "Câu 206: Đối với lưới điện cấp điện áp từ 110 kV trở lên, tiết diện của dây nối đất ngắn mạch phải đảm bảo yêu cầu nào?",
+    "answers": [
+      "A. Phải bằng 16 mm2 để thống nhất với lưới 35 kV.",
+      "B. Tiết diện không được nhỏ hơn 25 mm2",
+      "C. Tiết diện không được nhỏ hơn 35 mm2",
+      "D. Phải dùng ít nhất 02 dây 16 mm2chập lại."
+    ],
+    "correctAnswer": "C. Tiết diện không được nhỏ hơn 35 mm2"
+  },
+  {
+    "id": 207,
+    "content": "Câu 207: Dây nối đất cảm ứng (chống điện áp cảm ứng) phải đảm bảo yêu cầu về tiết diện tối thiểu là bao nhiêu?",
+    "answers": [
+      "A. Không nhỏ hơn 10 mm2",
+      "B. Không nhỏ hơn 16 mm2",
+      "C. Không nhỏ hơn 4 mm2",
+      "D. Tùy thuộc vào chiều dài đường dây đang công tác."
+    ],
+    "correctAnswer": "A. Không nhỏ hơn 10 mm2"
+  },
+  {
+    "id": 208,
+    "content": "Câu 208: Mục đích chính của việc quy định tiết diện dây nối đất ngắn mạch phải chịu được tác dụng điện động và nhiệt động là gì?",
+    "answers": [
+      "A. Để dây không bị đứt hoặc nóng chảy khi có dòng ngắn mạch chạy qua, đảm bảo an toàn cho người làm việc.",
+      "B. Để dây không bị rỉ sét khi sử dụng ngoài trời lâu ngày.",
+      "C. Để giúp dây có độ nặng nhất định, tránh bị gió thổi bay khỏi vị trí tiếp địa.",
+      "D. Để tiết kiệm chi phí mua sắm vật tư cho đơn vị"
+    ],
+    "correctAnswer": "A. Để dây không bị đứt hoặc nóng chảy khi có dòng ngắn mạch chạy qua, đảm bảo an toàn cho người làm việc."
+  },
+  {
+    "id": 209,
+    "content": "Câu 209: Theo quy định, việc đặt và tháo nối đất tại hiện trường phải do bao nhiêu người thực hiện?",
+    "answers": [
+      "A. Do 01 người thực hiện để đảm bảo tính độc lập.",
+      "B. Do ít nhất 03 người (01 chỉ huy và 02 người thao tác).",
+      "C. Do 02 người thực hiện: 01 người giám sát và 01 người thao tác.",
+      "D. Do toàn bộ đơn vị công tác cùng tham gia để đẩy nhanh tiến độ."
+    ],
+    "correctAnswer": "C. Do 02 người thực hiện: 01 người giám sát và 01 người thao tác."
+  },
+  {
+    "id": 210,
+    "content": "Câu 210: Yêu cầu về bậc an toàn điện đối với người giám sát và người thao tác khi đặt, tháo nối đất được quy định như thế nào?",
+    "answers": [
+      "A. Người giám sát và người thao tác đều phải có bậc ATĐ từ bậc 3 trở lên.",
+      "B. Người giám sát phải có bậc ATĐ từ bậc 4 trở lên, người thao tác phải có bậc ATĐ từ bậc 3 trở lên.",
+      "C. Chỉ cần người giám sát có bậc ATĐ từ bậc 5, người thao tác không quy định bậc.",
+      "D. Cả hai người đều phải có bậc ATĐ từ bậc 5 trở lên."
+    ],
+    "correctAnswer": "B. Người giám sát phải có bậc ATĐ từ bậc 4 trở lên, người thao tác phải có bậc ATĐ từ bậc 3 trở lên."
+  },
+  {
+    "id": 211,
+    "content": "Câu 211: Trước khi đấu dây nối đất vào hệ thống nối đất của công trình hoặc thiết bị, nhân viên phải thực hiện bước kiểm tra nào?",
+    "answers": [
+      "A. Kiểm tra xem dây nối đất có bị rối hay không.",
+      "B. Kiểm tra vị trí đấu nối và hệ thống nối đất đảm bảo tiếp xúc tốt.",
+      "C. Kiểm tra xem cọc nối đất có làm bằng thép không rỉ hay không.",
+      "D. Chỉ cần kiểm tra bằng mắt thường từ xa."
+    ],
+    "correctAnswer": "B. Kiểm tra vị trí đấu nối và hệ thống nối đất đảm bảo tiếp xúc tốt."
+  },
+  {
+    "id": 212,
+    "content": "Câu 212: Theo quy định, trình tự thực hiện các biện pháp kỹ thuật chuẩn bị nơi làm việc phải cắt điện được thực hiện như thế nào là đúng?",
+    "answers": [
+      "A. Kiểm tra không còn điện -> Cắt điện -> Đặt nối đất -> Treo biển báo.",
+      "B. Cắt điện -> Kiểm tra không còn điện -> Đặt nối đất -> Treo biển báo, đặt rào chắn.",
+      "C. Đặt nối đất -> Cắt điện -> Kiểm tra không còn điện -> Treo biển báo.",
+      "D. Treo biển báo -> Cắt điện -> Kiểm tra không còn điện -> Đặt nối đất."
+    ],
+    "correctAnswer": "B. Cắt điện -> Kiểm tra không còn điện -> Đặt nối đất -> Treo biển báo, đặt rào chắn."
+  },
+  {
+    "id": 213,
+    "content": "Câu 213: Theo Điều 58, khi thực hiện công việc gần phần có điện mà không có rào chắn tạm thời, khoảng cách an toàn nhỏ nhất đối với cấp điện áp từ trên 01 kV đến 15 kV là bao nhiêu?",
+    "answers": [
+      "A. 0,35 m",
+      "B. 0,60 m",
+      "C. 0,70 m",
+      "D. 1,00 m"
+    ],
+    "correctAnswer": "C. 0,70 m"
+  },
+  {
+    "id": 214,
+    "content": "Câu 214: Đối với cấp điện áp từ trên 15 kV đến 35 kV, quy định về khoảng cách an toàn nhỏ nhất khi không có rào chắn tạm thời (theo Điều 58) là:",
+    "answers": [
+      "A. 0,70 m",
+      "B. 1,00 m",
+      "C. 1,50 m",
+      "D. 2,00 m"
+    ],
+    "correctAnswer": "B. 1,00 m"
+  },
+  {
+    "id": 215,
+    "content": "Câu 215: Khi nhân viên làm việc gần thiết bị đang có điện áp từ trên 35 kV đến 110 kV và không có rào chắn tạm thời, khoảng cách an toàn tối thiểu phải duy trì là:",
+    "answers": [
+      "A. 1,00 m",
+      "B. 1,20 m",
+      "C. 1,50 m",
+      "D. 2,50 m"
+    ],
+    "correctAnswer": "C. 1,50 m"
+  },
+  {
+    "id": 216,
+    "content": "Câu 216: Theo Điều 58, khoảng cách an toàn nhỏ nhất từ người đến phần có điện áp 220 kV trong trường hợp không có rào chắn tạm thời là bao nhiêu?",
+    "answers": [
+      "A. 2,00 m",
+      "B. 2,50 m",
+      "C. 3,00 m",
+      "D. 4,50 m"
+    ],
+    "correctAnswer": "B. 2,50 m"
+  },
+  {
+    "id": 217,
+    "content": "Câu 217: Đối với cấp điện áp siêu cao áp 500 kV, khi không thiết lập rào chắn tạm thời, khoảng cách an toàn nhỏ nhất quy định tại Điều 58 là:",
+    "answers": [
+      "A. 4,00 m",
+      "B. 4,50 m",
+      "C. 5,00 m",
+      "D. 6,00 m"
+    ],
+    "correctAnswer": "B. 4,50 m"
+  },
+  {
+    "id": 218,
+    "content": "Câu 218: Đối với cấp điện áp từ trên 01 kV đến 15 kV, khi có rào chắn tạm thời thì khoảng cách an toàn nhỏ nhất theo Điều 58 là:",
+    "answers": [
+      "A. 0,35 m",
+      "B. 0,60 m",
+      "C. 1,00 m",
+      "D. 1,50 m"
+    ],
+    "correctAnswer": "A. 0,35 m"
+  },
+  {
+    "id": 219,
+    "content": "Câu 219: Đối với cấp điện áp từ trên 15 kV đến 35 kV, khi có rào chắn tạm thời thì khoảng cách an toàn nhỏ nhất theo Điều 59 là:",
+    "answers": [
+      "A. 0,35 m",
+      "B. 0,60 m",
+      "C. 1,00 m",
+      "D. 1,50 m"
+    ],
+    "correctAnswer": "B. 0,60 m"
+  },
+  {
+    "id": 230,
+    "content": "Câu 230: Khi thực hiện công việc gần phần có điện áp từ trên 35 kV đến 110 kV và có lắp đặt rào chắn tạm thời, khoảng cách an toàn tối thiểu là:",
+    "answers": [
+      "A. 1,00 m",
+      "B. 1,20 m",
+      "C. 1,50 m",
+      "D. 2,00 m"
+    ],
+    "correctAnswer": "C. 1,50 m"
+  },
+  {
+    "id": 231,
+    "content": "Câu 231: Theo quy định tại Điều 59, khoảng cách an toàn đối với cấp điện áp 220 kV khi có rào chắn tạm thời là bao nhiêu?",
+    "answers": [
+      "A. 2,00 m",
+      "B. 2,50 m",
+      "C. 3,00 m",
+      "D. 4,50 m"
+    ],
+    "correctAnswer": "B. 2,50 m"
+  },
+  {
+    "id": 232,
+    "content": "Câu 232: Khoảng cách an toàn nhỏ nhất được phép đối với cấp điện áp siêu cao áp 500 kV khi đã có rào chắn tạm thời là:",
+    "answers": [
+      "A. 3,50 m",
+      "B. 4,00 m",
+      "C. 4,50 m",
+      "D. 5,00 m"
+    ],
+    "correctAnswer": "C. 4,50 m"
+  },
+  {
+    "id": 233,
+    "content": "Câu 233: Trong quy trình làm việc có điện trên 01 kV, khoảng cách an toàn được quy định dựa trên yếu tố nào?",
+    "answers": [
+      "A. Chiều cao của nhân viên.",
+      "B. Cấp điện áp công tác của mạch điện.",
+      "C. Thời gian thực hiện công việc.",
+      "D. Công suất của máy biến áp"
+    ],
+    "correctAnswer": "B. Cấp điện áp công tác của mạch điện."
+  },
+  {
+    "id": 234,
+    "content": "Câu 234: Theo Điều 59, khi làm việc có điện, khoảng cách cho phép nhỏ nhất đối với các phần có điện xung quanh chưa bọc cách điện của cấp điện áp từ trên 01 kV đến 35 kV là:",
+    "answers": [
+      "A. 0,4 m",
+      "B. 0,6 m",
+      "C. 0,7 m",
+      "D. 1,0 m"
+    ],
+    "correctAnswer": "B. 0,6 m"
+  },
+  {
+    "id": 235,
+    "content": "Câu 235: Đối với cấp điện áp từ trên 35 kV đến 110 kV, khi làm việc có điện thì khoảng cách cho phép nhỏ nhất theo Điều 59 là:",
+    "answers": [
+      "A. 0,7 m",
+      "B. 1,0 m",
+      "C. 1,5 m",
+      "D. 2,0 m"
+    ],
+    "correctAnswer": "B. 1,0 m"
+  },
+  {
+    "id": 236,
+    "content": "Câu 236: Theo Điều 59, khi thực hiện công việc có điện ở cấp điện áp 220 kV, khoảng cách cho phép nhỏ nhất là bao nhiêu?",
+    "answers": [
+      "A. 1,5 m",
+      "B. 2,0 m",
+      "C. 2,5 m",
+      "D. 3,0 m"
+    ],
+    "correctAnswer": "B. 2,0 m"
+  },
+  {
+    "id": 237,
+    "content": "Câu 237: Theo Điều 59, khi thực hiện công việc có điện ở cấp điện áp 500 kV, khoảng cách cho phép nhỏ nhất là bao nhiêu?",
+    "answers": [
+      "A. 1,5 m",
+      "B. 4,0 m",
+      "C. 2,5 m",
+      "D. 3,0 m"
+    ],
+    "correctAnswer": "B. 4,0 m"
+  },
+  {
+    "id": 238,
+    "content": "Câu 238: Khi làm việc đẳng thế tại cấp điện áp đến 110 kV, khoảng cách nhỏ nhất quy định tại Điều 59 là:",
+    "answers": [
+      "A. 0,4 m",
+      "B. 0,5 m",
+      "C. 0,6 m",
+      "D. 1,0 m"
+    ],
+    "correctAnswer": "B. 0,5 m"
+  },
+  {
+    "id": 239,
+    "content": "Câu 239: Theo Điều 59, khoảng cách nhỏ nhất khi làm việc đẳng thế đối với cấp điện áp 220 kV là bao nhiêu?",
+    "answers": [
+      "A. 1,0 m",
+      "B. 2,0 m",
+      "C. 0,5 m",
+      "D. 2,5 m"
+    ],
+    "correctAnswer": "A. 1,0 m"
+  },
+  {
+    "id": 240,
+    "content": "Câu 240: Theo Điều 59, khoảng cách nhỏ nhất khi làm việc đẳng thế đối với cấp điện áp 500 kV là bao nhiêu?",
+    "answers": [
+      "A. 2,0 m",
+      "B. 2,5 m",
+      "C. 4,0 m",
+      "D. 4,5 m"
+    ],
+    "correctAnswer": "B. 2,5 m"
+  },
+  {
+    "id": 241,
+    "content": "Câu 241: Người thực hiện đặt rào chắn tại khu vực có điện (01-22 kV) khi có nguy cơ chạm vào phần mang điện phải làm việc dưới sự giám sát của ai?",
+    "answers": [
+      "A. Người có bậc 4 ATĐ giám sát trực tiếp.",
+      "B. Người có bậc 3 An toàn điện (ATĐ).",
+      "C. Người có bậc 5 ATĐ giám sát trực tiếp.",
+      "D. Trưởng phòng kỹ thuật và An toàn."
+    ],
+    "correctAnswer": "C. Người có bậc 5 ATĐ giám sát trực tiếp."
+  },
+  {
+    "id": 242,
+    "content": "Câu 242: Yêu cầu về độ chắc chắn và thiết kế của hệ thống rào chắn tạm thời là gì?",
+    "answers": [
+      "A. Phải thiết kế sao cho không được đổ về phía phần có điện.",
+      "B. Không được cản trở người rời khỏi vị trí khi xảy ra tai nạn, sự cố.",
+      "C. Phải được thiết lập một cách chắc chắn.",
+      "D. Tất cả các phương án trên."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên."
+  },
+  {
+    "id": 243,
+    "content": "Câu 243: Tại tủ hoặc bảng điều khiển thiết bị đóng cắt đang cung cấp điện đến nơi làm việc, bắt buộc phải treo biển báo nào?",
+    "answers": [
+      "A. “Dừng lại! Có điện nguy hiểm chết người”.",
+      "B. “Cấm đóng điện! Có người đang làm việc”.",
+      "C. “Đã nối đất”.",
+      "D. “Làm việc tại đây”."
+    ],
+    "correctAnswer": "B. “Cấm đóng điện! Có người đang làm việc”."
+  },
+  {
+    "id": 244,
+    "content": "Câu 244: Trên rào chắn tạm thời ngăn cách khu vực làm việc với vùng có điện, quy định treo biển cảnh báo như thế nào?",
+    "answers": [
+      "A. Treo biển “Cấm vào! Điện áp cao nguy hiểm chết người”.",
+      "B. Treo biển “Dừng lại! Có điện nguy hiểm chết người”.",
+      "C. Treo biển “Đã có nối đất lưu động”.",
+      "D. Treo biển “Cấm lại gần”."
+    ],
+    "correctAnswer": "B. Treo biển “Dừng lại! Có điện nguy hiểm chết người”."
+  },
+  {
+    "id": 245,
+    "content": "Câu 245: Ở thiết bị phân phối điện trong nhà, biển cảnh báo “Dừng lại! Có điện nguy hiểm chết người” phải được treo ở đâu?",
+    "answers": [
+      "A. Trên rào lưới hoặc cửa sắt của các ngăn bên cạnh chỗ làm việc.",
+      "B. Trên rào lưới hoặc cửa sắt của các ngăn đối diện chỗ làm việc.",
+      "C. Trên các rào chắn tạm thời ngăn các lối đi không được phép vượt qua.",
+      "D. Tất cả các phương án trên."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên."
+  },
+  {
+    "id": 246,
+    "content": "Câu 246: Sau khi đã thực hiện xong các bước an toàn và làm nối đất, biển chỉ dẫn nào được treo ngay tại vị trí nhân viên sẽ thực hiện công việc?",
+    "answers": [
+      "A. “Cấm đóng điện! Có người đang làm việc”.",
+      "B. “Làm việc tại đây”.",
+      "C. “Đã nối đất”.",
+      "D. “Cửa này không được mở”."
+    ],
+    "correctAnswer": "B. “Làm việc tại đây”."
+  },
+  {
+    "id": 247,
+    "content": "Câu 247: Tại vị trí đang kẹp nối đất lưu động hoặc đóng dao nối đất, nhân viên phải treo biển báo gì?",
+    "answers": [
+      "A. “Làm việc tại đây”.",
+      "B. “Đã nối đất”.",
+      "C. “Cấm tháo nối đất”.",
+      "D. “Chú ý có điện”."
+    ],
+    "correctAnswer": "B. “Đã nối đất”."
+  },
+  {
+    "id": 248,
+    "content": "Câu 248: Đối với đường dây dẫn điện trên 01 kV đi chung cột, quy định về màu sắc cờ báo hiệu như thế nào là đúng?",
+    "answers": [
+      "A. Cờ màu đỏ phía đã nối đất, cờ màu xanh phía có điện.",
+      "B. Cờ màu vàng phía đã nối đất, cờ màu đỏ phía có điện.",
+      "C. Cờ màu vàng phía có điện, cờ màu xanh phía đã nối đất.",
+      "D. Cờ màu trắng phía đã nối đất, cờ màu vàng phía có điện."
+    ],
+    "correctAnswer": "B. Cờ màu vàng phía đã nối đất, cờ màu đỏ phía có điện."
+  },
+  {
+    "id": 249,
+    "content": "Câu 249: Việc căng dây cảnh báo vùng nguy hiểm hoặc tạo vùng an toàn cho Đơn vị công tác do đơn vị nào chịu trách nhiệm thực hiện?",
+    "answers": [
+      "A. Do Đơn vị công tác tự thực hiện.",
+      "B. Do Đơn vị Quản lý vận hành thực hiện.",
+      "C. Do đơn vị tư vấn giám sát thực hiện.",
+      "D. Do đơn vị Phân xưởng sửa chữa thực hiện."
+    ],
+    "correctAnswer": "B. Do Đơn vị Quản lý vận hành thực hiện."
+  },
+  {
+    "id": 250,
+    "content": "Câu 250: Nếu tổng thời gian tương đương tính toán theo công thức tại Phụ lục 5 đã đạt mức 8 giờ, người lao động phải làm gì?",
+    "answers": [
+      "A. Chuyển sang làm việc ở nơi có cường độ điện trường bằng 10 kV/m.",
+      "B. Chuyển sang làm việc ở những nơi có cường độ điện trường dưới 5 kV/m.",
+      "C. Chuyển sang làm việc ở những nơi có cường độ điện trường bằng 5 kV/m.",
+      "D. Chuyển sang làm việc ở nơi có cường độ điện trường bằng 6 kV/m."
+    ],
+    "correctAnswer": "B. Chuyển sang làm việc ở những nơi có cường độ điện trường dưới 5 kV/m."
+  },
+  {
+    "id": 251,
+    "content": "Câu 251: Đối với cấp điện áp nào thì quy định về thời gian làm việc tương đương này bắt đầu được áp dụng chặt chẽ?",
+    "answers": [
+      "A. Từ 0,4 kV trở lên.",
+      "B. Từ 35 kV trở lên.",
+      "C. Từ 220 kV trở lên.",
+      "D. Từ 110 kV trở lên."
+    ],
+    "correctAnswer": "C. Từ 220 kV trở lên."
+  },
+  {
+    "id": 252,
+    "content": "Câu 252: Tại các trạm và đường dây dẫn điện 500 kV, ngưỡng cường độ điện trường nào bắt buộc nhân viên phải sử dụng thiết bị chắn hoặc PTBVCN?",
+    "answers": [
+      "A. Lớn hơn 1 kV/m.",
+      "B. Lớn hơn 2 kV/m.",
+      "C. Lớn hơn 5 kV/m.",
+      "D. Lớn hơn 10 kV/m."
+    ],
+    "correctAnswer": "C. Lớn hơn 5 kV/m."
+  },
+  {
+    "id": 253,
+    "content": "Câu 253: Dây nối đất dùng cho các thiết bị, kết cấu trong trạm hoặc dưới đường dây dẫn điện 220-500 kV phải đảm bảo yêu cầu kỹ thuật nào?",
+    "answers": [
+      "A. Dây đồng mềm có tiết diện không bé hơn 6 mm².",
+      "B. Dây đồng mềm có tiết diện không bé hơn 10 mm².",
+      "C. Dây thép mạ kẽm tiết diện 5 mm².",
+      "D. Dây đồng mềm có tiết diện không bé hơn 16 mm²."
+    ],
+    "correctAnswer": "B. Dây đồng mềm có tiết diện không bé hơn 10 mm²."
+  },
+  {
+    "id": 254,
+    "content": "Câu 254: Việc nối dây nối đất vào thiết bị, kết cấu phải được thực hiện bằng cách nào để đảm bảo tiếp xúc tốt?",
+    "answers": [
+      "A. Chỉ cần quấn nhiều vòng quanh thiết bị.",
+      "B. Dùng băng dính điện cố định lại.",
+      "C. Bằng bu lông hàn hay kẹp nối dây.",
+      "D. Dùng dây kẽm buộc chặt dây."
+    ],
+    "correctAnswer": "C. Bằng bu lông hàn hay kẹp nối dây."
+  },
+  {
+    "id": 255,
+    "content": "Câu 255: Khi các phương tiện vận chuyển bằng bánh lốp đi gần đường dây 220 kV, 500 kV ở khoảng cách nào thì bắt buộc phải dùng nối đất tạm thời để khử tĩnh điện?",
+    "answers": [
+      "A. Cách dưới 50 m.",
+      "B. Cách dưới 100 m.",
+      "C. Chỉ khi đi ngay phía dưới đường dây.",
+      "D. Khi đi cách xa trên 200 m."
+    ],
+    "correctAnswer": "A. Cách dưới 50 m."
+  },
+  {
+    "id": 256,
+    "content": "Câu 256: Những loại phương tiện vận chuyển bánh lốp nào cần đặc biệt lưu ý việc khử tĩnh điện khi đi gần đường dây siêu cao áp?",
+    "answers": [
+      "A. Xe đạp và xe máy của nhân viên.",
+      "B. Xe vận chuyển hành khách nội bộ.",
+      "C. Các phương tiện vận chuyển chất cháy nổ.",
+      "D. Xe vận chuyển than tại hố thu gom"
+    ],
+    "correctAnswer": "C. Các phương tiện vận chuyển chất cháy nổ."
+  },
+  {
+    "id": 257,
+    "content": "Câu 257: Thiết bị nào sau đây được sử dụng để khử tĩnh điện cho phương tiện bánh lốp theo quy định?",
+    "answers": [
+      "A. Dây thừng bện.",
+      "B. Dây xích nối đất hoặc thanh quét nối đất.",
+      "C. Lốp xe có rãnh sâu.",
+      "D. Bình chữa cháy đặt trên xe"
+    ],
+    "correctAnswer": "B. Dây xích nối đất hoặc thanh quét nối đất."
+  },
+  {
+    "id": 258,
+    "content": "Câu 258: Khi thực hiện các công việc sửa chữa, lắp đặt thiết bị điện hoặc thí nghiệm, yêu cầu tối thiểu về số lượng người là bao nhiêu?",
+    "answers": [
+      "A. Chỉ cần 01 người nếu công việc đơn giản.",
+      "B. Phải có ít nhất 02 người.",
+      "C. Cần 03 người để thay phiên nhau.",
+      "D. Không quy định số lượng, tùy vào khối lượng công việc đơn vị thi công."
+    ],
+    "correctAnswer": "B. Phải có ít nhất 02 người."
+  },
+  {
+    "id": 259,
+    "content": "Câu 259: Nhân viên đi kiểm tra hoặc ghi chỉ số đồng hồ điện một mình bị nghiêm cấm thực hiện hành vi nào sau đây?",
+    "answers": [
+      "A. Vượt qua rào chắn an toàn điện.",
+      "B. Tự ý sửa chữa, lắp đặt TBĐ.",
+      "C. Cả A và B đều đúng.",
+      "D. Ghi chép thông số vào sổ tay."
+    ],
+    "correctAnswer": "C. Cả A và B đều đúng."
+  },
+  {
+    "id": 260,
+    "content": "Câu 260: Đối với các TBĐ đang vận hành bị mất điện hoặc đã cắt điện nhưng chưa nối đất, nhân viên phải xử lý như thế nào?",
+    "answers": [
+      "A. Có thể vào làm việc ngay vì không còn điện.",
+      "B. Cấm làm việc ở các TBĐ đó vì điện có thể khôi phục bất cứ lúc nào.",
+      "C. Chỉ được lau chùi bên ngoài vỏ thiết bị.",
+      "D. Có thể vào kiểm tra nếu có găng tay cách điện."
+    ],
+    "correctAnswer": "B. Cấm làm việc ở các TBĐ đó vì điện có thể khôi phục bất cứ lúc nào."
+  },
+  {
+    "id": 261,
+    "content": "Câu 261: Điều kiện thời tiết bắt buộc khi tiến hành đo nối đất ĐDK đang vận hành là gì?",
+    "answers": [
+      "A. Trời âm u, có mưa bé.",
+      "B. Trời không có mưa, giông, sét.",
+      "C. Khi trời đang bắt đầu chuyển giông.",
+      "D. Khi có gió từ mưa nặng hạt."
+    ],
+    "correctAnswer": "B. Trời không có mưa, giông, sét."
+  },
+  {
+    "id": 262,
+    "content": "Câu 262: Theo quy định, trường hợp nào sau đây bắt buộc phải dừng làm việc trên ĐDK?",
+    "answers": [
+      "A. Khi có gió từ cấp 5 trở lên hoặc mưa nặng hạt.",
+      "B. Khi có gió từ cấp 6 trở lên hoặc mưa nặng hạt.",
+      "C. Khi có gió từ cấp 7 trở lên hoặc mưa nặng hạt.",
+      "D. Khi ngoài trời có mưa phùn, hay mưa bé."
+    ],
+    "correctAnswer": "B. Khi có gió từ cấp 6 trở lên hoặc mưa nặng hạt."
+  },
+  {
+    "id": 263,
+    "content": "Câu 263: Điều kiện bắt buộc về kỹ thuật an toàn tại nơi làm việc trên ĐDK là gì?",
+    "answers": [
+      "A. Phải có ít nhất 3 tầng rào chắn.",
+      "B. Phải có nối đất tại nơi làm việc theo quy định.",
+      "C. Chỉ cần tắt máy cắt tại trạm là đủ.",
+      "D. Phải có biển báo tạm thời bằng giấy."
+    ],
+    "correctAnswer": "B. Phải có nối đất tại nơi làm việc theo quy định."
+  },
+  {
+    "id": 264,
+    "content": "Câu 264: Khi làm việc trên ĐDK có cấp điện áp trên 01 kV, quy định về số lượng người thực hiện như thế nào?",
+    "answers": [
+      "A. Chỉ cần 01 người nếu người đó có tay nghề cao.",
+      "B. Phải có ít nhất 02 người thực hiện.",
+      "C. Phải có ít nhất 05 người để hỗ trợ nhau.",
+      "D. Do người Người cho phép đơn vị."
+    ],
+    "correctAnswer": "B. Phải có ít nhất 02 người thực hiện."
+  },
+  {
+    "id": 265,
+    "content": "Câu 265: Công việc nào sau đây cho phép 01 người thực hiện với điều kiện không trèo cao quá 2,0m?",
+    "answers": [
+      "A. Thay thế chuỗi sứ cách điện.",
+      "B. Treo biển báo, sửa chân cột, đánh số cột.",
+      "C. Sửa chữa các cấu kiện chính của cột.",
+      "D. Đấu nối dây dẫn trên lèo."
+    ],
+    "correctAnswer": "B. Treo biển báo, sửa chân cột, đánh số cột."
+  },
+  {
+    "id": 266,
+    "content": "Câu 266: Trong mối quan hệ với EVNGENCO1, các Đơn vị có trách nhiệm nào sau đây về công tác bảo vệ môi trường ?",
+    "answers": [
+      "A. Xây dựng tiêu chí và thực hiện chấm điểm thi đua, chấm điểm chỉ tiêu hiệu quả hàng năm trong lĩnh vực bảo vệ môi trường cho các Đơn vị.",
+      "B. Theo dõi, đôn đốc, giám sát và đánh giá hoạt động bảo vệ môi trường trong EVNGENCO1.",
+      "C. Tuân thủ chỉ đạo, hướng dẫn và chịu sự kiểm tra, giám sát của EVNGENCO1 về công tác BVMT.",
+      "D. báo cáo EVNGENCO1 khi có những sự cố môi trường nghiêm trọng xảy ra."
+    ],
+    "correctAnswer": "C. Tuân thủ chỉ đạo, hướng dẫn và chịu sự kiểm tra, giám sát của EVNGENCO1 về công tác BVMT."
+  },
+  {
+    "id": 267,
+    "content": "Câu 267: Quy định về quản lý chất thải nguy hại tại các Đơn vị được nêu như thế nào?",
+    "answers": [
+      "A. Bố trí khu vực lưu trữ theo quy định che đậy, thuê đơn vị ngoài về thu gom xử lý.",
+      "B. Bố trí khu vực lưu giữ tạm thời, phân loại, đóng gói đúng quy định, ký hợp đồng chuyển giao CTNH với tổ chức có giấy phép phù hợp.",
+      "C. Phân loại giác thải theo quy định che đậy không để ô nhiễm ra môi trường, sự cố môi trường và chịu trách nhiệm với Sở tài Nguyên Môi trường tỉnh.",
+      "D. Phân loại, bố trí lưu trữ, ký hợp đồng với đơn vị ngoài vào thu gom mang đi xử lý."
+    ],
+    "correctAnswer": "B. Bố trí khu vực lưu giữ tạm thời, phân loại, đóng gói đúng quy định, ký hợp đồng chuyển giao CTNH với tổ chức có giấy phép phù hợp."
+  },
+  {
+    "id": 268,
+    "content": "Câu 268: Theo quy định, chất thải phải được quản lý trong những giai đoạn nào sau đây?",
+    "answers": [
+      "A. Quản lý tại giai đoạn phát sinh và xử lý cuối cùng.",
+      "B. Quản lý từ khi thu gom, vận chuyển đến khi tiêu hủy.",
+      "C. Quản lý trong toàn bộ quá trình từ phát sinh, giảm thiểu, phân loại, lưu giữ đến tái sử dụng, tái chế và xử lý cuối cùng.",
+      "D. Quản lý đối với các loại chất thải có tên trong danh mục chất thải nguy hại."
+    ],
+    "correctAnswer": "C. Quản lý trong toàn bộ quá trình từ phát sinh, giảm thiểu, phân loại, lưu giữ đến tái sử dụng, tái chế và xử lý cuối cùng."
+  },
+  {
+    "id": 269,
+    "content": "Câu 269: Theo Anh (Chị) thì trách nhiệm phân định và phân loại chất thải nguy hại hoặc chất thải răn công nghiệp thông thường thuộc về đối tượng nào dưới đây?",
+    "answers": [
+      "A. Cơ sở có chức năng xử lý chất thải được thuê ngoài.",
+      "B. Chủ nguồn thải chất thải công nghiệp.",
+      "C. Cơ quan quản lý nhà nước về môi trường tại địa phương.",
+      "D. Đơn vị vận chuyển chất thải."
+    ],
+    "correctAnswer": "B. Chủ nguồn thải chất thải công nghiệp."
+  },
+  {
+    "id": 270,
+    "content": "Câu 270: Trong trường hợp chất thải công nghiệp cần kiểm soát nhưng chưa được phân định cụ thể là chất thải nguy hại hay thông thường, việc quản lý phải thực hiện như thế nào?",
+    "answers": [
+      "A. Để tạm thời lưu giữ như chất thải rắn sinh hoạt.",
+      "B. Đợi cơ quan chức năng đến kiểm tra và phân định mới được xử lý.",
+      "C. Quản lý như chất thải rắn công nghiệp thông thường",
+      "D. Phải được quản lý như chất thải nguy hại."
+    ],
+    "correctAnswer": "D. Phải được quản lý như chất thải nguy hại."
+  },
+  {
+    "id": 271,
+    "content": "Câu 271: Chất thải được phép quản lý và sử dụng trực tiếp như sản phẩm, hàng hóa khi đáp ứng điều kiện nào dưới đây?",
+    "answers": [
+      "A. Khi Đơn vị phân định, phân loại đánh giá là an toàn.",
+      "B. Khi đáp ứng đầy đủ các tiêu chuẩn, quy chuẩn kỹ thuật của nguyên liệu, nhiên liệu, vật liệu theo quy định pháp luật.",
+      "C. Khi đáp ứng tiêu chuẩn, và để lưu giữ trong kho quá 06 tháng mà không phát sinh ra mùi.",
+      "D. Khi đơn vị vận chuyển đồng ý thu mua, để cung cấp cho đơn vị khác sản xuất"
+    ],
+    "correctAnswer": "B. Khi đáp ứng đầy đủ các tiêu chuẩn, quy chuẩn kỹ thuật của nguyên liệu, nhiên liệu, vật liệu theo quy định pháp luật."
+  },
+  {
+    "id": 272,
+    "content": "Câu 272: Điều kiện bắt buộc trước khi xả nước thải ra nguồn tiếp nhận là gì?",
+    "answers": [
+      "A. Phải được thu gom và xử lý, làm giảm nồng độ ô nhiễm, việc xả thải phải phù hợp với khả năng của môi trường xung quanh.",
+      "B. Phải được thu gom và xử lý đạt quy chuẩn kỹ thuật môi trường; việc xả thải phải phù hợp với khả năng chịu tải của môi trường tiếp nhận.",
+      "C. Phải đăng ký khối lượng xả thải hàng năm theo kế hoạch  với cơ quan quản lý, việc xả thải phải phù hợp với khả năng chịu tải của môi trường tiếp nhận",
+      "D. Được phép xả trực tiếp nếu là nước thải phát sinh từ hoạt động sinh hoạt chung, phải tuân theo quy chuẩn kỹ thuật môi trường."
+    ],
+    "correctAnswer": "B. Phải được thu gom và xử lý đạt quy chuẩn kỹ thuật môi trường; việc xả thải phải phù hợp với khả năng chịu tải của môi trường tiếp nhận."
+  },
+  {
+    "id": 273,
+    "content": "Câu 273: Đối với loại nước thải có chứa thông số môi trường nguy hại vượt ngưỡng quy định thì phải quản lý như thế nào?",
+    "answers": [
+      "A. Phải đưa vào xử lý cùng với hệ thống nước thải sinh hoạt thông thường.",
+      "B. Phải tăng cường sục khí và lọc thô trước khi xả ra môi trường.",
+      "C. Phải được quản lý theo quy định về quản lý chất thải nguy hại.",
+      "D. Phải được quản lý theo quy định về quản lý chất thải sinh hoạt."
+    ],
+    "correctAnswer": "C. Phải được quản lý theo quy định về quản lý chất thải nguy hại."
+  },
+  {
+    "id": 274,
+    "content": "Câu 274: Mục đích chính của Công trình, thiết bị phòng ngừa và ứng phó sự cố môi trường đối với nước thải là gì?",
+    "answers": [
+      "A. Để dự phòng, không để xảy ra tác động xấu đến môi trường chung.",
+      "B. Nhằm bảo đảm không xả nước thải chưa được xử lý ra môi trường trong trường hợp hệ thống xử lý nước thải xảy ra sự cố.",
+      "C. Chuẩn bị tốt nhất, ứng phó tốt nhất khi sự cố mưa lũ, sự cố môi trường xảy ra.",
+      "D. Tận dụng để đáp ứng tiêu chuẩn, quy chuẩn kỹ thuật của nguyên liệu, nhiên liệu, vật liệu theo quy định của pháp luật."
+    ],
+    "correctAnswer": "B. Nhằm bảo đảm không xả nước thải chưa được xử lý ra môi trường trong trường hợp hệ thống xử lý nước thải xảy ra sự cố."
+  },
+  {
+    "id": 275,
+    "content": "Câu 275: Quy định nào sau đây là đúng về việc sử dụng công trình phòng ngừa và ứng phó sự cố môi trường đối với nước thải?",
+    "answers": [
+      "A. Đáp ứng phát sinh nước thải dưới 05 m3/ngày, khí thải dưới 50 m3/giờ được xử lý bằng công trình thiết bị xử lý tại chỗ hoặc được quản lý theo quyđịnh",
+      "B. Sử dụng chung với công trình thu gom nước mưa hay công trình lưu giữ nước phòng cháy, chữa cháy.",
+      "C. Phải bảo đảm kiên cố, chống thấm, chống rò rỉ; không được sử dụng chung với công trình thu gom nước mưa hay công trình lưu giữ nước phòng cháy, chữa cháy.",
+      "D. Xây dựng các bờ bao tạm thời bằng đất để ngăn nước chảy tràn, sử dụng chung với công trình thu gom nước mưa hay công trình lưu giữ nước phòng cháy, chữa cháy."
+    ],
+    "correctAnswer": "C. Phải bảo đảm kiên cố, chống thấm, chống rò rỉ; không được sử dụng chung với công trình thu gom nước mưa hay công trình lưu giữ nước phòng cháy, chữa cháy."
+  },
+  {
+    "id": 276,
+    "content": "Câu 276: Đối với các nhà máy nhiệt điện và các phương tiện, công trình có phát tán bụi, khí thải, yêu cầu bắt buộc là gì?",
+    "answers": [
+      "A. Phải quan trắc định kỳ, báo cáo kịp thời liên tục",
+      "B. Phải kiểm soát, có bộ phận lọc, thiết bị che chắn hoặc các biện pháp giảm thiểu khác nhằm bảo đảm đạt quy chuẩn kỹ thuật môi trường.",
+      "C. Phải kiểm soát, dùng hệ thống xử lý phun, thu, báo cáo định kỳ theo ngày với Sở Tài Nguyên Môi Trường tỉnh.",
+      "D. Phải củng cố khi có đoàn về đo, kiểm tra môi trường đến làm việc định kỳ để không vi phạm thông số."
+    ],
+    "correctAnswer": "B. Phải kiểm soát, có bộ phận lọc, thiết bị che chắn hoặc các biện pháp giảm thiểu khác nhằm bảo đảm đạt quy chuẩn kỹ thuật môi trường."
+  },
+  {
+    "id": 277,
+    "content": "Câu 277: Trách nhiệm của các tổ chức, cá nhân gây ra tiếng ồn, độ rung hoặc mùi khó chịu được quy định như thế nào?",
+    "answers": [
+      "A. Làm văn bản báo cáo tình trạng với Phường Uông Bí, Sở Tài Nguyên Môi trường, và xử lý lúc dừng tổ máy.",
+      "B. Phải khéo léo, ăn nói nhẹ nhàng, xử lý hỗ trợ hợp tình hợp lý, và không để tình trạng ô nhiễm xảy ra.",
+      "C. Kiểm tra khu vực phát sinh, liên hệ với đơn vị phát sinh, báo cáo lãnh đạo Công ty",
+      "D. Phải kiểm soát và có biện pháp giảm thiểu, xử lý để đảm bảo tuân thủ quy chuẩn kỹ thuật môi trường."
+    ],
+    "correctAnswer": "D. Phải kiểm soát và có biện pháp giảm thiểu, xử lý để đảm bảo tuân thủ quy chuẩn kỹ thuật môi trường."
+  },
+  {
+    "id": 278,
+    "content": "Câu 278: Việc phân loại chất thải nguy hại phải được thực hiện bắt đầu từ thời điểm nào?",
+    "answers": [
+      "A. trong toàn bộ quá trình phát sinh, giảm thiểu, phân loại, thu gom,lưu giữ, trung chuyển, vận chuyển, tái sử dụng, tái chế, xử lý, tiêu hủy.",
+      "B. Thực hiện sau khi đã tập kết đầy đủ số lượng vào kho lưu giữ.",
+      "C. Bắt đầu từ thời điểm đưa vào lưu giữ hoặc khi chuyển đi xử lý trong trường hợp không lưu giữ.",
+      "D. Theo quy định hàng tuần, hàng ngày, và vận chuyển đến kho."
+    ],
+    "correctAnswer": "C. Bắt đầu từ thời điểm đưa vào lưu giữ hoặc khi chuyển đi xử lý trong trường hợp không lưu giữ."
+  },
+  {
+    "id": 279,
+    "content": "Câu 279: Thời hạn lưu giữ chất thải nguy hại tại đơn vị phát sinh được quy định tối đa là bao lâu?",
+    "answers": [
+      "A. Không quá 06 tháng kể từ thời điểm phát sinh.",
+      "B. Không quá 01 năm kể từ thời điểm phát sinh.",
+      "C. Không quá 02 năm kể từ thời điểm phát sinh.",
+      "D. Không quá 3 tháng kể từ thời điểm phát sinh."
+    ],
+    "correctAnswer": "B. Không quá 01 năm kể từ thời điểm phát sinh."
+  },
+  {
+    "id": 280,
+    "content": "Câu 280: Trong trường hợp lưu giữ CTNH quá thời hạn quy định do chưa tìm được cơ sở xử lý phù hợp, đơn vị phải làm gì?",
+    "answers": [
+      "A. Phải báo cáo bằng văn bản riêng hoặc kết hợp trong báo cáo môi trường định kỳ gửi Ban kỹ thuật EVNGENCO1",
+      "B. Phải báo cáo bằng văn bản riêng hoặc kết hợp trong báo cáo môi trường định kỳ gửi cơ quan chuyên môn về BVMT cấp tỉnh.",
+      "C. Vận chuyển sang lưu giữ cùng với chất thải rắn công nghiệp thông thường và báo cáo cơ quan chuyên môn BVMT tỉnh.",
+      "D. Đáp án A&C"
+    ],
+    "correctAnswer": "B. Phải báo cáo bằng văn bản riêng hoặc kết hợp trong báo cáo môi trường định kỳ gửi cơ quan chuyên môn về BVMT cấp tỉnh."
+  },
+  {
+    "id": 281,
+    "content": "Câu 281: Bộ phận quản lý môi trường tại các Đơn vị có trách nhiệm lưu trữ hồ sơ quản lý CTNH như hợp đồng, chứng từ giao nhận, nhật ký… trong thời gian tối thiểu là bao lâu?",
+    "answers": [
+      "A. 01 năm.",
+      "B. 03 năm.",
+      "C. 05 năm.",
+      "D. 4 năm."
+    ],
+    "correctAnswer": "C. 05 năm."
+  },
+  {
+    "id": 282,
+    "content": "Câu 282: Phương tiện vận chuyển chất thải nguy hại phải đáp ứng điều kiện bắt buộc nào sau đây về giám sát?",
+    "answers": [
+      "A. Phải được bộ GTVT cấp, và phải sơn màu đỏ để cảnh báo nguy hiểm.",
+      "B. Phải lắp đặt thiết bị định vị và cung cấp tài khoản cho cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh giám sát, quản lý.",
+      "C. Phải được lắp đặt thiết bị định vị và dán cảnh báo: Chất thải nguy hại ở hai bên thân xe.",
+      "D. Phải cung cấp tài khoản cho cơ quản chuyên môn về bảo vê môi trường tỉnh quản lý, và dán hai bên thân xe cảnh báo Chất thải nguy hại."
+    ],
+    "correctAnswer": "B. Phải lắp đặt thiết bị định vị và cung cấp tài khoản cho cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh giám sát, quản lý."
+  },
+  {
+    "id": 283,
+    "content": "Câu 283: Đơn vị nào sau đây được phép vận chuyển chất thải nguy hại?",
+    "answers": [
+      "A. Đơn vị đăng ký kinh doanh, có phương tiện vận tải từ 5 tấn trở lên, có giấy phép hành nghề.",
+      "B. Chủ nguồn thải có phương tiện phù hợp hoặc cơ sở được cấp giấy phép môi trường có chức năng xử lý CTNH phù hợp.",
+      "C. Những được vị được phép cấp tỉnh cấp thu gom rác thải sinh hoạt, có giấy phép.",
+      "D. Các hộ kinh doanh, có đăng ký và có hợp đồng thuê xe với chủ nguồn thải."
+    ],
+    "correctAnswer": "B. Chủ nguồn thải có phương tiện phù hợp hoặc cơ sở được cấp giấy phép môi trường có chức năng xử lý CTNH phù hợp."
+  },
+  {
+    "id": 284,
+    "content": "Câu 284: Quy định về tuyến đường và thời gian hoạt động của phương tiện vận chuyển chất thải nguy hại do cơ quan nào ban hành?",
+    "answers": [
+      "A. Tổng công ty (EVNGENCO1).",
+      "B. Bộ Tài nguyên và Môi trường.",
+      "C. Ủy ban nhân dân cấp tỉnh.",
+      "D. Cục Cảnh sát giao thông."
+    ],
+    "correctAnswer": "C. Ủy ban nhân dân cấp tỉnh."
+  },
+  {
+    "id": 285,
+    "content": "Câu 285: Sau khi chuyển giao CTNH, nếu không nhận được chứng từ từ đơn vị xử lý trong thời hạn bao lâu mà không có lý do hợp lý thì chủ nguồn thải phải báo cáo cơ quan chức năng?",
+    "answers": [
+      "A. Sau 30 ngày.",
+      "B. Sau 03 tháng.",
+      "C. Sau 06 tháng.",
+      "D. Sau 12 tháng."
+    ],
+    "correctAnswer": "C. Sau 06 tháng."
+  },
+  {
+    "id": 286,
+    "content": "Câu 286: Theo quy định, chất thải rắn công nghiệp thông thường được phân chia thành những nhóm nào?",
+    "answers": [
+      "A. Nhóm tái sử dụng/tái chế làm nguyên liệu; Nhóm dùng sản xuất vật liệu xây dựng/san lấp; Nhóm phải xử lý.",
+      "B. Nhóm chất thải hữu cơ; Nhóm chất thải vô cơ; Nhóm chất thải nguy hại.",
+      "C. Nhóm chất thải rắn công nghiệp/tái chế nguyên liệu; Nhóm nguy hại; Nhóm phải xử lý.",
+      "D. Nhóm chất thải lỏng/Nhóm chất thải rắn/Nhóm tái chế/Nhóm nguy hại"
+    ],
+    "correctAnswer": "A. Nhóm tái sử dụng/tái chế làm nguyên liệu; Nhóm dùng sản xuất vật liệu xây dựng/san lấp; Nhóm phải xử lý."
+  },
+  {
+    "id": 287,
+    "content": "Câu 287: Trong trường hợp chất thải rắn công nghiệp thông thường không được phân loại tại nguồn thì phải quản lý như thế nào?",
+    "answers": [
+      "A. Phải được quản lý như nhóm chất thải được tái sử dụng.",
+      "B. Phải được quản lý như chất thải rắn sinh hoạt thông thường.",
+      "C. Phải được quản lý như nhóm chất thải rắn công nghiệp thông thường phải xử lý.",
+      "D. Phải được quản lý nhóm chất thải được tái sử dụng và sinh hoạt thông thường."
+    ],
+    "correctAnswer": "C. Phải được quản lý như nhóm chất thải rắn công nghiệp thông thường phải xử lý."
+  },
+  {
+    "id": 288,
+    "content": "Câu 288: Quy định đối với chất thải rắn công nghiệp thông thường có lẫn chất thải nguy hại mà không thể phân loại được là gì?",
+    "answers": [
+      "A. Quản lý theo quy trình chất thải công nghiệp thông thường nhưng phải dán nhãn cảnh báo.",
+      "B. Phải được quản lý theo quy định về quản lý chất thải nguy hại.",
+      "C. Có thể quản lý theo chất thải thông thường và được vận chuyển san lấp mặt bằng, khu vực dân cư.",
+      "D. Phải được quản lý theo quy định về quản lý chất thải sinh hoạt."
+    ],
+    "correctAnswer": "B. Phải được quản lý theo quy định về quản lý chất thải nguy hại."
+  },
+  {
+    "id": 289,
+    "content": "Câu 289: Chất thải rắn công nghiệp thông thường được quản lý như sản phẩm hàng hóa trong trường hợp nào?",
+    "answers": [
+      "A. Khi chất thải đã được lưu giữ trong kho trên 12 tháng.",
+      "B. Khi được thu hồi, phân loại để tái sử dụng, sử dụng trực tiếp làm nguyên liệu, nhiên liệu, vật liệu cho hoạt động sản xuất.",
+      "C. Khi đơn vị phát sinh đã nộp đủ phí bảo vệ môi trường.",
+      "D. Khi chất thải được đóng bao bì đẹp và có nhãn mác của đơn vị."
+    ],
+    "correctAnswer": "B. Khi được thu hồi, phân loại để tái sử dụng, sử dụng trực tiếp làm nguyên liệu, nhiên liệu, vật liệu cho hoạt động sản xuất."
+  },
+  {
+    "id": 290,
+    "content": "Câu 290: Đơn vị phát sinh chất thải rắn công nghiệp thông thường được phép chuyển giao chất thải cho đối tượng nào sau đây?",
+    "answers": [
+      "A. Các cá nhân thu mua phế liệu tự do không có giấy phép kinh doanh.",
+      "B. Cơ sở sản xuất sử dụng trực tiếp làm nguyên liệu; cơ sở đồng xử lý; hoặc cơ sở xử lý/vận chuyển có chức năng phù hợp.",
+      "C. Kho than tổ máy 110MW  khu vực nhà máy",
+      "D. Cơ sở sản xuất sử dụng trực tiếp làm thành phẩm; cơ sở đồng xử lý; hoặc doanh nghiệp xử lý san lấp mặt bằng ."
+    ],
+    "correctAnswer": "B. Cơ sở sản xuất sử dụng trực tiếp làm nguyên liệu; cơ sở đồng xử lý; hoặc cơ sở xử lý/vận chuyển có chức năng phù hợp."
+  },
+  {
+    "id": 291,
+    "content": "Câu 291: Yêu cầu nào sau đây là đúng đối với việc lưu giữ chất thải rắn công nghiệp thông thường tại đơn vị?",
+    "answers": [
+      "A. Cho phép lưu giữ với chất thải nguy hại nếu số lượng chất thải nguy hại ít, không đáng kể.",
+      "B. Phải lưu giữ riêng theo loại đã phân loại; không làm phát tán bụi, rò rỉ nước thải và không để lẫn chất thải nguy hại.",
+      "C. Phải lưu giữ riêng theo loại đã phân loại; làm phát tán bụi, rò rỉ nước thải và không để lẫn chất thải nguy hại.",
+      "D. Được phép đổ chung với rác thải sinh hoạt để thuận tiện cho việc vận chuyển xử lý."
+    ],
+    "correctAnswer": "B. Phải lưu giữ riêng theo loại đã phân loại; không làm phát tán bụi, rò rỉ nước thải và không để lẫn chất thải nguy hại."
+  },
+  {
+    "id": 292,
+    "content": "Câu 292: Theo quy định, tro, xỉ và thạch cao phát sinh từ nhà máy Nhiệt điện than được phân định là loại chất thải nào?",
+    "answers": [
+      "A. Chất thải nguy hại do có chứa kim loại nặng.",
+      "B. Chất thải rắn công nghiệp thông thường.",
+      "C. Chất thải rắn sinh hoạt có thể phân hủy sinh học.",
+      "D. Chất thải công nghiệp phải kiểm soát đặc biệt."
+    ],
+    "correctAnswer": "B. Chất thải rắn công nghiệp thông thường."
+  },
+  {
+    "id": 293,
+    "content": "Câu 293: Tro, xỉ, thạch cao từ nhà máy nhiệt điện than được quản lý như sản phẩm hàng hóa vật liệu xây dựng khi nào?",
+    "answers": [
+      "A. Ngay sau khi được thải ra từ lò hơi và hệ thống lọc bụi.",
+      "B. Khi đơn vị phát sinh ký hợp đồng chuyển giao cho cá nhân nào có nhu cầu thu mua.",
+      "C. Khi đáp ứng các tiêu chuẩn, quy chuẩn kỹ thuật hoặc hướng dẫn kỹ thuật sử dụng làm nguyên liệu sản xuất vật liệu xây dựng, san lấp mặt bằng.",
+      "D. Khi Công ty hết diện tích tại các hồ chứa và bãi thải xỉ."
+    ],
+    "correctAnswer": "C. Khi đáp ứng các tiêu chuẩn, quy chuẩn kỹ thuật hoặc hướng dẫn kỹ thuật sử dụng làm nguyên liệu sản xuất vật liệu xây dựng, san lấp mặt bằng."
+  },
+  {
+    "id": 294,
+    "content": "Câu 294: Trong công tác quản trị, các Đơn vị quản lý nhà máy nhiệt điện phải trình EVNGENCO1 phê duyệt những nội dung nào sau đây?",
+    "answers": [
+      "A. Đề án xử lý tiêu thụ tro, xỉ, thạch cao và Kế hoạch tiêu thụ tro, xỉ hằng năm.",
+      "B. Danh sách nhân viên trực tiếp vận hành hệ thống lọc bụi tĩnh điện.",
+      "C. Hợp đồng xử lý chất thải sinh hoạt, chất thải rắn thông thường, chất thải nguy hại, theo tháng, quý.",
+      "D. Các định mức tiêu hao dầu hỗ trợ đốt kèm trong lò hơi, thua mua hóa chất, xử lý chất thải."
+    ],
+    "correctAnswer": "A. Đề án xử lý tiêu thụ tro, xỉ, thạch cao và Kế hoạch tiêu thụ tro, xỉ hằng năm."
+  },
+  {
+    "id": 295,
+    "content": "Câu 295: Đối với phương án thải xỉ khô (ẩm) bằng xe vận chuyển, quy trình thực hiện tại bãi chứa xỉ ngay sau khi tiếp nhận là gì?",
+    "answers": [
+      "A. Để khô tự nhiên rồi mới tiến, tiến hành san gạt.",
+      "B. Thực hiện san gạt, đầm chặt, lu lèn và thường xuyên phun tưới nước dập bụi.",
+      "C. Phủ bạt kín trong suốt quá trình, bãi chứa xỉ",
+      "D. Tập kết, san gạt, phun nước để chảy vào những chỗ thấp, giảm bụi phát tán."
+    ],
+    "correctAnswer": "B. Thực hiện san gạt, đầm chặt, lu lèn và thường xuyên phun tưới nước dập bụi."
+  },
+  {
+    "id": 296,
+    "content": "Câu 296: Khi xảy ra điều kiện thời tiết nắng gió bất thường, lốc xoáy, đơn vị quản lý bãi xỉ phải thực hiện biện pháp gì?",
+    "answers": [
+      "A. Trồng và duy trì chăm sóc cây xanh xung quanh khu vực bãi xỉ nhằm hạn chế phát tán bụi",
+      "B. Tăng cường phương tiện, lực lượng để san gạt, lu lèn, tưới nước và có phương án dự phòng để không phát tán bụi.",
+      "C. Yêu cầu nhân viên vệ sinh rửa sạch xe, các bánh xe và phủ bạt kín.",
+      "D. Phải thường xuyên phun tưới nước dập bụi."
+    ],
+    "correctAnswer": "B. Tăng cường phương tiện, lực lượng để san gạt, lu lèn, tưới nước và có phương án dự phòng để không phát tán bụi."
+  },
+  {
+    "id": 297,
+    "content": "Câu 297: Cơ sở sản xuất có phát sinh chất thải từ hoạt động sinh hoạt, văn phòng với tổng khối lượng bao nhiêu thì được lựa chọn hình thức quản lý như hộ gia đình?",
+    "answers": [
+      "A. Dưới 100 kg/ngày.",
+      "B. Dưới 300 kg/ngày.",
+      "C. Dưới 500 kg/ngày.",
+      "D. Dưới 1.000 kg/ngày."
+    ],
+    "correctAnswer": "B. Dưới 300 kg/ngày."
+  },
+  {
+    "id": 298,
+    "content": "Câu 298: Đối với chất thải thực phẩm phát sinh từ hoạt động sinh hoạt, cơ sở sản xuất có thể chuyển giao cho đối tượng nào sau đây để đảm bảo phù hợp quy định?",
+    "answers": [
+      "A. Cơ sở sản xuất có phát sinh chất thải rắn sinh hoạt, trừ trường hợp quy định tại khoản 1 Điều này.",
+      "B. Cơ sở thực hiện dịch vụ thu gom, vận chuyển và xử lý chất thải khôngthuộc đối tượng quy định tại khoản 2 Điều 78 Luật Bảo vệ môi trường.",
+      "C. Cơ sở sản xuất thức ăn chăn nuôi, thủy sản hoặc sản xuất phân bón phù hợp.",
+      "D. Cơ sở xử lý do chính quyền địa phương lựa chọn theo quy định tại khoản 2 Điều 78 Luật Bảo vệ môi trường."
+    ],
+    "correctAnswer": "C. Cơ sở sản xuất thức ăn chăn nuôi, thủy sản hoặc sản xuất phân bón phù hợp."
+  },
+  {
+    "id": 299,
+    "content": "Câu 299: Đối với các cơ sở sản xuất nằm ngoài khu đô thị hoặc không kết nối được vào hệ thống thu gom nước thải tập trung, yêu cầu quản lý nước thải như thế nào?",
+    "answers": [
+      "A. Được thu gom và xử lý sơ bộ trước khi đấu nối vào hệ thống thu gom, xử lý nước thải công nghiệp.",
+      "B. Phải được thu gom và xử lý đáp ứng yêu cầu về bảo vệ môi trường trước khi thải vào nguồn tiếp nhận.",
+      "C. Phải xử lý đáp ứng yêu cầu về luật bảo vệ môi trường.",
+      "D. Thuê xe bồn hút, thu gom, vận chuyển."
+    ],
+    "correctAnswer": "B. Phải được thu gom và xử lý đáp ứng yêu cầu về bảo vệ môi trường trước khi thải vào nguồn tiếp nhận."
+  },
+  {
+    "id": 300,
+    "content": "Câu 300: Một hệ thống xử lý nước thải được coi là đảm bảo yêu cầu khi đáp ứng các điều kiện nào sau đây?",
+    "answers": [
+      "A. Công nghệ phù hợp với đặc tính nước thải và công suất phù hợp với lượng nước thải phát sinh tối đa.",
+      "B. Vận hành đúng quy trình kỹ thuật và có kế hoạch phòng ngừa, ứng phó sự cố môi trường.",
+      "C. Điểm xả thải phải có tọa độ, biển báo, ký hiệu rõ ràng để thuận tiện cho việc giám sát.",
+      "D. Tất cả các phương án trên đều đúng."
+    ],
+    "correctAnswer": "D. Tất cả các phương án trên đều đúng."
+  },
+  {
+    "id": 301,
+    "content": "Câu 301: Theo quy định, việc quản lý bùn thải từ hệ thống xử lý nước thải được thực hiện như thế nào?",
+    "answers": [
+      "A. Quản lý như rác thải sinh hoạt.",
+      "B. Quản lý theo quy định về chất thải rắn; nếu có yếu tố nguy hại vượt ngưỡng thì phải quản lý theo quy định về chất thải nguy hại.",
+      "C. Bối trí phơi khô và thuê ô tô chuyển đi san lấp",
+      "D. Phải ký hợp đồng chuyển giao cho các đơn vị sản xuất phân bón sản xuất nông nghiệp"
+    ],
+    "correctAnswer": "B. Quản lý theo quy định về chất thải rắn; nếu có yếu tố nguy hại vượt ngưỡng thì phải quản lý theo quy định về chất thải nguy hại."
+  },
+  {
+    "id": 302,
+    "content": "Câu 302: Thông số và tần suất quan trắc nước thải định kỳ đối với một cơ sở sản xuất, kinh doanh, dịch vụ cụ thể được quy định căn cứ vào văn bản pháp lý nào sau đây?",
+    "answers": [
+      "A. Hợp đồng kinh tế giữa doanh nghiệp và đơn vị quan trắc.",
+      "B. Giấy phép môi trường của cơ sở.",
+      "C. Sổ tay hướng dẫn vận hành hệ thống xử lý nước thải.",
+      "D. Quy định nội bộ của Ban Giám đốc công ty."
+    ],
+    "correctAnswer": "B. Giấy phép môi trường của cơ sở."
+  },
+  {
+    "id": 308,
+    "content": "Câu 308: Theo Điều 3, bảo vệ môi trường là quyền, nghĩa vụ và trách nhiệm của những ai?",
+    "answers": [
+      "A. Lãnh đạo EVN, EVNGENCO1 và các đơn vị trực thuộc.",
+      "B. EVNGENCO1, các Đơn vị và các tổ chức, cá nhân liên quan.",
+      "C. Phó Giám đốc phụ trách môi trường, chuyên viên môi trường, những người phụ trách công tác môi trường của các đơn vị.",
+      "D. Sở Tài Nguyên và Môi trường, Giám đốc Công ty, Phòng Kỹ thuật và An toàn, Các phòng ban phân xưởng."
+    ],
+    "correctAnswer": "B. EVNGENCO1, các Đơn vị và các tổ chức, cá nhân liên quan."
+  },
+  {
+    "id": 309,
+    "content": "Câu 309: Trong quá trình xây dựng chiến lược, quy hoạch và kế hoạch sản xuất kinh doanh, công tác bảo vệ môi trường được đặt ở vị trí nào dưới đây?",
+    "answers": [
+      "A. Là nội dung chấm điểm hiệu quả Sản xuất kinh doanh.",
+      "B. Được thực hiện song song nếu đơn vị có đủ nguồn kinh phí dự phòng.",
+      "C. Được ưu tiên trong quá trình xây dựng chiến lược và kế hoạch.",
+      "D. Là nội dung chấp điểm, ưu tiên trong chiến lược phát triển của các công ty."
+    ],
+    "correctAnswer": "C. Được ưu tiên trong quá trình xây dựng chiến lược và kế hoạch."
+  },
+  {
+    "id": 310,
+    "content": "Câu 310: Nguyên tắc nào dưới đây được quy định nhằm đảm bảo sự hài hòa trong hoạt động đầu tư và sản xuất kinh doanh?",
+    "answers": [
+      "A. Tập trung tối đa vào các chỉ tiêu kinh tế, các tác động môi trường sẽ xử lý sau khi kinh doanh có lãi.",
+      "B. Ưu tiên trong quá trình xây dựng chiến lược, đầu tư xây dựng và sản xuất kinh doanh.",
+      "C. Chủ động phòng ngừa, giảm thiểu và kiểm soát các tác động xấu đến môi trường từ giai đoạn đầu tư xây dựng, vận hành đến hết vòng đời dự án.",
+      "D. Thực hiện công khai, minh bạch thông tin về môi trường trong hoạt động đầu tư, sản xuất"
+    ],
+    "correctAnswer": "C. Chủ động phòng ngừa, giảm thiểu và kiểm soát các tác động xấu đến môi trường từ giai đoạn đầu tư xây dựng, vận hành đến hết vòng đời dự án."
+  },
+  {
+    "id": 311,
+    "content": "Câu 311: Theo Anh (Chị) dưới đây đâu là chức năng chính của Bộ phận quản lý môi trường tại EVNGENCO1?",
+    "answers": [
+      "A. Lập và trình Hội đồng thành viên chi phí thực hiện công tác bảo vệ môi trường trong hoạt động sản xuất kinh doanh, đầu tư xây dựng theo các quy chế quản lý nội bộ của EVNGENCO1",
+      "B. Tham mưu, giúp việc cho Hội đồng thành viên, Tổng giám đốc EVNGENCO1 trong quản lý, điều hành hoạt động bảo vệ môi trường.",
+      "C. Tập huấn, phổ biến, hướng dẫn thực hiện công tác quản lý và bảovệ môi trường. Đánh giá tác động môi trường giúp Bộ Tài nguyên và Môi trường.",
+      "D. Tuân thủ các quy định của pháp luật và các Quy chế quản lý nội bộ của EVN, EVNGENCO1 về bảo vệ môi trường."
+    ],
+    "correctAnswer": "B. Tham mưu, giúp việc cho Hội đồng thành viên, Tổng giám đốc EVNGENCO1 trong quản lý, điều hành hoạt động bảo vệ môi trường."
+  },
+  {
+    "id": 312,
+    "content": "Câu 312: Trách nhiệm của Bộ phận quản lý môi trường đối với các Đơn vị trực thuộc được quy định như thế nào?",
+    "answers": [
+      "A. Xây dựng, tổ chức đào tạo, kiểm tra, định kỳ, theo quý, năm để ngăn ngừa sự cố môi trường.",
+      "B. Tổ chức tập huấn, phổ biến, hướng dẫn, kiểm tra và giám sát công tác bảo vệ môi trường theo quy định pháp luật và quy chế nội bộ.",
+      "C. Báo cáo các cơ quan có thẩm quyền về tình hình và kết quả thực hiện công tác bảo vệ môi trường Khi các Đơn vị trực thuộc xảy ra sự cố môi trường, phức tạp, nghiêm trọng.",
+      "D. Xây dựng tiêu chí và thực hiện chấm điểm thi đua, chấm điểm chỉ tiêu hiệu quả hàng năm trong lĩnh vực bảo vệ môi trường cho các Đơn vị."
+    ],
+    "correctAnswer": "B. Tổ chức tập huấn, phổ biến, hướng dẫn, kiểm tra và giám sát công tác bảo vệ môi trường theo quy định pháp luật và quy chế nội bộ."
+  }
+]
